@@ -23,7 +23,7 @@
 | 16-07 | [多视图三维点图、语义聚类与空间编码](figures/multimodal/16-07.png) | 1336 × 646 |
 | 18-05 | [功能磁共振与文本的词元对齐及多任务微调](figures/multimodal/18-05.png) | 1312 × 670 |
 | 22-01 | [对象方向提取与多模态模型干预](figures/multimodal/22-01.png) | 2058 × 902 |
-| 23-01 | [三维空间预编码、关系编码与文本提示](figures/multimodal/23-01.png) | 1354 × 686 |
+| 23-01 | [PAR-VLA 时空位置编码与动词、名词双路预测](figures/multimodal/23-01.png) | 1354 × 686 |
 | 23-02 | [视觉提示与动词、名词原型分组](figures/multimodal/23-02.png) | 1004 × 638 |
 | 24-01 | [定位与分割中的潜在查询对齐方案](figures/multimodal/24-01.png) | 1344 × 476 |
 | 24-02 | [从图文推理到分割掩码的可解释对齐流程](figures/multimodal/24-02.png) | 1368 × 578 |
@@ -31,7 +31,7 @@
 | 25-01 | [场景图的特征解耦与迭代关系精化](figures/multimodal/25-01.png) | 1398 × 788 |
 | 25-02 | [开放词汇场景图生成的基线与改进架构](figures/multimodal/25-02.png) | 704 × 542 |
 | 26-01 | [压缩感知的多阶段重建网络与子模块](figures/multimodal/26-01.png) | 1728 × 1080 |
-| 27-01 | [多模态图的偏好建模与分层更新](figures/multimodal/27-01.png) | 1975 × 796 |
+| 27-01 | [多模态图的节点模态偏好与自适应提示路由](figures/multimodal/27-01.png) | 1975 × 796 |
 
 ![多模态与视觉图例](previews/multimodal-1.jpg)
 
@@ -48,7 +48,7 @@
 | 08-02 | [扩散模型的知识分解与多尺寸模型初始化](figures/generation/08-02.png) | 1350 × 626 |
 | 08-03 | [模型库微调与知识分解的两种路径](figures/generation/08-03.png) | 650 × 286 |
 | 18-01 | [视频扩散中的运动词元识别与选择](figures/generation/18-01.png) | 1340 × 828 |
-| 28-02 | [材料拓扑结构的条件扩散设计流程](figures/generation/28-02.png) | 1564 × 1080 |
+| 28-02 | [电磁超表面拓扑结构的条件扩散设计流程](figures/generation/28-02.png) | 1564 × 1080 |
 | 28-03 | [拓扑结构生成的扩散 Transformer 架构](figures/generation/28-03.png) | 1300 × 896 |
 
 ![扩散与生成图例](previews/generation-1.jpg)
@@ -62,7 +62,7 @@
 | 14-01 | [因果图、干预与视觉语言模型偏差校正](figures/training/14-01.png) | 1330 × 616 |
 | 16-02 | [分批优化、奇异值分解与自适应压缩](figures/training/16-02.png) | 1348 × 672 |
 | 16-08 | [视觉推理中的过程奖励与优势估计](figures/training/16-08.png) | 1348 × 524 |
-| 17-01 | [交互射线的数据预处理与模型微调](figures/training/17-01.png) | 1356 × 692 |
+| 17-01 | [遥感地物分类的光谱与空间提示融合及模型微调](figures/training/17-01.png) | 1356 × 692 |
 | 17-02 | [测试时适配与预测校准](figures/training/17-02.png) | 1350 × 526 |
 | 18-02 | [潜在学生模型、奖励信号与动作预测](figures/training/18-02.png) | 1284 × 466 |
 | 18-03 | [基于原型记忆库的检索校准](figures/training/18-03.png) | 1320 × 528 |

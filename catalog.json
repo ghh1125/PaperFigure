@@ -554,7 +554,7 @@
       "id": "17-01",
       "kind": "图文",
       "topic": "训练与推理",
-      "title": "交互射线的数据预处理与模型微调",
+      "title": "遥感地物分类的光谱与空间提示融合及模型微调",
       "file": "figures/training/17-01.png",
       "sources": [
         {
@@ -736,7 +736,7 @@
       "id": "23-01",
       "kind": "图文",
       "topic": "多模态与视觉",
-      "title": "三维空间预编码、关系编码与文本提示",
+      "title": "PAR-VLA 时空位置编码与动词、名词双路预测",
       "file": "figures/multimodal/23-01.png",
       "sources": [
         {
@@ -864,7 +864,7 @@
       "id": "27-01",
       "kind": "图文",
       "topic": "多模态与视觉",
-      "title": "多模态图的偏好建模与分层更新",
+      "title": "多模态图的节点模态偏好与自适应提示路由",
       "file": "figures/multimodal/27-01.png",
       "sources": [
         {
@@ -880,7 +880,7 @@
       "id": "28-02",
       "kind": "图文",
       "topic": "扩散与生成",
-      "title": "材料拓扑结构的条件扩散设计流程",
+      "title": "电磁超表面拓扑结构的条件扩散设计流程",
       "file": "figures/generation/28-02.png",
       "sources": [
         {
