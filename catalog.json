@@ -22,7 +22,14 @@
         }
       ],
       "width": 1316,
-      "height": 530
+      "height": 530,
+      "domain": "CV",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "图像重建与视频生成",
+      "pdf_page": 54,
+      "domain_page": 8
     },
     {
       "id": "06-02",
@@ -44,7 +51,14 @@
         }
       ],
       "width": 1360,
-      "height": 654
+      "height": 654,
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 61,
+      "domain_page": 15
     },
     {
       "id": "06-03",
@@ -60,7 +74,14 @@
         }
       ],
       "width": 1352,
-      "height": 380
+      "height": 380,
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 62,
+      "domain_page": 16
     },
     {
       "id": "07-02",
@@ -82,7 +103,15 @@
         }
       ],
       "width": 1326,
-      "height": 876
+      "height": 876,
+      "domain": "AI",
+      "related_domains": [
+        "ML",
+        "CV"
+      ],
+      "subtopic": "生物医学与科学设计",
+      "pdf_page": 42,
+      "domain_page": 20
     },
     {
       "id": "07-03",
@@ -98,7 +127,14 @@
         }
       ],
       "width": 660,
-      "height": 284
+      "height": 284,
+      "domain": "ML",
+      "related_domains": [
+        "AI"
+      ],
+      "subtopic": "扩散模型与知识分解",
+      "pdf_page": 13,
+      "domain_page": 13
     },
     {
       "id": "08-02",
@@ -120,7 +156,14 @@
         }
       ],
       "width": 1350,
-      "height": 626
+      "height": 626,
+      "domain": "ML",
+      "related_domains": [
+        "AI"
+      ],
+      "subtopic": "扩散模型与知识分解",
+      "pdf_page": 14,
+      "domain_page": 14
     },
     {
       "id": "08-03",
@@ -136,7 +179,14 @@
         }
       ],
       "width": 650,
-      "height": 286
+      "height": 286,
+      "domain": "ML",
+      "related_domains": [
+        "AI"
+      ],
+      "subtopic": "扩散模型与知识分解",
+      "pdf_page": 15,
+      "domain_page": 15
     },
     {
       "id": "09-02",
@@ -158,7 +208,15 @@
         }
       ],
       "width": 1276,
-      "height": 716
+      "height": 716,
+      "domain": "ML",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "图学习与跨任务对齐",
+      "pdf_page": 10,
+      "domain_page": 10
     },
     {
       "id": "09-03",
@@ -174,7 +232,15 @@
         }
       ],
       "width": 1238,
-      "height": 498
+      "height": 498,
+      "domain": "ML",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "图学习与跨任务对齐",
+      "pdf_page": 11,
+      "domain_page": 11
     },
     {
       "id": "10-01",
@@ -190,7 +256,14 @@
         }
       ],
       "width": 1314,
-      "height": 562
+      "height": 562,
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 77,
+      "domain_page": 1
     },
     {
       "id": "10-02",
@@ -206,7 +279,14 @@
         }
       ],
       "width": 644,
-      "height": 490
+      "height": 490,
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 78,
+      "domain_page": 2
     },
     {
       "id": "10-03",
@@ -222,7 +302,15 @@
         }
       ],
       "width": 642,
-      "height": 374
+      "height": 374,
+      "domain": "NLP",
+      "related_domains": [
+        "ML",
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 79,
+      "domain_page": 3
     },
     {
       "id": "11-01",
@@ -238,7 +326,12 @@
         }
       ],
       "width": 1310,
-      "height": 798
+      "height": 798,
+      "domain": "CV",
+      "related_domains": [],
+      "subtopic": "视觉感知与三维场景",
+      "pdf_page": 47,
+      "domain_page": 1
     },
     {
       "id": "12-01",
@@ -254,7 +347,12 @@
         }
       ],
       "width": 1326,
-      "height": 680
+      "height": 680,
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "知识蒸馏与模型压缩",
+      "pdf_page": 1,
+      "domain_page": 1
     },
     {
       "id": "12-02",
@@ -270,7 +368,14 @@
         }
       ],
       "width": 1948,
-      "height": 718
+      "height": 718,
+      "domain": "CV",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "图像重建与视频生成",
+      "pdf_page": 53,
+      "domain_page": 7
     },
     {
       "id": "12-03",
@@ -286,7 +391,14 @@
         }
       ],
       "width": 1748,
-      "height": 960
+      "height": 960,
+      "domain": "CV",
+      "related_domains": [
+        "AI"
+      ],
+      "subtopic": "视觉感知与三维场景",
+      "pdf_page": 48,
+      "domain_page": 2
     },
     {
       "id": "14-01",
@@ -302,7 +414,16 @@
         }
       ],
       "width": 1330,
-      "height": 616
+      "height": 616,
+      "domain": "ML",
+      "related_domains": [
+        "AI",
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "迁移、校准与因果干预",
+      "pdf_page": 9,
+      "domain_page": 9
     },
     {
       "id": "15-01",
@@ -318,7 +439,12 @@
         }
       ],
       "width": 1494,
-      "height": 832
+      "height": 832,
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "通用参考 · 图结构可视化",
+      "pdf_page": 16,
+      "domain_page": 16
     },
     {
       "id": "15-02",
@@ -334,7 +460,12 @@
         }
       ],
       "width": 1506,
-      "height": 842
+      "height": 842,
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "通用参考 · 图结构可视化",
+      "pdf_page": 17,
+      "domain_page": 17
     },
     {
       "id": "15-05",
@@ -350,7 +481,12 @@
         }
       ],
       "width": 1504,
-      "height": 846
+      "height": 846,
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "通用参考 · 图结构可视化",
+      "pdf_page": 18,
+      "domain_page": 18
     },
     {
       "id": "15-06",
@@ -366,7 +502,12 @@
         }
       ],
       "width": 1496,
-      "height": 838
+      "height": 838,
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "通用参考 · 图结构可视化",
+      "pdf_page": 19,
+      "domain_page": 19
     },
     {
       "id": "15-07",
@@ -382,7 +523,12 @@
         }
       ],
       "width": 1506,
-      "height": 844
+      "height": 844,
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "通用参考 · 图结构可视化",
+      "pdf_page": 20,
+      "domain_page": 20
     },
     {
       "id": "15-08",
@@ -398,7 +544,12 @@
         }
       ],
       "width": 1506,
-      "height": 846
+      "height": 846,
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "通用参考 · 图结构可视化",
+      "pdf_page": 21,
+      "domain_page": 21
     },
     {
       "id": "15-09",
@@ -414,7 +565,12 @@
         }
       ],
       "width": 1506,
-      "height": 840
+      "height": 840,
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "通用参考 · 图结构可视化",
+      "pdf_page": 22,
+      "domain_page": 22
     },
     {
       "id": "16-02",
@@ -430,7 +586,12 @@
         }
       ],
       "width": 1348,
-      "height": 672
+      "height": 672,
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "知识蒸馏与模型压缩",
+      "pdf_page": 2,
+      "domain_page": 2
     },
     {
       "id": "16-03",
@@ -452,7 +613,16 @@
         }
       ],
       "width": 1234,
-      "height": 534
+      "height": 534,
+      "domain": "ML",
+      "related_domains": [
+        "AI",
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "知识蒸馏与模型压缩",
+      "pdf_page": 4,
+      "domain_page": 4
     },
     {
       "id": "16-04",
@@ -468,7 +638,16 @@
         }
       ],
       "width": 1326,
-      "height": 654
+      "height": 654,
+      "domain": "ML",
+      "related_domains": [
+        "AI",
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "知识蒸馏与模型压缩",
+      "pdf_page": 3,
+      "domain_page": 3
     },
     {
       "id": "16-05",
@@ -484,7 +663,15 @@
         }
       ],
       "width": 1338,
-      "height": 568
+      "height": 568,
+      "domain": "CV",
+      "related_domains": [
+        "AI",
+        "NLP"
+      ],
+      "subtopic": "视觉感知与三维场景",
+      "pdf_page": 49,
+      "domain_page": 3
     },
     {
       "id": "16-06",
@@ -500,7 +687,16 @@
         }
       ],
       "width": 1340,
-      "height": 424
+      "height": 424,
+      "domain": "ML",
+      "related_domains": [
+        "AI",
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "知识蒸馏与模型压缩",
+      "pdf_page": 5,
+      "domain_page": 5
     },
     {
       "id": "16-07",
@@ -516,7 +712,15 @@
         }
       ],
       "width": 1336,
-      "height": 646
+      "height": 646,
+      "domain": "CV",
+      "related_domains": [
+        "AI",
+        "NLP"
+      ],
+      "subtopic": "视觉感知与三维场景",
+      "pdf_page": 50,
+      "domain_page": 4
     },
     {
       "id": "16-08",
@@ -532,7 +736,16 @@
         }
       ],
       "width": 1348,
-      "height": 524
+      "height": 524,
+      "domain": "AI",
+      "related_domains": [
+        "ML",
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "具身决策与动作推理",
+      "pdf_page": 26,
+      "domain_page": 4
     },
     {
       "id": "16-09",
@@ -548,7 +761,14 @@
         }
       ],
       "width": 1354,
-      "height": 774
+      "height": 774,
+      "domain": "AI",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "生物医学与科学设计",
+      "pdf_page": 44,
+      "domain_page": 22
     },
     {
       "id": "17-01",
@@ -570,7 +790,14 @@
         }
       ],
       "width": 1356,
-      "height": 692
+      "height": 692,
+      "domain": "CV",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "视觉感知与三维场景",
+      "pdf_page": 51,
+      "domain_page": 5
     },
     {
       "id": "17-02",
@@ -586,7 +813,14 @@
         }
       ],
       "width": 1350,
-      "height": 526
+      "height": 526,
+      "domain": "ML",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "迁移、校准与因果干预",
+      "pdf_page": 7,
+      "domain_page": 7
     },
     {
       "id": "18-01",
@@ -602,7 +836,15 @@
         }
       ],
       "width": 1340,
-      "height": 828
+      "height": 828,
+      "domain": "CV",
+      "related_domains": [
+        "ML",
+        "NLP"
+      ],
+      "subtopic": "图像重建与视频生成",
+      "pdf_page": 55,
+      "domain_page": 9
     },
     {
       "id": "18-02",
@@ -618,7 +860,16 @@
         }
       ],
       "width": 1284,
-      "height": 466
+      "height": 466,
+      "domain": "AI",
+      "related_domains": [
+        "ML",
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "具身决策与动作推理",
+      "pdf_page": 25,
+      "domain_page": 3
     },
     {
       "id": "18-03",
@@ -634,7 +885,14 @@
         }
       ],
       "width": 1320,
-      "height": 528
+      "height": 528,
+      "domain": "ML",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "迁移、校准与因果干预",
+      "pdf_page": 8,
+      "domain_page": 8
     },
     {
       "id": "18-05",
@@ -650,7 +908,14 @@
         }
       ],
       "width": 1312,
-      "height": 670
+      "height": 670,
+      "domain": "AI",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "生物医学与科学设计",
+      "pdf_page": 43,
+      "domain_page": 21
     },
     {
       "id": "20-01",
@@ -666,7 +931,15 @@
         }
       ],
       "width": 1206,
-      "height": 502
+      "height": 502,
+      "domain": "ML",
+      "related_domains": [
+        "AI",
+        "NLP"
+      ],
+      "subtopic": "知识蒸馏与模型压缩",
+      "pdf_page": 6,
+      "domain_page": 6
     },
     {
       "id": "21-01",
@@ -682,7 +955,15 @@
         }
       ],
       "width": 1312,
-      "height": 634
+      "height": 634,
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "具身决策与动作推理",
+      "pdf_page": 23,
+      "domain_page": 1
     },
     {
       "id": "21-02",
@@ -698,7 +979,15 @@
         }
       ],
       "width": 1396,
-      "height": 622
+      "height": 622,
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "具身决策与动作推理",
+      "pdf_page": 24,
+      "domain_page": 2
     },
     {
       "id": "22-01",
@@ -714,7 +1003,15 @@
         }
       ],
       "width": 2058,
-      "height": 902
+      "height": 902,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 90,
+      "domain_page": 14
     },
     {
       "id": "22-02",
@@ -730,7 +1027,15 @@
         }
       ],
       "width": 632,
-      "height": 496
+      "height": 496,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 91,
+      "domain_page": 15
     },
     {
       "id": "23-01",
@@ -746,7 +1051,15 @@
         }
       ],
       "width": 1354,
-      "height": 686
+      "height": 686,
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 27,
+      "domain_page": 5
     },
     {
       "id": "23-02",
@@ -762,7 +1075,15 @@
         }
       ],
       "width": 1004,
-      "height": 638
+      "height": 638,
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 28,
+      "domain_page": 6
     },
     {
       "id": "24-01",
@@ -778,7 +1099,15 @@
         }
       ],
       "width": 1344,
-      "height": 476
+      "height": 476,
+      "domain": "CV",
+      "related_domains": [
+        "AI",
+        "NLP"
+      ],
+      "subtopic": "定位、分割与场景图",
+      "pdf_page": 56,
+      "domain_page": 10
     },
     {
       "id": "24-02",
@@ -794,7 +1123,15 @@
         }
       ],
       "width": 1368,
-      "height": 578
+      "height": 578,
+      "domain": "CV",
+      "related_domains": [
+        "AI",
+        "NLP"
+      ],
+      "subtopic": "定位、分割与场景图",
+      "pdf_page": 57,
+      "domain_page": 11
     },
     {
       "id": "24-03",
@@ -810,7 +1147,14 @@
         }
       ],
       "width": 680,
-      "height": 262
+      "height": 262,
+      "domain": "CV",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "定位、分割与场景图",
+      "pdf_page": 58,
+      "domain_page": 12
     },
     {
       "id": "25-01",
@@ -826,7 +1170,14 @@
         }
       ],
       "width": 1398,
-      "height": 788
+      "height": 788,
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "定位、分割与场景图",
+      "pdf_page": 59,
+      "domain_page": 13
     },
     {
       "id": "25-02",
@@ -842,7 +1193,14 @@
         }
       ],
       "width": 704,
-      "height": 542
+      "height": 542,
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "定位、分割与场景图",
+      "pdf_page": 60,
+      "domain_page": 14
     },
     {
       "id": "26-01",
@@ -858,7 +1216,14 @@
         }
       ],
       "width": 1728,
-      "height": 1080
+      "height": 1080,
+      "domain": "CV",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "图像重建与视频生成",
+      "pdf_page": 52,
+      "domain_page": 6
     },
     {
       "id": "27-01",
@@ -874,7 +1239,16 @@
         }
       ],
       "width": 1975,
-      "height": 796
+      "height": 796,
+      "domain": "ML",
+      "related_domains": [
+        "AI",
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "图学习与跨任务对齐",
+      "pdf_page": 12,
+      "domain_page": 12
     },
     {
       "id": "28-02",
@@ -896,7 +1270,14 @@
         }
       ],
       "width": 1564,
-      "height": 1080
+      "height": 1080,
+      "domain": "AI",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "生物医学与科学设计",
+      "pdf_page": 45,
+      "domain_page": 23
     },
     {
       "id": "28-03",
@@ -912,7 +1293,14 @@
         }
       ],
       "width": 1300,
-      "height": 896
+      "height": 896,
+      "domain": "AI",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "生物医学与科学设计",
+      "pdf_page": 46,
+      "domain_page": 24
     },
     {
       "id": "V01-123",
@@ -932,7 +1320,14 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 29,
+      "domain_page": 7
     },
     {
       "id": "V01-008",
@@ -952,7 +1347,14 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 30,
+      "domain_page": 8
     },
     {
       "id": "V01-017",
@@ -972,7 +1374,14 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 31,
+      "domain_page": 9
     },
     {
       "id": "V01-022",
@@ -992,7 +1401,15 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 32,
+      "domain_page": 10
     },
     {
       "id": "V01-091",
@@ -1012,7 +1429,15 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 39,
+      "domain_page": 17
     },
     {
       "id": "V01-027",
@@ -1032,7 +1457,15 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 33,
+      "domain_page": 11
     },
     {
       "id": "V01-060",
@@ -1052,7 +1485,15 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 34,
+      "domain_page": 12
     },
     {
       "id": "V01-063",
@@ -1072,7 +1513,15 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 35,
+      "domain_page": 13
     },
     {
       "id": "V01-069",
@@ -1092,7 +1541,16 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "ML",
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 36,
+      "domain_page": 14
     },
     {
       "id": "V01-079",
@@ -1112,7 +1570,15 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "ML",
+        "CV"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 37,
+      "domain_page": 15
     },
     {
       "id": "V01-085",
@@ -1132,7 +1598,14 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 38,
+      "domain_page": 16
     },
     {
       "id": "V01-093",
@@ -1152,7 +1625,14 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 40,
+      "domain_page": 18
     },
     {
       "id": "V01-099",
@@ -1172,7 +1652,15 @@
         "23-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "PAR-VLA · 动作预测",
+      "pdf_page": 41,
+      "domain_page": 19
     },
     {
       "id": "V02-099",
@@ -1193,7 +1681,14 @@
         "10-03"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 80,
+      "domain_page": 4
     },
     {
       "id": "V02-008",
@@ -1214,7 +1709,14 @@
         "10-03"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 81,
+      "domain_page": 5
     },
     {
       "id": "V02-045",
@@ -1235,7 +1737,14 @@
         "10-03"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 82,
+      "domain_page": 6
     },
     {
       "id": "V02-049",
@@ -1256,7 +1765,14 @@
         "10-03"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 83,
+      "domain_page": 7
     },
     {
       "id": "V02-059",
@@ -1277,7 +1793,14 @@
         "10-03"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 84,
+      "domain_page": 8
     },
     {
       "id": "V02-063",
@@ -1298,7 +1821,14 @@
         "10-03"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 85,
+      "domain_page": 9
     },
     {
       "id": "V02-069",
@@ -1319,7 +1849,15 @@
         "10-03"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "ML",
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 86,
+      "domain_page": 10
     },
     {
       "id": "V02-075",
@@ -1340,7 +1878,14 @@
         "10-03"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 87,
+      "domain_page": 11
     },
     {
       "id": "V02-077",
@@ -1361,7 +1906,14 @@
         "10-03"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 88,
+      "domain_page": 12
     },
     {
       "id": "V02-087",
@@ -1382,7 +1934,14 @@
         "10-03"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "MaLSF · 图文语义核验与篡改定位",
+      "pdf_page": 89,
+      "domain_page": 13
     },
     {
       "id": "V03-108",
@@ -1402,7 +1961,15 @@
         "22-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 92,
+      "domain_page": 16
     },
     {
       "id": "V03-011",
@@ -1422,7 +1989,15 @@
         "22-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 93,
+      "domain_page": 17
     },
     {
       "id": "V03-017",
@@ -1442,7 +2017,15 @@
         "22-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 94,
+      "domain_page": 18
     },
     {
       "id": "V03-043",
@@ -1462,7 +2045,15 @@
         "22-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 95,
+      "domain_page": 19
     },
     {
       "id": "V03-050",
@@ -1482,7 +2073,15 @@
         "22-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 96,
+      "domain_page": 20
     },
     {
       "id": "V03-053",
@@ -1502,7 +2101,15 @@
         "22-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 97,
+      "domain_page": 21
     },
     {
       "id": "V03-059",
@@ -1522,7 +2129,15 @@
         "22-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 98,
+      "domain_page": 22
     },
     {
       "id": "V03-063",
@@ -1542,7 +2157,15 @@
         "22-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 99,
+      "domain_page": 23
     },
     {
       "id": "V03-069",
@@ -1562,7 +2185,15 @@
         "22-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 100,
+      "domain_page": 24
     },
     {
       "id": "V03-073",
@@ -1582,7 +2213,15 @@
         "22-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 101,
+      "domain_page": 25
     },
     {
       "id": "V03-079",
@@ -1602,7 +2241,15 @@
         "22-02"
       ],
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "domain": "NLP",
+      "related_domains": [
+        "AI",
+        "CV"
+      ],
+      "subtopic": "PTI · 多模态解码与幻觉干预",
+      "pdf_page": 102,
+      "domain_page": 26
     },
     {
       "id": "V04-096",
@@ -1622,7 +2269,14 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 63,
+      "domain_page": 17
     },
     {
       "id": "V04-007",
@@ -1642,7 +2296,14 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 64,
+      "domain_page": 18
     },
     {
       "id": "V04-011",
@@ -1662,7 +2323,12 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 65,
+      "domain_page": 19
     },
     {
       "id": "V04-025",
@@ -1682,7 +2348,12 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 66,
+      "domain_page": 20
     },
     {
       "id": "V04-035",
@@ -1702,7 +2373,15 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [
+        "ML",
+        "NLP"
+      ],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 67,
+      "domain_page": 21
     },
     {
       "id": "V04-048",
@@ -1722,7 +2401,14 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 68,
+      "domain_page": 22
     },
     {
       "id": "V04-055",
@@ -1742,7 +2428,12 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 69,
+      "domain_page": 23
     },
     {
       "id": "V04-057",
@@ -1762,7 +2453,12 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 70,
+      "domain_page": 24
     },
     {
       "id": "V04-060",
@@ -1782,7 +2478,14 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 71,
+      "domain_page": 25
     },
     {
       "id": "V04-063",
@@ -1802,7 +2505,12 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 72,
+      "domain_page": 26
     },
     {
       "id": "V04-067",
@@ -1822,7 +2530,14 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 73,
+      "domain_page": 27
     },
     {
       "id": "V04-071",
@@ -1842,7 +2557,14 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 74,
+      "domain_page": 28
     },
     {
       "id": "V04-077",
@@ -1862,7 +2584,12 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 75,
+      "domain_page": 29
     },
     {
       "id": "V04-081",
@@ -1882,7 +2609,48 @@
         "06-03"
       ],
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "DreamPRVR · 文本到视频检索",
+      "pdf_page": 76,
+      "domain_page": 30
     }
-  ]
+  ],
+  "domains": {
+    "ML": {
+      "name": "机器学习",
+      "description": "蒸馏、模型压缩、图学习与生成方法，附图结构可视化示例",
+      "count": 22,
+      "pdf": "domains/ML/PaperFigure-ML.pdf",
+      "first_page": 1,
+      "last_page": 22
+    },
+    "AI": {
+      "name": "智能系统与科学应用",
+      "description": "动作预测、具身决策、多模态推理和科学应用",
+      "count": 24,
+      "pdf": "domains/AI/PaperFigure-AI.pdf",
+      "first_page": 23,
+      "last_page": 46
+    },
+    "CV": {
+      "name": "计算机视觉",
+      "description": "视频检索、图像恢复、视觉感知、场景图与分割",
+      "count": 30,
+      "pdf": "domains/CV/PaperFigure-CV.pdf",
+      "first_page": 47,
+      "last_page": 76
+    },
+    "NLP": {
+      "name": "自然语言处理",
+      "description": "图文语义核验、词元定位与视觉语言模型解码",
+      "count": 26,
+      "pdf": "domains/NLP/PaperFigure-NLP.pdf",
+      "first_page": 77,
+      "last_page": 102
+    }
+  }
 }
