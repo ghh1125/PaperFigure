@@ -28,7 +28,7 @@
         "ML"
       ],
       "subtopic": "图像重建与视频生成",
-      "pdf_page": 54,
+      "pdf_page": 73,
       "domain_page": 8
     },
     {
@@ -57,7 +57,7 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 61,
+      "pdf_page": 80,
       "domain_page": 15
     },
     {
@@ -80,7 +80,7 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 62,
+      "pdf_page": 81,
       "domain_page": 16
     },
     {
@@ -110,7 +110,7 @@
         "CV"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 42,
+      "pdf_page": 51,
       "domain_page": 20
     },
     {
@@ -262,7 +262,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 77,
+      "pdf_page": 105,
       "domain_page": 1
     },
     {
@@ -285,7 +285,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 78,
+      "pdf_page": 106,
       "domain_page": 2
     },
     {
@@ -309,7 +309,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 79,
+      "pdf_page": 107,
       "domain_page": 3
     },
     {
@@ -330,7 +330,7 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "视觉感知与三维场景",
-      "pdf_page": 47,
+      "pdf_page": 66,
       "domain_page": 1
     },
     {
@@ -374,7 +374,7 @@
         "ML"
       ],
       "subtopic": "图像重建与视频生成",
-      "pdf_page": 53,
+      "pdf_page": 72,
       "domain_page": 7
     },
     {
@@ -397,7 +397,7 @@
         "AI"
       ],
       "subtopic": "视觉感知与三维场景",
-      "pdf_page": 48,
+      "pdf_page": 67,
       "domain_page": 2
     },
     {
@@ -670,7 +670,7 @@
         "NLP"
       ],
       "subtopic": "视觉感知与三维场景",
-      "pdf_page": 49,
+      "pdf_page": 68,
       "domain_page": 3
     },
     {
@@ -719,7 +719,7 @@
         "NLP"
       ],
       "subtopic": "视觉感知与三维场景",
-      "pdf_page": 50,
+      "pdf_page": 69,
       "domain_page": 4
     },
     {
@@ -744,7 +744,7 @@
         "NLP"
       ],
       "subtopic": "具身决策与动作推理",
-      "pdf_page": 26,
+      "pdf_page": 35,
       "domain_page": 4
     },
     {
@@ -767,7 +767,7 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 44,
+      "pdf_page": 53,
       "domain_page": 22
     },
     {
@@ -796,7 +796,7 @@
         "ML"
       ],
       "subtopic": "视觉感知与三维场景",
-      "pdf_page": 51,
+      "pdf_page": 70,
       "domain_page": 5
     },
     {
@@ -843,7 +843,7 @@
         "NLP"
       ],
       "subtopic": "图像重建与视频生成",
-      "pdf_page": 55,
+      "pdf_page": 74,
       "domain_page": 9
     },
     {
@@ -868,7 +868,7 @@
         "NLP"
       ],
       "subtopic": "具身决策与动作推理",
-      "pdf_page": 25,
+      "pdf_page": 34,
       "domain_page": 3
     },
     {
@@ -914,7 +914,7 @@
         "NLP"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 43,
+      "pdf_page": 52,
       "domain_page": 21
     },
     {
@@ -962,7 +962,7 @@
         "NLP"
       ],
       "subtopic": "具身决策与动作推理",
-      "pdf_page": 23,
+      "pdf_page": 32,
       "domain_page": 1
     },
     {
@@ -986,7 +986,7 @@
         "NLP"
       ],
       "subtopic": "具身决策与动作推理",
-      "pdf_page": 24,
+      "pdf_page": 33,
       "domain_page": 2
     },
     {
@@ -1010,7 +1010,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 90,
+      "pdf_page": 118,
       "domain_page": 14
     },
     {
@@ -1034,7 +1034,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 91,
+      "pdf_page": 119,
       "domain_page": 15
     },
     {
@@ -1058,7 +1058,7 @@
         "NLP"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 27,
+      "pdf_page": 36,
       "domain_page": 5
     },
     {
@@ -1082,7 +1082,7 @@
         "NLP"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 28,
+      "pdf_page": 37,
       "domain_page": 6
     },
     {
@@ -1106,7 +1106,7 @@
         "NLP"
       ],
       "subtopic": "定位、分割与场景图",
-      "pdf_page": 56,
+      "pdf_page": 75,
       "domain_page": 10
     },
     {
@@ -1130,7 +1130,7 @@
         "NLP"
       ],
       "subtopic": "定位、分割与场景图",
-      "pdf_page": 57,
+      "pdf_page": 76,
       "domain_page": 11
     },
     {
@@ -1153,7 +1153,7 @@
         "ML"
       ],
       "subtopic": "定位、分割与场景图",
-      "pdf_page": 58,
+      "pdf_page": 77,
       "domain_page": 12
     },
     {
@@ -1176,7 +1176,7 @@
         "NLP"
       ],
       "subtopic": "定位、分割与场景图",
-      "pdf_page": 59,
+      "pdf_page": 78,
       "domain_page": 13
     },
     {
@@ -1199,7 +1199,7 @@
         "NLP"
       ],
       "subtopic": "定位、分割与场景图",
-      "pdf_page": 60,
+      "pdf_page": 79,
       "domain_page": 14
     },
     {
@@ -1222,7 +1222,7 @@
         "ML"
       ],
       "subtopic": "图像重建与视频生成",
-      "pdf_page": 52,
+      "pdf_page": 71,
       "domain_page": 6
     },
     {
@@ -1276,7 +1276,7 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 45,
+      "pdf_page": 54,
       "domain_page": 23
     },
     {
@@ -1299,7 +1299,7 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 46,
+      "pdf_page": 55,
       "domain_page": 24
     },
     {
@@ -1326,7 +1326,7 @@
         "CV"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 29,
+      "pdf_page": 38,
       "domain_page": 7
     },
     {
@@ -1353,7 +1353,7 @@
         "CV"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 30,
+      "pdf_page": 39,
       "domain_page": 8
     },
     {
@@ -1380,7 +1380,7 @@
         "CV"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 31,
+      "pdf_page": 40,
       "domain_page": 9
     },
     {
@@ -1408,7 +1408,7 @@
         "NLP"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 32,
+      "pdf_page": 41,
       "domain_page": 10
     },
     {
@@ -1436,7 +1436,7 @@
         "NLP"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 39,
+      "pdf_page": 48,
       "domain_page": 17
     },
     {
@@ -1464,7 +1464,7 @@
         "NLP"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 33,
+      "pdf_page": 42,
       "domain_page": 11
     },
     {
@@ -1492,7 +1492,7 @@
         "NLP"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 34,
+      "pdf_page": 43,
       "domain_page": 12
     },
     {
@@ -1520,7 +1520,7 @@
         "NLP"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 35,
+      "pdf_page": 44,
       "domain_page": 13
     },
     {
@@ -1549,7 +1549,7 @@
         "NLP"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 36,
+      "pdf_page": 45,
       "domain_page": 14
     },
     {
@@ -1577,7 +1577,7 @@
         "CV"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 37,
+      "pdf_page": 46,
       "domain_page": 15
     },
     {
@@ -1604,7 +1604,7 @@
         "CV"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 38,
+      "pdf_page": 47,
       "domain_page": 16
     },
     {
@@ -1631,7 +1631,7 @@
         "CV"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 40,
+      "pdf_page": 49,
       "domain_page": 18
     },
     {
@@ -1659,7 +1659,7 @@
         "NLP"
       ],
       "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 41,
+      "pdf_page": 50,
       "domain_page": 19
     },
     {
@@ -1687,7 +1687,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 80,
+      "pdf_page": 108,
       "domain_page": 4
     },
     {
@@ -1715,7 +1715,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 81,
+      "pdf_page": 109,
       "domain_page": 5
     },
     {
@@ -1743,7 +1743,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 82,
+      "pdf_page": 110,
       "domain_page": 6
     },
     {
@@ -1771,7 +1771,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 83,
+      "pdf_page": 111,
       "domain_page": 7
     },
     {
@@ -1799,7 +1799,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 84,
+      "pdf_page": 112,
       "domain_page": 8
     },
     {
@@ -1827,7 +1827,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 85,
+      "pdf_page": 113,
       "domain_page": 9
     },
     {
@@ -1856,7 +1856,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 86,
+      "pdf_page": 114,
       "domain_page": 10
     },
     {
@@ -1884,7 +1884,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 87,
+      "pdf_page": 115,
       "domain_page": 11
     },
     {
@@ -1912,7 +1912,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 88,
+      "pdf_page": 116,
       "domain_page": 12
     },
     {
@@ -1940,7 +1940,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 89,
+      "pdf_page": 117,
       "domain_page": 13
     },
     {
@@ -1968,7 +1968,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 92,
+      "pdf_page": 120,
       "domain_page": 16
     },
     {
@@ -1996,7 +1996,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 93,
+      "pdf_page": 121,
       "domain_page": 17
     },
     {
@@ -2024,7 +2024,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 94,
+      "pdf_page": 122,
       "domain_page": 18
     },
     {
@@ -2052,7 +2052,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 95,
+      "pdf_page": 123,
       "domain_page": 19
     },
     {
@@ -2080,7 +2080,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 96,
+      "pdf_page": 124,
       "domain_page": 20
     },
     {
@@ -2108,7 +2108,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 97,
+      "pdf_page": 125,
       "domain_page": 21
     },
     {
@@ -2136,7 +2136,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 98,
+      "pdf_page": 126,
       "domain_page": 22
     },
     {
@@ -2164,7 +2164,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 99,
+      "pdf_page": 127,
       "domain_page": 23
     },
     {
@@ -2192,7 +2192,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 100,
+      "pdf_page": 128,
       "domain_page": 24
     },
     {
@@ -2220,7 +2220,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 101,
+      "pdf_page": 129,
       "domain_page": 25
     },
     {
@@ -2248,7 +2248,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 102,
+      "pdf_page": 130,
       "domain_page": 26
     },
     {
@@ -2275,7 +2275,7 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 63,
+      "pdf_page": 82,
       "domain_page": 17
     },
     {
@@ -2302,7 +2302,7 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 64,
+      "pdf_page": 83,
       "domain_page": 18
     },
     {
@@ -2327,7 +2327,7 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 65,
+      "pdf_page": 84,
       "domain_page": 19
     },
     {
@@ -2352,7 +2352,7 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 66,
+      "pdf_page": 85,
       "domain_page": 20
     },
     {
@@ -2380,7 +2380,7 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 67,
+      "pdf_page": 86,
       "domain_page": 21
     },
     {
@@ -2407,7 +2407,7 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 68,
+      "pdf_page": 87,
       "domain_page": 22
     },
     {
@@ -2432,7 +2432,7 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 69,
+      "pdf_page": 88,
       "domain_page": 23
     },
     {
@@ -2457,7 +2457,7 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 70,
+      "pdf_page": 89,
       "domain_page": 24
     },
     {
@@ -2484,7 +2484,7 @@
         "ML"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 71,
+      "pdf_page": 90,
       "domain_page": 25
     },
     {
@@ -2509,7 +2509,7 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 72,
+      "pdf_page": 91,
       "domain_page": 26
     },
     {
@@ -2536,7 +2536,7 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 73,
+      "pdf_page": 92,
       "domain_page": 27
     },
     {
@@ -2563,7 +2563,7 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 74,
+      "pdf_page": 93,
       "domain_page": 28
     },
     {
@@ -2588,7 +2588,7 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 75,
+      "pdf_page": 94,
       "domain_page": 29
     },
     {
@@ -2615,42 +2615,1100 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 76,
+      "pdf_page": 95,
       "domain_page": 30
+    },
+    {
+      "id": "29-01",
+      "kind": "图文",
+      "topic": "智能体工作流与记忆检索",
+      "title": "MMGraph-Agent 多模态知识超图检索与动态记忆",
+      "file": "figures/papers/29-01.png",
+      "sources": [
+        {
+          "note": 29,
+          "url": "https://www.xiaohongshu.com/explore/6af50a1c0000000024033859",
+          "page": 1,
+          "author": "科研配图不秃头😏",
+          "profile": "https://www.xiaohongshu.com/user/profile/68805d57000000001e03a394",
+          "note_title": "那些让审稿人一眼惊艳的科研绘图（27）"
+        }
+      ],
+      "width": 1547,
+      "height": 1080,
+      "paper_title": "MMGraph-Agent: Agentic Multimodal RAG via Cache-Inspired Multimodal Knowledge HyperGraphs",
+      "domain": "AI",
+      "related_domains": [
+        "NLP",
+        "CV"
+      ],
+      "subtopic": "智能体工作流与记忆检索",
+      "collected_on": "2026-12-19",
+      "pdf_page": 56,
+      "domain_page": 25
+    },
+    {
+      "id": "30-01",
+      "kind": "图文",
+      "topic": "时序分析与模型适配",
+      "title": "CrossAD 跨尺度重建与跨窗口时序异常检测",
+      "file": "figures/papers/30-01.png",
+      "sources": [
+        {
+          "note": 30,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/69533caa000000001d03cb37",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "NeurIPS时序异常检测｜多巴胺配色学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1287,
+      "paper_title": "CrossAD: Time Series Anomaly Detection with Cross-scale Associations and Cross-window Modeling",
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "时序分析与模型适配",
+      "collected_on": "2026-12-19",
+      "pdf_page": 23,
+      "domain_page": 23
+    },
+    {
+      "id": "31-01",
+      "kind": "图文",
+      "topic": "序列推荐与用户建模",
+      "title": "LLM2Rec 协同微调、物品嵌入与序列推荐",
+      "file": "figures/papers/31-01.png",
+      "sources": [
+        {
+          "note": 31,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/694df18f000000002203a330",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "LLM时序推荐论文绘图｜简约风格学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1213,
+      "paper_title": "LLM2Rec: Large Language Models Are Powerful Embedding Models for Sequential Recommendation",
+      "domain": "ML",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "序列推荐与用户建模",
+      "collected_on": "2026-12-19",
+      "pdf_page": 27,
+      "domain_page": 27
+    },
+    {
+      "id": "32-01",
+      "kind": "图文",
+      "topic": "实体与关系抽取",
+      "title": "基于语义检索的多模态关系抽取",
+      "file": "figures/papers/32-01.png",
+      "sources": [
+        {
+          "note": 32,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/694b4f970000000019027d8d",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "EMNLP多模态关系挖掘｜简洁绘图学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1350,
+      "paper_title": "Retrieval over Classification: Integrating Relation Semantics for Multimodal Relation Extraction",
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "实体与关系抽取",
+      "collected_on": "2026-12-19",
+      "pdf_page": 131,
+      "domain_page": 27
+    },
+    {
+      "id": "33-01",
+      "kind": "图文",
+      "topic": "时序分析与模型适配",
+      "title": "VT-FSL 通过图文提示与合成样本进行小样本学习",
+      "file": "figures/papers/33-01.png",
+      "sources": [
+        {
+          "note": 33,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6949f7e7000000001b033935",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "NIPS25之多模态高质感绘图｜风格学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1204,
+      "paper_title": "VT-FSL: Bridging Vision and Text with LLMs for Few-Shot Learning",
+      "domain": "ML",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "时序分析与模型适配",
+      "collected_on": "2026-12-19",
+      "pdf_page": 24,
+      "domain_page": 24
+    },
+    {
+      "id": "34-01",
+      "kind": "图文",
+      "topic": "语言模型推理、检索与表征",
+      "title": "自回归奖励引导的语言模型表征编辑",
+      "file": "figures/papers/34-01.png",
+      "sources": [
+        {
+          "note": 34,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/69378767000000001e032504",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "LLM知识编辑层次感配色绘图｜风格学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1201,
+      "paper_title": "Detoxifying Large Language Models via Autoregressive Reward Guided Representation Editing",
+      "domain": "NLP",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "语言模型推理、检索与表征",
+      "collected_on": "2026-12-19",
+      "pdf_page": 136,
+      "domain_page": 32
+    },
+    {
+      "id": "35-01",
+      "kind": "图文",
+      "topic": "实体与关系抽取",
+      "title": "MMoE 多层混合专家与多模态实体链接",
+      "file": "figures/papers/35-01.png",
+      "sources": [
+        {
+          "note": 35,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/692fa9ff000000000d00f577",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "KDD2025之多模态链接预测｜绘图学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1361,
+      "paper_title": "Multi-level Mixture of Experts for Multimodal Entity Linking",
+      "domain": "NLP",
+      "related_domains": [
+        "ML",
+        "CV"
+      ],
+      "subtopic": "实体与关系抽取",
+      "collected_on": "2026-12-19",
+      "pdf_page": 132,
+      "domain_page": 28
+    },
+    {
+      "id": "36-01",
+      "kind": "图文",
+      "topic": "智能体工作流与记忆检索",
+      "title": "LightMem 分层记忆与检索增强生成",
+      "file": "figures/papers/36-01.png",
+      "sources": [
+        {
+          "note": 36,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/692e5a82000000001f00ca44",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "NeurIPS25高质量LLM论文绘图｜风格学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1451,
+      "paper_title": "LIGHTMEM: LIGHTWEIGHT AND EFFICIENT MEMORY-AUGMENTED GENERATION",
+      "domain": "AI",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "智能体工作流与记忆检索",
+      "collected_on": "2026-12-19",
+      "pdf_page": 57,
+      "domain_page": 26
+    },
+    {
+      "id": "37-01",
+      "kind": "图文",
+      "topic": "实体与关系抽取",
+      "title": "UMAEA 视觉模态缺失与歧义下的实体对齐",
+      "file": "figures/papers/37-01.png",
+      "sources": [
+        {
+          "note": 37,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/692d03c4000000001f00d1f8",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "科研绘图学习｜多模态命名实体识别任务‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1422,
+      "paper_title": "Rethinking Uncertainly Missing and Ambiguous Visual Modality in Multi-Modal Entity Alignment",
+      "domain": "NLP",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "实体与关系抽取",
+      "collected_on": "2026-12-19",
+      "pdf_page": 133,
+      "domain_page": 29
+    },
+    {
+      "id": "38-01",
+      "kind": "图文",
+      "topic": "行人重识别与视觉适配",
+      "title": "终身行人重识别中的分布对齐与原型学习",
+      "file": "figures/papers/38-01.png",
+      "sources": [
+        {
+          "note": 38,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6923c1d4000000000d03b60b",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "TPAMI25高质量论文绘图｜ReID任务学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1336,
+      "paper_title": "Distribution-aware Knowledge Aligning and Prototyping for Non-exemplar Lifelong Person Re-Identification",
+      "domain": "CV",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "行人重识别与视觉适配",
+      "collected_on": "2026-12-19",
+      "pdf_page": 96,
+      "domain_page": 31
+    },
+    {
+      "id": "39-01",
+      "kind": "图文",
+      "topic": "语言模型推理、检索与表征",
+      "title": "FORGE 生成式检索的语义标识符构建",
+      "file": "figures/papers/39-01.png",
+      "sources": [
+        {
+          "note": 39,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/691fda2b000000001b0272fd",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "NeurIPS25大规模生成式检索｜绘图学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1129,
+      "paper_title": "FORGE: Forming Semantic Identifiers for Generative Retrieval in Industrial Datasets",
+      "domain": "NLP",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "语言模型推理、检索与表征",
+      "collected_on": "2026-12-19",
+      "pdf_page": 137,
+      "domain_page": 33
+    },
+    {
+      "id": "40-01",
+      "kind": "图文",
+      "topic": "多模态搜索与科学应用",
+      "title": "MEPNet 医学实体提示与脑部 CT 报告生成",
+      "file": "figures/papers/40-01.png",
+      "sources": [
+        {
+          "note": 40,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/691d77b000000000190263ef",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "AAAI25 Oral｜LLM驱动多模态提示学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1379,
+      "paper_title": "MEPNet: Medical Entity-Balanced Prompting Network for Brain CT Report Generation",
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "多模态搜索与科学应用",
+      "collected_on": "2026-12-19",
+      "pdf_page": 64,
+      "domain_page": 33
+    },
+    {
+      "id": "41-01",
+      "kind": "图文",
+      "topic": "序列推荐与用户建模",
+      "title": "跨场景用户兴趣建模与推荐推理",
+      "file": "figures/papers/41-01.png",
+      "sources": [
+        {
+          "note": 41,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/690c06c40000000007002f3c",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "momo上neruips了 | XHS跨场景用户建模‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1417,
+      "paper_title": "CROSS-SCENARIO UNIFIED MODELING OF USER INTERESTS AT BILLION SCALE",
+      "domain": "ML",
+      "related_domains": [
+        "AI",
+        "NLP"
+      ],
+      "subtopic": "序列推荐与用户建模",
+      "collected_on": "2026-12-19",
+      "pdf_page": 28,
+      "domain_page": 28
+    },
+    {
+      "id": "42-01",
+      "kind": "图文",
+      "topic": "时序分析与模型适配",
+      "title": "多源主动域迁移中的域偏移估计与样本选择",
+      "file": "figures/papers/42-01.png",
+      "sources": [
+        {
+          "note": 42,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/690ab3c800000000030344bc",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "CVPR绝佳渐变色系绘图｜学习🀄️顶会‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1360,
+      "paper_title": "Revisiting the Domain Shift and Sample Uncertainty in Multi-source Active Domain Transfer",
+      "domain": "ML",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "时序分析与模型适配",
+      "collected_on": "2026-12-19",
+      "pdf_page": 25,
+      "domain_page": 25
+    },
+    {
+      "id": "43-01",
+      "kind": "图文",
+      "topic": "行人重识别与视觉适配",
+      "title": "免重建索引的行人重识别与兼容表征学习",
+      "file": "figures/papers/43-01.png",
+      "sources": [
+        {
+          "note": 43,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/690964530000000003011086",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "CVPR24行人重识别框架论文绘图！学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1133,
+      "paper_title": "Learning Continual Compatible Representation for Re-indexing Free Lifelong Person Re-identification",
+      "domain": "CV",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "行人重识别与视觉适配",
+      "collected_on": "2026-12-19",
+      "pdf_page": 97,
+      "domain_page": 32
+    },
+    {
+      "id": "44-01",
+      "kind": "图文",
+      "topic": "智能体工作流与记忆检索",
+      "title": "智能体工作流的图结构生成与评估",
+      "file": "figures/papers/44-01.png",
+      "sources": [
+        {
+          "note": 44,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6908191e000000000303b71e",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "ICLR25之Agentic工作流论文绘图！学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1382,
+      "paper_title": "BENCHMARKING AGENTIC WORKFLOW GENERATION",
+      "domain": "AI",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "智能体工作流与记忆检索",
+      "collected_on": "2026-12-19",
+      "pdf_page": 58,
+      "domain_page": 27
+    },
+    {
+      "id": "45-01",
+      "kind": "图文",
+      "topic": "语言模型推理、检索与表征",
+      "title": "缺失模态下的自蒸馏、交叉注意力与情感分析",
+      "file": "figures/papers/45-01.png",
+      "sources": [
+        {
+          "note": 45,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/690182940000000005012684",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "ICASSP25多模态建模｜结构饱满绘图学习‼️"
+        }
+      ],
+      "width": 1161,
+      "height": 1080,
+      "paper_title": "Enhancing Multimodal Sentiment Analysis for Missing Modality through Self-Distillation and Unified Modality Cross-Attention",
+      "domain": "NLP",
+      "related_domains": [
+        "CV",
+        "ML"
+      ],
+      "subtopic": "语言模型推理、检索与表征",
+      "collected_on": "2026-12-19",
+      "pdf_page": 138,
+      "domain_page": 34
+    },
+    {
+      "id": "46-01",
+      "kind": "图文",
+      "topic": "视觉生成、分割与恢复",
+      "title": "StoryWeaver 故事角色定制与视觉一致性",
+      "file": "figures/papers/46-01.png",
+      "sources": [
+        {
+          "note": 46,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/69002e980000000005011599",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "AAAI25故事可视化框架｜绸密绘风学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1347,
+      "paper_title": "StoryWeaver: A Unified World Model for Knowledge-Enhanced Story Character Customization",
+      "domain": "CV",
+      "related_domains": [
+        "AI",
+        "NLP"
+      ],
+      "subtopic": "视觉生成、分割与恢复",
+      "collected_on": "2026-12-19",
+      "pdf_page": 103,
+      "domain_page": 38
+    },
+    {
+      "id": "47-01",
+      "kind": "图文",
+      "topic": "智能体工作流与记忆检索",
+      "title": "AgentInit 多智能体的专长分配与协作初始化",
+      "file": "figures/papers/47-01.png",
+      "sources": [
+        {
+          "note": 47,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68fed3090000000003037836",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "EMNLP25多智能体协同｜简洁绘图学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1143,
+      "paper_title": "AgentInit: Initializing LLM-based Multi-Agent Systems via Diversity and Expertise Orchestration for Effective and Efficient Collaboration",
+      "domain": "AI",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "智能体工作流与记忆检索",
+      "collected_on": "2026-12-19",
+      "pdf_page": 59,
+      "domain_page": 28
+    },
+    {
+      "id": "48-01",
+      "kind": "图文",
+      "topic": "序列推荐与用户建模",
+      "title": "CaDRec 上下文建模与推荐去偏",
+      "file": "figures/papers/48-01.png",
+      "sources": [
+        {
+          "note": 48,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68f6f80c0000000007000bef",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "SIGIR去偏推荐｜简约舒适配色绘图学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1356,
+      "paper_title": "CaDRec: Contextualized and Debiased Recommender Model",
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "序列推荐与用户建模",
+      "collected_on": "2026-12-19",
+      "pdf_page": 29,
+      "domain_page": 29
+    },
+    {
+      "id": "49-01",
+      "kind": "图文",
+      "topic": "多模态搜索与科学应用",
+      "title": "COMPASS 基于知识图谱的会话推荐与偏好推理",
+      "file": "figures/papers/49-01.png",
+      "sources": [
+        {
+          "note": 49,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68f5af99000000000700e1bc",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "ICDM25LLM会话推荐｜简洁风绘图学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1227,
+      "paper_title": "Reasoning over User Preferences: Knowledge Graph-Augmented LLMs for Explainable Conversational Recommendations",
+      "domain": "AI",
+      "related_domains": [
+        "ML",
+        "NLP"
+      ],
+      "subtopic": "多模态搜索与科学应用",
+      "collected_on": "2026-12-19",
+      "pdf_page": 62,
+      "domain_page": 31
+    },
+    {
+      "id": "50-01",
+      "kind": "图文",
+      "topic": "序列推荐与用户建模",
+      "title": "HyMiRec 多兴趣编码与大语言模型序列推荐",
+      "file": "figures/papers/50-01.png",
+      "sources": [
+        {
+          "note": 50,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68f4648700000000070230f3",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "xhs团队的LLM序列推荐论文｜简约风学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1355,
+      "paper_title": "HyMiRec: A Hybrid Multi-interest Learning Framework for LLM-based Sequential Recommendation",
+      "domain": "ML",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "序列推荐与用户建模",
+      "collected_on": "2026-12-19",
+      "pdf_page": 30,
+      "domain_page": 30
+    },
+    {
+      "id": "51-01",
+      "kind": "图文",
+      "topic": "序列推荐与用户建模",
+      "title": "偏好衰减与离散扩散推荐",
+      "file": "figures/papers/51-01.png",
+      "sources": [
+        {
+          "note": 51,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68f2fe5d000000000700d3ec",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "NeurPS25扩散推荐模型｜粉色系绘图学习！"
+        }
+      ],
+      "width": 1080,
+      "height": 1451,
+      "paper_title": "Fading to Grow: Growing Preference Ratios via Preference Fading Discrete Diffusion for Recommendation",
+      "domain": "ML",
+      "related_domains": [],
+      "subtopic": "序列推荐与用户建模",
+      "collected_on": "2026-12-19",
+      "pdf_page": 31,
+      "domain_page": 31
+    },
+    {
+      "id": "52-01",
+      "kind": "图文",
+      "topic": "实体与关系抽取",
+      "title": "基于实体对齐翻译的零样本跨语言命名实体识别",
+      "file": "figures/papers/52-01.png",
+      "sources": [
+        {
+          "note": 52,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68f1adbd000000000703b4fa",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "EMNLP25多巴胺配色绘图｜学习🀄顶会‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1349,
+      "paper_title": "Zero-shot Cross-lingual NER via Mitigating Language Difference: An Entity-aligned Translation Perspective",
+      "domain": "NLP",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "实体与关系抽取",
+      "collected_on": "2026-12-19",
+      "pdf_page": 134,
+      "domain_page": 30
+    },
+    {
+      "id": "53-01",
+      "kind": "图文",
+      "topic": "智能体工作流与记忆检索",
+      "title": "MAS² 多智能体系统的自动构建、配置与纠错",
+      "file": "figures/papers/53-01.png",
+      "sources": [
+        {
+          "note": 53,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68f062e2000000000501219a",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "高质量多智能体论文绘图｜草图绘风学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1265,
+      "paper_title": "MAS^2 : SELF-GENERATIVE, SELF-CONFIGURING, SELF-RECTIFYING MULTI-AGENT SYSTEMS",
+      "domain": "AI",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "智能体工作流与记忆检索",
+      "collected_on": "2026-12-19",
+      "pdf_page": 60,
+      "domain_page": 29
+    },
+    {
+      "id": "54-01",
+      "kind": "图文",
+      "topic": "时序分析与模型适配",
+      "title": "LatentEvolve 潜空间检索与记忆巩固",
+      "file": "figures/papers/54-01.png",
+      "sources": [
+        {
+          "note": 54,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68ef17a800000000050331c3",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "Multi-Agent的手绘风科研绘图！学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1323,
+      "paper_title": "LATENTEVOLVE: SELF-EVOLVING TEST-TIME SCALING IN LATENT SPACE",
+      "domain": "ML",
+      "related_domains": [
+        "AI",
+        "NLP"
+      ],
+      "subtopic": "时序分析与模型适配",
+      "collected_on": "2026-12-19",
+      "pdf_page": 26,
+      "domain_page": 26
+    },
+    {
+      "id": "55-01",
+      "kind": "图文",
+      "topic": "实体与关系抽取",
+      "title": "结构感知对齐微调与知识图谱补全",
+      "file": "figures/papers/55-01.png",
+      "sources": [
+        {
+          "note": 55,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68bf9418000000001c012d9f",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "EMNLP-25的高级感渐变色绘图风格学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1153,
+      "paper_title": "Enhancing Large Language Model for Knowledge Graph Completion via Structure-Aware Alignment-Tuning",
+      "domain": "NLP",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "实体与关系抽取",
+      "collected_on": "2026-12-19",
+      "pdf_page": 135,
+      "domain_page": 31
+    },
+    {
+      "id": "56-01",
+      "kind": "图文",
+      "topic": "语言模型推理、检索与表征",
+      "title": "个性化多跳推理中的显式与隐式记忆",
+      "file": "figures/papers/56-01.png",
+      "sources": [
+        {
+          "note": 56,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68be4eb0000000001d01fba0",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "大模型绘图这块还得看EMNLP！狠狠学‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1355,
+      "paper_title": "Explicit v.s. Implicit Memory: Exploring Multi-hop Complex Reasoning Over Personalized Information",
+      "domain": "NLP",
+      "related_domains": [
+        "AI"
+      ],
+      "subtopic": "语言模型推理、检索与表征",
+      "collected_on": "2026-12-19",
+      "pdf_page": 139,
+      "domain_page": 35
+    },
+    {
+      "id": "57-01",
+      "kind": "图文",
+      "topic": "行人重识别与视觉适配",
+      "title": "Spotlighter 图文代表性词元挖掘与提示调优",
+      "file": "figures/papers/57-01.png",
+      "sources": [
+        {
+          "note": 57,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68bcfd9d000000001d02f793",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "大模型绘图还得看EMNLP！学习🀄顶会‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1401,
+      "paper_title": "Spotlighter: Revisiting Prompt Tuning from a Representative Mining View",
+      "domain": "CV",
+      "related_domains": [
+        "ML",
+        "NLP"
+      ],
+      "subtopic": "行人重识别与视觉适配",
+      "collected_on": "2026-12-19",
+      "pdf_page": 98,
+      "domain_page": 33
+    },
+    {
+      "id": "58-01",
+      "kind": "图文",
+      "topic": "视觉生成、分割与恢复",
+      "title": "多项选择题中语义一致的图像选项生成",
+      "file": "figures/papers/58-01.png",
+      "sources": [
+        {
+          "note": 58,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68b414cc000000001b037716",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "EMNLP-25｜多模态大模型绘图学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1103,
+      "paper_title": "Beyond the Textual: Generating Coherent Visual Options for MCQs",
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "视觉生成、分割与恢复",
+      "collected_on": "2026-12-19",
+      "pdf_page": 104,
+      "domain_page": 39
+    },
+    {
+      "id": "59-01",
+      "kind": "图文",
+      "topic": "多模态搜索与科学应用",
+      "title": "UniECS 电商搜索中的门控跨模态融合",
+      "file": "figures/papers/59-01.png",
+      "sources": [
+        {
+          "note": 59,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68b11a19000000001b031217",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "CIKM-25｜电商搜索论文绘图鉴赏学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1158,
+      "paper_title": "UniECS: Unified Multimodal E-Commerce Search Framework with Gated Cross-modal Fusion",
+      "domain": "AI",
+      "related_domains": [
+        "NLP",
+        "CV"
+      ],
+      "subtopic": "多模态搜索与科学应用",
+      "collected_on": "2026-12-19",
+      "pdf_page": 63,
+      "domain_page": 32
+    },
+    {
+      "id": "60-01",
+      "kind": "图文",
+      "topic": "行人重识别与视觉适配",
+      "title": "长尾分布下视觉语言模型的动态提示路由",
+      "file": "figures/papers/60-01.png",
+      "sources": [
+        {
+          "note": 60,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68ae741a000000001c030542",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "EMNLP-25｜大模型论文绘图鉴赏学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1129,
+      "paper_title": "LLM-empowered Dynamic Prompt Routing for Vision-Language Models Tuning under Long-Tailed Distributions",
+      "domain": "CV",
+      "related_domains": [
+        "ML",
+        "NLP"
+      ],
+      "subtopic": "行人重识别与视觉适配",
+      "collected_on": "2026-12-19",
+      "pdf_page": 99,
+      "domain_page": 34
+    },
+    {
+      "id": "61-01",
+      "kind": "图文",
+      "topic": "智能体工作流与记忆检索",
+      "title": "SurveyGen-I 综述写作中的动态规划与记忆检索",
+      "file": "figures/papers/61-01.png",
+      "sources": [
+        {
+          "note": 61,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68aa7b4f000000001d0341c1",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "EMNLP之草绘风大模型科研绘图学习‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1448,
+      "paper_title": "SurveyGen-I: Consistent Scientific Survey Generation with Evolving Plans and Memory-Guided Writing",
+      "domain": "AI",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "智能体工作流与记忆检索",
+      "collected_on": "2026-12-19",
+      "pdf_page": 61,
+      "domain_page": 30
+    },
+    {
+      "id": "62-01",
+      "kind": "图文",
+      "topic": "行人重识别与视觉适配",
+      "title": "CLIP 引导的污染样本分离与后门防御",
+      "file": "figures/papers/62-01.png",
+      "sources": [
+        {
+          "note": 62,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/686f52b0000000000d01971e",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "MM25高分论文绘图风格！学习🀄️顶会‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1222,
+      "paper_title": "CLIP-Guided Backdoor Defense through Entropy-Based Poisoned Dataset Separation",
+      "domain": "CV",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "行人重识别与视觉适配",
+      "collected_on": "2026-12-19",
+      "pdf_page": 100,
+      "domain_page": 35
+    },
+    {
+      "id": "63-01",
+      "kind": "图文",
+      "topic": "视觉生成、分割与恢复",
+      "title": "DeRIS 指代表达分割中的感知与认知解耦",
+      "file": "figures/papers/63-01.png",
+      "sources": [
+        {
+          "note": 63,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/686dfbb1000000001201450e",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "ICCV极致清爽的论文绘图风格！🎯顶会‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1453,
+      "paper_title": "DeRIS: Decoupling Perception and Cognition for Enhanced Referring Image Segmentation through Loopback Synergy",
+      "domain": "CV",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "视觉生成、分割与恢复",
+      "collected_on": "2026-12-19",
+      "pdf_page": 101,
+      "domain_page": 36
+    },
+    {
+      "id": "64-01",
+      "kind": "图文",
+      "topic": "视觉生成、分割与恢复",
+      "title": "FrDiff 频域扩散与无配对图像去雾",
+      "file": "figures/papers/64-01.png",
+      "sources": [
+        {
+          "note": 64,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/686cdfd30000000010013139",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "CV的高质量论文绘图总是亮眼！🎯顶会‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1127,
+      "paper_title": "Frequency Domain-Based Diffusion Model for Unpaired Image Dehazing",
+      "domain": "CV",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "视觉生成、分割与恢复",
+      "collected_on": "2026-12-19",
+      "pdf_page": 102,
+      "domain_page": 37
+    },
+    {
+      "id": "65-01",
+      "kind": "图文",
+      "topic": "多模态搜索与科学应用",
+      "title": "ViEEG 层次神经编码与脑电视觉解码",
+      "file": "figures/papers/65-01.png",
+      "sources": [
+        {
+          "note": 65,
+          "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/686a2b6a000000000b02ec44",
+          "page": 1,
+          "author": "莱昂的科研日记",
+          "profile": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c",
+          "note_title": "MM25最新高质量论文绘图！学习🎯顶会‼️"
+        }
+      ],
+      "width": 1080,
+      "height": 1258,
+      "paper_title": "ViEEG: Hierarchical Neural Coding with Cross-Modal Progressive Enhancement for EEG-Based Visual Decoding",
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "ML"
+      ],
+      "subtopic": "多模态搜索与科学应用",
+      "collected_on": "2026-12-19",
+      "pdf_page": 65,
+      "domain_page": 34
     }
   ],
   "domains": {
     "ML": {
       "name": "机器学习",
-      "description": "蒸馏、模型压缩、图学习与生成方法，附图结构可视化示例",
-      "count": 22,
+      "description": "模型压缩、时序分析、图学习、推荐系统与生成方法",
+      "count": 31,
       "pdf": "domains/ML/PaperFigure-ML.pdf",
       "first_page": 1,
-      "last_page": 22
+      "last_page": 31
     },
     "AI": {
       "name": "智能系统与科学应用",
-      "description": "动作预测、具身决策、多模态推理和科学应用",
-      "count": 24,
+      "description": "具身决策、多智能体协作、记忆检索与科学应用",
+      "count": 34,
       "pdf": "domains/AI/PaperFigure-AI.pdf",
-      "first_page": 23,
-      "last_page": 46
+      "first_page": 32,
+      "last_page": 65
     },
     "CV": {
       "name": "计算机视觉",
-      "description": "视频检索、图像恢复、视觉感知、场景图与分割",
-      "count": 30,
+      "description": "视频检索、行人重识别、视觉生成、图像恢复与分割",
+      "count": 39,
       "pdf": "domains/CV/PaperFigure-CV.pdf",
-      "first_page": 47,
-      "last_page": 76
+      "first_page": 66,
+      "last_page": 104
     },
     "NLP": {
       "name": "自然语言处理",
-      "description": "图文语义核验、词元定位与视觉语言模型解码",
-      "count": 26,
+      "description": "图文语义核验、实体与关系抽取、语言模型推理和解码",
+      "count": 35,
       "pdf": "domains/NLP/PaperFigure-NLP.pdf",
-      "first_page": 77,
-      "last_page": 102
+      "first_page": 105,
+      "last_page": 139
     }
-  }
+  },
+  "updated_on": "2026-12-19",
+  "profiles": [
+    {
+      "name": "爱科研的堂堂",
+      "url": "https://www.xiaohongshu.com/user/profile/676018670000000018014725"
+    },
+    {
+      "name": "科研配图不秃头😏",
+      "url": "https://www.xiaohongshu.com/user/profile/68805d57000000001e03a394"
+    },
+    {
+      "name": "莱昂的科研日记",
+      "url": "https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c"
+    }
+  ]
 }
