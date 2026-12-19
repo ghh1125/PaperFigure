@@ -160,16 +160,16 @@
 | [AI](../AI/README.md) | 130 | 147-01 | [CAD 程序审查中的图像理解与错误反馈](../../figures/leon/147-01.png) |
 | [AI](../AI/README.md) | 131 | 147-02 | [CADReview 图像程序配对、错误构造与反馈标注](../../figures/leon/147-02.png) |
 | [AI](../AI/README.md) | 132 | 147-04 | [CAD 视觉编码与程序审查模型的分阶段训练](../../figures/leon/147-04.png) |
-| [AI](../AI/README.md) | 150 | 79-01 | [视觉语言智能体协作定位与动态社交网络](../../figures/leon/79-01.png) |
-| [AI](../AI/README.md) | 156 | 29-01 | [MMGraph-Agent 多模态知识超图检索与动态记忆](../../figures/papers/29-01.png) |
-| [AI](../AI/README.md) | 162 | 125-01 | [WebAgent 感知、规划与网页操作循环](../../figures/leon/125-01.png) |
-| [AI](../AI/README.md) | 163 | 125-02 | [网页智能体的页面理解、推理与行动](../../figures/leon/125-02.png) |
-| [AI](../AI/README.md) | 166 | 130-02 | [NovelSeek 在科学任务中的分工与应用](../../figures/leon/130-02.png) |
-| [AI](../AI/README.md) | 169 | 66-09 | [FaGeL 从织物传感到家居控制与反馈](../../figures/collections/66-09.png) |
-| [AI](../AI/README.md) | 170 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](../../figures/collections/67-08.png) |
-| [AI](../AI/README.md) | 171 | 67-09 | [机器人场景仿真、轨迹规划与策略迁移](../../figures/collections/67-09.png) |
-| [AI](../AI/README.md) | 172 | 104-01 | [REGNav 房间专家训练与图像目标导航](../../figures/leon/104-01.png) |
-| [AI](../AI/README.md) | 173 | 104-02 | [REGNav 目标图像与当前位置的房间匹配](../../figures/leon/104-02.png) |
+| [Agent](../Agent/README.md) | 150 | 79-01 | [视觉语言智能体协作定位与动态社交网络](../../figures/leon/79-01.png) |
+| [Agent](../Agent/README.md) | 156 | 29-01 | [MMGraph-Agent 多模态知识超图检索与动态记忆](../../figures/papers/29-01.png) |
+| [Agent](../Agent/README.md) | 162 | 125-01 | [WebAgent 感知、规划与网页操作循环](../../figures/leon/125-01.png) |
+| [Agent](../Agent/README.md) | 163 | 125-02 | [网页智能体的页面理解、推理与行动](../../figures/leon/125-02.png) |
+| [Agent](../Agent/README.md) | 166 | 130-02 | [NovelSeek 在科学任务中的分工与应用](../../figures/leon/130-02.png) |
+| [Agent](../Agent/README.md) | 169 | 66-09 | [FaGeL 从织物传感到家居控制与反馈](../../figures/collections/66-09.png) |
+| [Agent](../Agent/README.md) | 170 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](../../figures/collections/67-08.png) |
+| [Agent](../Agent/README.md) | 171 | 67-09 | [机器人场景仿真、轨迹规划与策略迁移](../../figures/collections/67-09.png) |
+| [Agent](../Agent/README.md) | 172 | 104-01 | [REGNav 房间专家训练与图像目标导航](../../figures/leon/104-01.png) |
+| [Agent](../Agent/README.md) | 173 | 104-02 | [REGNav 目标图像与当前位置的房间匹配](../../figures/leon/104-02.png) |
 | [NLP](../NLP/README.md) | 252 | 10-01 | [全局与局部语义提取、双向验证及分层聚合](../../figures/multimodal/10-01.png) |
 | [NLP](../NLP/README.md) | 253 | 10-02 | [图文篡改检测中的全局与局部语义融合](../../figures/multimodal/10-02.png) |
 | [NLP](../NLP/README.md) | 254 | 10-03 | [多标签浅层融合与深层交叉注意力](../../figures/multimodal/10-03.png) |

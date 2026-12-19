@@ -2637,7 +2637,7 @@
       "width": 1547,
       "height": 1080,
       "paper_title": "MMGraph-Agent: Agentic Multimodal RAG via Cache-Inspired Multimodal Knowledge HyperGraphs",
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP",
         "CV"
@@ -2645,9 +2645,7 @@
       "subtopic": "工具调用、检索与科研工作流",
       "collected_on": "2026-12-19",
       "pdf_page": 156,
-      "domain_page": 63,
-      "subdomain": "Agent",
-      "agent_page": 24
+      "domain_page": 24
     },
     {
       "id": "30-01",
@@ -2836,16 +2834,14 @@
       "width": 1080,
       "height": 1451,
       "paper_title": "LIGHTMEM: LIGHTWEIGHT AND EFFICIENT MEMORY-AUGMENTED GENERATION",
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
       "subtopic": "多智能体协作与记忆",
       "collected_on": "2026-12-19",
       "pdf_page": 146,
-      "domain_page": 53,
-      "subdomain": "Agent",
-      "agent_page": 14
+      "domain_page": 14
     },
     {
       "id": "37-01",
@@ -3064,16 +3060,14 @@
       "width": 1080,
       "height": 1382,
       "paper_title": "BENCHMARKING AGENTIC WORKFLOW GENERATION",
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
       "pdf_page": 177,
-      "domain_page": 84,
-      "subdomain": "Agent",
-      "agent_page": 45
+      "domain_page": 45
     },
     {
       "id": "45-01",
@@ -3152,16 +3146,14 @@
       "width": 1080,
       "height": 1143,
       "paper_title": "AgentInit: Initializing LLM-based Multi-Agent Systems via Diversity and Expertise Orchestration for Effective and Efficient Collaboration",
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
       "subtopic": "多智能体协作与记忆",
       "collected_on": "2026-12-19",
       "pdf_page": 147,
-      "domain_page": 54,
-      "subdomain": "Agent",
-      "agent_page": 15
+      "domain_page": 15
     },
     {
       "id": "48-01",
@@ -3319,16 +3311,14 @@
       "width": 1080,
       "height": 1265,
       "paper_title": "MAS^2 : SELF-GENERATIVE, SELF-CONFIGURING, SELF-RECTIFYING MULTI-AGENT SYSTEMS",
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
       "subtopic": "多智能体协作与记忆",
       "collected_on": "2026-12-19",
       "pdf_page": 148,
-      "domain_page": 55,
-      "subdomain": "Agent",
-      "agent_page": 16
+      "domain_page": 16
     },
     {
       "id": "54-01",
@@ -3549,16 +3539,14 @@
       "width": 1080,
       "height": 1448,
       "paper_title": "SurveyGen-I: Consistent Scientific Survey Generation with Evolving Plans and Memory-Guided Writing",
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
       "subtopic": "工具调用、检索与科研工作流",
       "collected_on": "2026-12-19",
       "pdf_page": 157,
-      "domain_page": 64,
-      "subdomain": "Agent",
-      "agent_page": 25
+      "domain_page": 25
     },
     {
       "id": "62-01",
@@ -3691,7 +3679,7 @@
       ],
       "width": 1690,
       "height": 832,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -3699,10 +3687,8 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 133,
-      "domain_page": 40,
-      "agent_page": 1
+      "domain_page": 1
     },
     {
       "id": "66-02",
@@ -3722,17 +3708,15 @@
       ],
       "width": 2304,
       "height": 974,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
       "subtopic": "具身执行与领域决策",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 167,
-      "domain_page": 74,
-      "agent_page": 35
+      "domain_page": 35
     },
     {
       "id": "66-03",
@@ -3752,7 +3736,7 @@
       ],
       "width": 2208,
       "height": 772,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -3760,10 +3744,8 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 134,
-      "domain_page": 41,
-      "agent_page": 2
+      "domain_page": 2
     },
     {
       "id": "66-04",
@@ -3783,7 +3765,7 @@
       ],
       "width": 1040,
       "height": 750,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -3791,10 +3773,8 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 135,
-      "domain_page": 42,
-      "agent_page": 3
+      "domain_page": 3
     },
     {
       "id": "66-05",
@@ -3814,17 +3794,15 @@
       ],
       "width": 762,
       "height": 490,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 178,
-      "domain_page": 85,
-      "agent_page": 46
+      "domain_page": 46
     },
     {
       "id": "66-06",
@@ -3844,17 +3822,15 @@
       ],
       "width": 966,
       "height": 358,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 179,
-      "domain_page": 86,
-      "agent_page": 47
+      "domain_page": 47
     },
     {
       "id": "66-07",
@@ -3902,17 +3878,15 @@
       ],
       "width": 962,
       "height": 300,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML"
       ],
       "subtopic": "具身执行与领域决策",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 168,
-      "domain_page": 75,
-      "agent_page": 36
+      "domain_page": 36
     },
     {
       "id": "66-09",
@@ -3932,7 +3906,7 @@
       ],
       "width": 978,
       "height": 558,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "CV",
         "NLP"
@@ -3940,10 +3914,8 @@
       "subtopic": "具身执行与领域决策",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 169,
-      "domain_page": 76,
-      "agent_page": 37
+      "domain_page": 37
     },
     {
       "id": "67-01",
@@ -3963,7 +3935,7 @@
       ],
       "width": 2010,
       "height": 948,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -3971,10 +3943,8 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 136,
-      "domain_page": 43,
-      "agent_page": 4
+      "domain_page": 4
     },
     {
       "id": "67-02",
@@ -3994,7 +3964,7 @@
       ],
       "width": 1616,
       "height": 1002,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -4002,10 +3972,8 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 137,
-      "domain_page": 44,
-      "agent_page": 5
+      "domain_page": 5
     },
     {
       "id": "67-03",
@@ -4025,7 +3993,7 @@
       ],
       "width": 1100,
       "height": 500,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -4033,10 +4001,8 @@
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 180,
-      "domain_page": 87,
-      "agent_page": 48
+      "domain_page": 48
     },
     {
       "id": "67-04",
@@ -4056,17 +4022,15 @@
       ],
       "width": 1902,
       "height": 986,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML"
       ],
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 138,
-      "domain_page": 45,
-      "agent_page": 6
+      "domain_page": 6
     },
     {
       "id": "67-05",
@@ -4086,7 +4050,7 @@
       ],
       "width": 1696,
       "height": 816,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -4094,10 +4058,8 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 139,
-      "domain_page": 46,
-      "agent_page": 7
+      "domain_page": 7
     },
     {
       "id": "67-06",
@@ -4117,17 +4079,15 @@
       ],
       "width": 2094,
       "height": 900,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML"
       ],
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 140,
-      "domain_page": 47,
-      "agent_page": 8
+      "domain_page": 8
     },
     {
       "id": "67-07",
@@ -4147,7 +4107,7 @@
       ],
       "width": 1830,
       "height": 824,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -4155,10 +4115,8 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 141,
-      "domain_page": 48,
-      "agent_page": 9
+      "domain_page": 9
     },
     {
       "id": "67-08",
@@ -4178,7 +4136,7 @@
       ],
       "width": 1513,
       "height": 1080,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "CV",
         "ML"
@@ -4186,10 +4144,8 @@
       "subtopic": "具身执行与领域决策",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 170,
-      "domain_page": 77,
-      "agent_page": 38
+      "domain_page": 38
     },
     {
       "id": "67-09",
@@ -4209,7 +4165,7 @@
       ],
       "width": 1574,
       "height": 1080,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "CV",
         "ML"
@@ -4217,10 +4173,8 @@
       "subtopic": "具身执行与领域决策",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "subdomain": "Agent",
       "pdf_page": 171,
-      "domain_page": 78,
-      "agent_page": 39
+      "domain_page": 39
     },
     {
       "id": "68-01",
@@ -4496,7 +4450,7 @@
       ],
       "width": 1080,
       "height": 1274,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -4504,10 +4458,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "AgentAuditor: Human-Level Safety and Security Evaluation for LLM Agents",
-      "subdomain": "Agent",
       "pdf_page": 181,
-      "domain_page": 88,
-      "agent_page": 49
+      "domain_page": 49
     },
     {
       "id": "78-01",
@@ -4527,7 +4479,7 @@
       ],
       "width": 1080,
       "height": 1109,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -4535,10 +4487,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Goal-Aware Identification and Rectification of Misinformation in Multi-Agent Systems",
-      "subdomain": "Agent",
       "pdf_page": 149,
-      "domain_page": 56,
-      "agent_page": 17
+      "domain_page": 17
     },
     {
       "id": "79-01",
@@ -4558,7 +4508,7 @@
       ],
       "width": 1080,
       "height": 1180,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "CV",
         "NLP"
@@ -4567,10 +4517,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Swarm Intelligence in Geo-Localization: A Multi-Agent Large Vision-Language Model Collaborative Framework",
-      "subdomain": "Agent",
       "pdf_page": 150,
-      "domain_page": 57,
-      "agent_page": 18
+      "domain_page": 18
     },
     {
       "id": "80-01",
@@ -4590,7 +4538,7 @@
       ],
       "width": 1080,
       "height": 1225,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -4598,10 +4546,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems",
-      "subdomain": "Agent",
       "pdf_page": 151,
-      "domain_page": 58,
-      "agent_page": 19
+      "domain_page": 19
     },
     {
       "id": "81-01",
@@ -4621,7 +4567,7 @@
       ],
       "width": 1680,
       "height": 834,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -4629,10 +4575,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems",
-      "subdomain": "Agent",
       "pdf_page": 152,
-      "domain_page": 59,
-      "agent_page": 20
+      "domain_page": 20
     },
     {
       "id": "82-01",
@@ -4681,7 +4625,7 @@
       ],
       "width": 1080,
       "height": 1114,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -4690,10 +4634,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CoMaPOI: A Collaborative Multi-Agent Framework for Next POI Prediction Bridging the Gap Between Trajectory and Language",
-      "subdomain": "Agent",
       "pdf_page": 153,
-      "domain_page": 60,
-      "agent_page": 21
+      "domain_page": 21
     },
     {
       "id": "84-01",
@@ -5350,7 +5292,7 @@
       ],
       "width": 1958,
       "height": 866,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "CV"
       ],
@@ -5358,10 +5300,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "REGNav: Room Expert Guided Image-Goal Navigation",
-      "subdomain": "Agent",
       "pdf_page": 172,
-      "domain_page": 79,
-      "agent_page": 40
+      "domain_page": 40
     },
     {
       "id": "104-02",
@@ -5381,7 +5321,7 @@
       ],
       "width": 932,
       "height": 866,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "CV"
       ],
@@ -5389,10 +5329,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "REGNav: Room Expert Guided Image-Goal Navigation",
-      "subdomain": "Agent",
       "pdf_page": 173,
-      "domain_page": 80,
-      "agent_page": 41
+      "domain_page": 41
     },
     {
       "id": "105-01",
@@ -6232,7 +6170,7 @@
       ],
       "width": 1412,
       "height": 1080,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP",
         "ML"
@@ -6241,10 +6179,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MASKSEARCH: A Universal Pre-Training Framework to Enhance Agentic Search Capability",
-      "subdomain": "Agent",
       "pdf_page": 158,
-      "domain_page": 65,
-      "agent_page": 26
+      "domain_page": 26
     },
     {
       "id": "121-01",
@@ -6669,7 +6605,7 @@
       ],
       "width": 2260,
       "height": 1080,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -6677,10 +6613,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Large Language Model Agent: A Survey on Methodology, Applications and Challenges",
-      "subdomain": "Agent",
       "pdf_page": 159,
-      "domain_page": 66,
-      "agent_page": 27
+      "domain_page": 27
     },
     {
       "id": "124-02",
@@ -6700,7 +6634,7 @@
       ],
       "width": 1242,
       "height": 638,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -6708,10 +6642,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Large Language Model Agent: A Survey on Methodology, Applications and Challenges",
-      "subdomain": "Agent",
       "pdf_page": 160,
-      "domain_page": 67,
-      "agent_page": 28
+      "domain_page": 28
     },
     {
       "id": "124-03",
@@ -6731,7 +6663,7 @@
       ],
       "width": 1262,
       "height": 736,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -6739,10 +6671,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Large Language Model Agent: A Survey on Methodology, Applications and Challenges",
-      "subdomain": "Agent",
       "pdf_page": 161,
-      "domain_page": 68,
-      "agent_page": 29
+      "domain_page": 29
     },
     {
       "id": "125-01",
@@ -6762,7 +6692,7 @@
       ],
       "width": 1164,
       "height": 988,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP",
         "CV"
@@ -6771,10 +6701,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models",
-      "subdomain": "Agent",
       "pdf_page": 162,
-      "domain_page": 69,
-      "agent_page": 30
+      "domain_page": 30
     },
     {
       "id": "125-02",
@@ -6794,7 +6722,7 @@
       ],
       "width": 2396,
       "height": 926,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP",
         "CV"
@@ -6803,10 +6731,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models",
-      "subdomain": "Agent",
       "pdf_page": 163,
-      "domain_page": 70,
-      "agent_page": 31
+      "domain_page": 31
     },
     {
       "id": "125-03",
@@ -6826,7 +6752,7 @@
       ],
       "width": 2392,
       "height": 1030,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -6835,10 +6761,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models",
-      "subdomain": "Agent",
       "pdf_page": 164,
-      "domain_page": 71,
-      "agent_page": 32
+      "domain_page": 32
     },
     {
       "id": "126-01",
@@ -7121,7 +7045,7 @@
       ],
       "width": 1478,
       "height": 1080,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -7129,10 +7053,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "NovelSeek: When Agent Becomes the Scientist – Building Closed-Loop System from Hypothesis to Verification",
-      "subdomain": "Agent",
       "pdf_page": 165,
-      "domain_page": 72,
-      "agent_page": 33
+      "domain_page": 33
     },
     {
       "id": "130-02",
@@ -7152,7 +7074,7 @@
       ],
       "width": 1080,
       "height": 1247,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "CV"
@@ -7161,10 +7083,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "NovelSeek: When Agent Becomes the Scientist – Building Closed-Loop System from Hypothesis to Verification",
-      "subdomain": "Agent",
       "pdf_page": 166,
-      "domain_page": 73,
-      "agent_page": 34
+      "domain_page": 34
     },
     {
       "id": "131-01",
@@ -7416,7 +7336,7 @@
       ],
       "width": 1218,
       "height": 1080,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -7425,10 +7345,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Agent-Pro: Learning to Evolve via Policy-Level Reflection and Optimization",
-      "subdomain": "Agent",
       "pdf_page": 142,
-      "domain_page": 49,
-      "agent_page": 10
+      "domain_page": 10
     },
     {
       "id": "134-02",
@@ -7448,7 +7366,7 @@
       ],
       "width": 1278,
       "height": 1066,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -7457,10 +7375,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Agent-Pro: Learning to Evolve via Policy-Level Reflection and Optimization",
-      "subdomain": "Agent",
       "pdf_page": 143,
-      "domain_page": 50,
-      "agent_page": 11
+      "domain_page": 11
     },
     {
       "id": "135-01",
@@ -7480,7 +7396,7 @@
       ],
       "width": 1640,
       "height": 1080,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP",
         "ML"
@@ -7489,10 +7405,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "BAR: A Backward Reasoning based Agent for Complex Minecraft Tasks",
-      "subdomain": "Agent",
       "pdf_page": 174,
-      "domain_page": 81,
-      "agent_page": 42
+      "domain_page": 42
     },
     {
       "id": "135-02",
@@ -7512,7 +7426,7 @@
       ],
       "width": 1966,
       "height": 1024,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP",
         "ML"
@@ -7521,10 +7435,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "BAR: A Backward Reasoning based Agent for Complex Minecraft Tasks",
-      "subdomain": "Agent",
       "pdf_page": 175,
-      "domain_page": 82,
-      "agent_page": 43
+      "domain_page": 43
     },
     {
       "id": "135-03",
@@ -7544,7 +7456,7 @@
       ],
       "width": 934,
       "height": 804,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML"
       ],
@@ -7552,10 +7464,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "BAR: A Backward Reasoning based Agent for Complex Minecraft Tasks",
-      "subdomain": "Agent",
       "pdf_page": 176,
-      "domain_page": 83,
-      "agent_page": 44
+      "domain_page": 44
     },
     {
       "id": "136-01",
@@ -8318,7 +8228,7 @@
       ],
       "width": 1032,
       "height": 640,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -8326,10 +8236,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Towards Multi-Agent Reasoning Systems for Collaborative Expertise Delegation: An Exploratory Design Study",
-      "subdomain": "Agent",
       "pdf_page": 154,
-      "domain_page": 61,
-      "agent_page": 22
+      "domain_page": 22
     },
     {
       "id": "151-02",
@@ -8349,7 +8257,7 @@
       ],
       "width": 2098,
       "height": 846,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -8357,10 +8265,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Towards Multi-Agent Reasoning Systems for Collaborative Expertise Delegation: An Exploratory Design Study",
-      "subdomain": "Agent",
       "pdf_page": 155,
-      "domain_page": 62,
-      "agent_page": 23
+      "domain_page": 23
     },
     {
       "id": "152-01",
@@ -8380,7 +8286,7 @@
       ],
       "width": 2008,
       "height": 892,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -8389,10 +8295,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning",
-      "subdomain": "Agent",
       "pdf_page": 144,
-      "domain_page": 51,
-      "agent_page": 12
+      "domain_page": 12
     },
     {
       "id": "152-02",
@@ -8412,7 +8316,7 @@
       ],
       "width": 886,
       "height": 734,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -8420,10 +8324,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning",
-      "subdomain": "Agent",
       "pdf_page": 145,
-      "domain_page": 52,
-      "agent_page": 13
+      "domain_page": 13
     },
     {
       "id": "153-01",
@@ -8990,7 +8892,7 @@
       ],
       "width": 980,
       "height": 722,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -8999,10 +8901,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CheatAgent: Attacking LLM-Empowered Recommender Systems via LLM Agent",
-      "subdomain": "Agent",
       "pdf_page": 182,
-      "domain_page": 89,
-      "agent_page": 50
+      "domain_page": 50
     },
     {
       "id": "161-02",
@@ -9022,7 +8922,7 @@
       ],
       "width": 2216,
       "height": 730,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "ML",
         "NLP"
@@ -9031,10 +8931,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CheatAgent: Attacking LLM-Empowered Recommender Systems via LLM Agent",
-      "subdomain": "Agent",
       "pdf_page": 183,
-      "domain_page": 90,
-      "agent_page": 51
+      "domain_page": 51
     },
     {
       "id": "162-01",
@@ -9141,7 +9039,7 @@
       ],
       "width": 1367,
       "height": 1080,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -9149,10 +9047,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "subdomain": "Agent",
       "pdf_page": 184,
-      "domain_page": 91,
-      "agent_page": 52
+      "domain_page": 52
     },
     {
       "id": "164-02",
@@ -9172,7 +9068,7 @@
       ],
       "width": 1910,
       "height": 954,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -9180,10 +9076,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "subdomain": "Agent",
       "pdf_page": 185,
-      "domain_page": 92,
-      "agent_page": 53
+      "domain_page": 53
     },
     {
       "id": "164-03",
@@ -9203,7 +9097,7 @@
       ],
       "width": 1960,
       "height": 904,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -9211,10 +9105,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "subdomain": "Agent",
       "pdf_page": 186,
-      "domain_page": 93,
-      "agent_page": 54
+      "domain_page": 54
     },
     {
       "id": "164-05",
@@ -9321,7 +9213,7 @@
       ],
       "width": 966,
       "height": 466,
-      "domain": "AI",
+      "domain": "Agent",
       "related_domains": [
         "NLP"
       ],
@@ -9329,10 +9221,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "subdomain": "Agent",
       "pdf_page": 187,
-      "domain_page": 94,
-      "agent_page": 55
+      "domain_page": 55
     },
     {
       "id": "165-01",
@@ -9578,23 +9468,19 @@
     },
     "AI": {
       "name": "智能系统与科学应用",
-      "description": "智能体、具身决策、科学研究与工程设计",
-      "count": 94,
+      "description": "具身决策、动作预测、科学研究与工程设计",
+      "count": 39,
       "pdf": "domains/AI/PaperFigure-AI.pdf",
       "first_page": 94,
-      "last_page": 187,
-      "subdomains": {
-        "Agent": {
-          "name": "智能体",
-          "description": "轨迹蒸馏、多智能体协作、工具调用、具身执行与安全评测",
-          "count": 55,
-          "pdf": "domains/AI/Agent/PaperFigure-Agent.pdf",
-          "first_page": 133,
-          "last_page": 187,
-          "first_domain_page": 40,
-          "last_domain_page": 94
-        }
-      }
+      "last_page": 132
+    },
+    "Agent": {
+      "name": "智能体",
+      "description": "轨迹蒸馏、多智能体协作、工具调用、具身执行与安全评测",
+      "count": 55,
+      "pdf": "domains/Agent/PaperFigure-Agent.pdf",
+      "first_page": 133,
+      "last_page": 187
     },
     "CV": {
       "name": "计算机视觉",

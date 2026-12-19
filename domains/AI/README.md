@@ -1,12 +1,10 @@
 # AI · 智能系统与科学应用
 
-智能体、具身决策、科学研究与工程设计。
+具身决策、动作预测、科学研究与工程设计。
 
-[下载分册 · 94 页](PaperFigure-AI.pdf?raw=1) · [总册第 94–187 页](../../PaperFigure.pdf#page=94) · [全部领域](../../README.md)
+[下载分册 · 39 页](PaperFigure-AI.pdf?raw=1) · [总册第 94–132 页](../../PaperFigure.pdf#page=94) · [全部领域](../../README.md)
 
-**[Agent · 智能体](Agent/README.md)** 收录 55 张，对应本册第 40–94 页。[下载 Agent 分册](Agent/PaperFigure-Agent.pdf?raw=1)
-
-本次新增 60 张。点击图名可查看原尺寸 PNG，图号在各册中保持一致。
+本次新增 11 张。点击图名可查看原尺寸 PNG，图号在各册中保持一致。
 
 ## 具身决策与动作推理
 
@@ -76,86 +74,6 @@
 | 37 | 130 | 147-01 | [CAD 程序审查中的图像理解与错误反馈](../../figures/leon/147-01.png) | CV、NLP |
 | 38 | 131 | 147-02 | [CADReview 图像程序配对、错误构造与反馈标注](../../figures/leon/147-02.png) | CV、NLP |
 | 39 | 132 | 147-04 | [CAD 视觉编码与程序审查模型的分阶段训练](../../figures/leon/147-04.png) | CV、NLP |
-
-## Agent · 智能体训练与轨迹蒸馏
-
-| 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
-| ---: | ---: | --- | --- | --- |
-| 40 | 133 | 66-01 | [教师介入、轨迹回溯与分歧点优势重估](../../figures/collections/66-01.png) | ML、NLP |
-| 41 | 134 | 66-03 | [长程任务的规划难度与决策步数缩减](../../figures/collections/66-03.png) | ML、NLP |
-| 42 | 135 | 66-04 | [SEED 回顾式技能标注与在线自蒸馏](../../figures/collections/66-04.png) | ML、NLP |
-| 43 | 136 | 67-01 | [智能体关键步骤分析与选择性自蒸馏](../../figures/collections/67-01.png) | ML、NLP |
-| 44 | 137 | 67-02 | [轨迹错误诊断与逐步强化学习](../../figures/collections/67-02.png) | ML、NLP |
-| 45 | 138 | 67-04 | [多视角教师监督与半马尔可夫分层信用分配](../../figures/collections/67-04.png) | ML |
-| 46 | 139 | 67-05 | [PCSD 多轮交互中的持续一致性自蒸馏](../../figures/collections/67-05.png) | ML、NLP |
-| 47 | 140 | 67-06 | [GRPO 预热、技能回顾与隐藏状态对齐](../../figures/collections/67-06.png) | ML |
-| 48 | 141 | 67-07 | [GRSD 轨迹组反思与策略自蒸馏](../../figures/collections/67-07.png) | ML、NLP |
-| 49 | 142 | 134-01 | [Agent-Pro 从动作反思到策略更新](../../figures/leon/134-01.png) | ML、NLP |
-| 50 | 143 | 134-02 | [Agent-Pro 环境交互、信念更新与策略评估](../../figures/leon/134-02.png) | ML、NLP |
-| 51 | 144 | 152-01 | [分层决策智能体的离线强化学习与策略微调](../../figures/leon/152-01.png) | ML、NLP |
-| 52 | 145 | 152-02 | [高层规划器与低层执行器的任务拆解示例](../../figures/leon/152-02.png) | NLP |
-
-## Agent · 多智能体协作与记忆
-
-| 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
-| ---: | ---: | --- | --- | --- |
-| 53 | 146 | 36-01 | [LightMem 分层记忆与检索增强生成](../../figures/papers/36-01.png) | NLP |
-| 54 | 147 | 47-01 | [AgentInit 多智能体的专长分配与协作初始化](../../figures/papers/47-01.png) | NLP |
-| 55 | 148 | 53-01 | [MAS² 多智能体系统的自动构建、配置与纠错](../../figures/papers/53-01.png) | NLP |
-| 56 | 149 | 78-01 | [ARGUS 多智能体协作中的错误信息识别与纠正](../../figures/leon/78-01.png) | NLP |
-| 57 | 150 | 79-01 | [视觉语言智能体协作定位与动态社交网络](../../figures/leon/79-01.png) | CV、NLP |
-| 58 | 151 | 80-01 | [G-Memory 多智能体分层记忆与轨迹检索](../../figures/leon/80-01.png) | NLP |
-| 59 | 152 | 81-01 | [G-Memory 在三种协作任务中的经验复用](../../figures/leon/81-01.png) | NLP |
-| 60 | 153 | 83-01 | [CoMaPOI 轨迹分析与多智能体地点预测](../../figures/leon/83-01.png) | ML、NLP |
-| 61 | 154 | 151-01 | [多领域专家智能体的任务分派](../../figures/leon/151-01.png) | NLP |
-| 62 | 155 | 151-02 | [专家匹配、协作模式与团队规模设计](../../figures/leon/151-02.png) | NLP |
-
-## Agent · 工具调用、检索与科研工作流
-
-| 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
-| ---: | ---: | --- | --- | --- |
-| 63 | 156 | 29-01 | [MMGraph-Agent 多模态知识超图检索与动态记忆](../../figures/papers/29-01.png) | NLP、CV |
-| 64 | 157 | 61-01 | [SurveyGen-I 综述写作中的动态规划与记忆检索](../../figures/papers/61-01.png) | NLP |
-| 65 | 158 | 120-01 | [MaskSearch 智能体检索预训练与搜索工具调用](../../figures/leon/120-01.png) | NLP、ML |
-| 66 | 159 | 124-01 | [大语言模型智能体的方法、评估与应用全景](../../figures/leon/124-01.png) | NLP |
-| 67 | 160 | 124-02 | [智能体真实应用中的安全、隐私与社会影响](../../figures/leon/124-02.png) | NLP |
-| 68 | 161 | 124-03 | [智能体评估基准、数据集与工具分类](../../figures/leon/124-03.png) | NLP |
-| 69 | 162 | 125-01 | [WebAgent 感知、规划与网页操作循环](../../figures/leon/125-01.png) | NLP、CV |
-| 70 | 163 | 125-02 | [网页智能体的页面理解、推理与行动](../../figures/leon/125-02.png) | NLP、CV |
-| 71 | 164 | 125-03 | [网页智能体的数据准备与分阶段训练](../../figures/leon/125-03.png) | ML、NLP |
-| 72 | 165 | 130-01 | [NovelSeek 研究构想、人工反馈与实验验证](../../figures/leon/130-01.png) | NLP |
-| 73 | 166 | 130-02 | [NovelSeek 在科学任务中的分工与应用](../../figures/leon/130-02.png) | ML、CV |
-
-## Agent · 具身执行与领域决策
-
-| 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
-| ---: | ---: | --- | --- | --- |
-| 74 | 167 | 66-02 | [MedEVM 逐轮证据下的等待与诊断决策](../../figures/collections/66-02.png) | NLP |
-| 75 | 168 | 66-08 | [分子优化智能体的多轮采样与轨迹奖励](../../figures/collections/66-08.png) | ML |
-| 76 | 169 | 66-09 | [FaGeL 从织物传感到家居控制与反馈](../../figures/collections/66-09.png) | CV、NLP |
-| 77 | 170 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](../../figures/collections/67-08.png) | CV、ML |
-| 78 | 171 | 67-09 | [机器人场景仿真、轨迹规划与策略迁移](../../figures/collections/67-09.png) | CV、ML |
-| 79 | 172 | 104-01 | [REGNav 房间专家训练与图像目标导航](../../figures/leon/104-01.png) | CV |
-| 80 | 173 | 104-02 | [REGNav 目标图像与当前位置的房间匹配](../../figures/leon/104-02.png) | CV |
-| 81 | 174 | 135-01 | [BAR 任务规划中前向与反向推理的对比](../../figures/leon/135-01.png) | NLP、ML |
-| 82 | 175 | 135-02 | [BAR 子目标分解、初始计划与反馈修订](../../figures/leon/135-02.png) | NLP、ML |
-| 83 | 176 | 135-03 | [分层任务树中的资源依赖与合成路线](../../figures/leon/135-03.png) | ML |
-
-## Agent · 智能体评测与安全
-
-| 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
-| ---: | ---: | --- | --- | --- |
-| 84 | 177 | 44-01 | [智能体工作流的图结构生成与评估](../../figures/papers/44-01.png) | NLP |
-| 85 | 178 | 66-05 | [真实交互轨迹采集与智能体防护模型训练](../../figures/collections/66-05.png) | NLP |
-| 86 | 179 | 66-06 | [EvoBreak 智能体经验记忆的风险评估框架](../../figures/collections/66-06.png) | NLP |
-| 87 | 180 | 67-03 | [智能体安全规则演化与策略联合优化](../../figures/collections/67-03.png) | ML、NLP |
-| 88 | 181 | 77-01 | [AgentAuditor 智能体安全评估与特征记忆](../../figures/leon/77-01.png) | NLP |
-| 89 | 182 | 161-01 | [CheatAgent 推荐场景中的正常与异常交互](../../figures/leon/161-01.png) | ML、NLP |
-| 90 | 183 | 161-02 | [CheatAgent 推荐系统鲁棒性评估流程](../../figures/leon/161-02.png) | ML、NLP |
-| 91 | 184 | 164-01 | [从语言模型训练到智能体部署的安全体系](../../figures/leon/164-01.png) | NLP |
-| 92 | 185 | 164-02 | [智能体工具、记忆与多智能体交互的安全风险](../../figures/leon/164-02.png) | NLP |
-| 93 | 186 | 164-03 | [智能体与多智能体系统的组件、评估与防护](../../figures/leon/164-03.png) | NLP |
-| 94 | 187 | 164-08 | [智能体环境交互中的风险识别与缓解](../../figures/leon/164-08.png) | NLP |
 
 ## 其他分册中的相关图
 

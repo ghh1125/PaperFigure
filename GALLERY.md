@@ -9,7 +9,7 @@
 [Agent](#new-agent) · [AI](#new-ai) · [ML](#new-ml) · [CV](#new-cv) · [NLP](#new-nlp)
 
 <a id="new-agent"></a>
-### [AI / Agent · 智能体](domains/AI/Agent/README.md) · 49 张
+### [Agent · 智能体](domains/Agent/README.md) · 49 张
 
 ![Agent · 新增第 1 至 12 张](previews/update3-Agent-01.jpg)
 
@@ -342,9 +342,20 @@
 | 50-01 | [HyMiRec 多兴趣编码与大语言模型序列推荐](figures/papers/50-01.png) | 1080 × 1355 |
 | 51-01 | [偏好衰减与离散扩散推荐](figures/papers/51-01.png) | 1080 × 1451 |
 
-### AI · 智能系统与科学应用
+### [AI · 智能系统与科学应用](domains/AI/README.md)
 
-![AI 新增图解](previews/papers-AI.jpg)
+![AI 第二批图解](previews/papers-AI.jpg)
+
+| 图号 | 图名 | 像素 |
+| --- | --- | --- |
+| 40-01 | [MEPNet 医学实体提示与脑部 CT 报告生成](figures/papers/40-01.png) | 1080 × 1379 |
+| 49-01 | [COMPASS 基于知识图谱的会话推荐与偏好推理](figures/papers/49-01.png) | 1080 × 1227 |
+| 59-01 | [UniECS 电商搜索中的门控跨模态融合](figures/papers/59-01.png) | 1080 × 1158 |
+| 65-01 | [ViEEG 层次神经编码与脑电视觉解码](figures/papers/65-01.png) | 1080 × 1258 |
+
+### [Agent · 智能体](domains/Agent/README.md)
+
+![Agent 第二批图解](previews/papers-Agent.jpg)
 
 | 图号 | 图名 | 像素 |
 | --- | --- | --- |
@@ -354,10 +365,6 @@
 | 47-01 | [AgentInit 多智能体的专长分配与协作初始化](figures/papers/47-01.png) | 1080 × 1143 |
 | 53-01 | [MAS² 多智能体系统的自动构建、配置与纠错](figures/papers/53-01.png) | 1080 × 1265 |
 | 61-01 | [SurveyGen-I 综述写作中的动态规划与记忆检索](figures/papers/61-01.png) | 1080 × 1448 |
-| 49-01 | [COMPASS 基于知识图谱的会话推荐与偏好推理](figures/papers/49-01.png) | 1080 × 1227 |
-| 59-01 | [UniECS 电商搜索中的门控跨模态融合](figures/papers/59-01.png) | 1080 × 1158 |
-| 40-01 | [MEPNet 医学实体提示与脑部 CT 报告生成](figures/papers/40-01.png) | 1080 × 1379 |
-| 65-01 | [ViEEG 层次神经编码与脑电视觉解码](figures/papers/65-01.png) | 1080 × 1258 |
 
 ### CV · 计算机视觉
 

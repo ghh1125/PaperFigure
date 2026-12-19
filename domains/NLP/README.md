@@ -184,52 +184,52 @@
 | [AI](../AI/README.md) | 130 | 147-01 | [CAD 程序审查中的图像理解与错误反馈](../../figures/leon/147-01.png) |
 | [AI](../AI/README.md) | 131 | 147-02 | [CADReview 图像程序配对、错误构造与反馈标注](../../figures/leon/147-02.png) |
 | [AI](../AI/README.md) | 132 | 147-04 | [CAD 视觉编码与程序审查模型的分阶段训练](../../figures/leon/147-04.png) |
-| [AI](../AI/README.md) | 133 | 66-01 | [教师介入、轨迹回溯与分歧点优势重估](../../figures/collections/66-01.png) |
-| [AI](../AI/README.md) | 134 | 66-03 | [长程任务的规划难度与决策步数缩减](../../figures/collections/66-03.png) |
-| [AI](../AI/README.md) | 135 | 66-04 | [SEED 回顾式技能标注与在线自蒸馏](../../figures/collections/66-04.png) |
-| [AI](../AI/README.md) | 136 | 67-01 | [智能体关键步骤分析与选择性自蒸馏](../../figures/collections/67-01.png) |
-| [AI](../AI/README.md) | 137 | 67-02 | [轨迹错误诊断与逐步强化学习](../../figures/collections/67-02.png) |
-| [AI](../AI/README.md) | 139 | 67-05 | [PCSD 多轮交互中的持续一致性自蒸馏](../../figures/collections/67-05.png) |
-| [AI](../AI/README.md) | 141 | 67-07 | [GRSD 轨迹组反思与策略自蒸馏](../../figures/collections/67-07.png) |
-| [AI](../AI/README.md) | 142 | 134-01 | [Agent-Pro 从动作反思到策略更新](../../figures/leon/134-01.png) |
-| [AI](../AI/README.md) | 143 | 134-02 | [Agent-Pro 环境交互、信念更新与策略评估](../../figures/leon/134-02.png) |
-| [AI](../AI/README.md) | 144 | 152-01 | [分层决策智能体的离线强化学习与策略微调](../../figures/leon/152-01.png) |
-| [AI](../AI/README.md) | 145 | 152-02 | [高层规划器与低层执行器的任务拆解示例](../../figures/leon/152-02.png) |
-| [AI](../AI/README.md) | 146 | 36-01 | [LightMem 分层记忆与检索增强生成](../../figures/papers/36-01.png) |
-| [AI](../AI/README.md) | 147 | 47-01 | [AgentInit 多智能体的专长分配与协作初始化](../../figures/papers/47-01.png) |
-| [AI](../AI/README.md) | 148 | 53-01 | [MAS² 多智能体系统的自动构建、配置与纠错](../../figures/papers/53-01.png) |
-| [AI](../AI/README.md) | 149 | 78-01 | [ARGUS 多智能体协作中的错误信息识别与纠正](../../figures/leon/78-01.png) |
-| [AI](../AI/README.md) | 150 | 79-01 | [视觉语言智能体协作定位与动态社交网络](../../figures/leon/79-01.png) |
-| [AI](../AI/README.md) | 151 | 80-01 | [G-Memory 多智能体分层记忆与轨迹检索](../../figures/leon/80-01.png) |
-| [AI](../AI/README.md) | 152 | 81-01 | [G-Memory 在三种协作任务中的经验复用](../../figures/leon/81-01.png) |
-| [AI](../AI/README.md) | 153 | 83-01 | [CoMaPOI 轨迹分析与多智能体地点预测](../../figures/leon/83-01.png) |
-| [AI](../AI/README.md) | 154 | 151-01 | [多领域专家智能体的任务分派](../../figures/leon/151-01.png) |
-| [AI](../AI/README.md) | 155 | 151-02 | [专家匹配、协作模式与团队规模设计](../../figures/leon/151-02.png) |
-| [AI](../AI/README.md) | 156 | 29-01 | [MMGraph-Agent 多模态知识超图检索与动态记忆](../../figures/papers/29-01.png) |
-| [AI](../AI/README.md) | 157 | 61-01 | [SurveyGen-I 综述写作中的动态规划与记忆检索](../../figures/papers/61-01.png) |
-| [AI](../AI/README.md) | 158 | 120-01 | [MaskSearch 智能体检索预训练与搜索工具调用](../../figures/leon/120-01.png) |
-| [AI](../AI/README.md) | 159 | 124-01 | [大语言模型智能体的方法、评估与应用全景](../../figures/leon/124-01.png) |
-| [AI](../AI/README.md) | 160 | 124-02 | [智能体真实应用中的安全、隐私与社会影响](../../figures/leon/124-02.png) |
-| [AI](../AI/README.md) | 161 | 124-03 | [智能体评估基准、数据集与工具分类](../../figures/leon/124-03.png) |
-| [AI](../AI/README.md) | 162 | 125-01 | [WebAgent 感知、规划与网页操作循环](../../figures/leon/125-01.png) |
-| [AI](../AI/README.md) | 163 | 125-02 | [网页智能体的页面理解、推理与行动](../../figures/leon/125-02.png) |
-| [AI](../AI/README.md) | 164 | 125-03 | [网页智能体的数据准备与分阶段训练](../../figures/leon/125-03.png) |
-| [AI](../AI/README.md) | 165 | 130-01 | [NovelSeek 研究构想、人工反馈与实验验证](../../figures/leon/130-01.png) |
-| [AI](../AI/README.md) | 167 | 66-02 | [MedEVM 逐轮证据下的等待与诊断决策](../../figures/collections/66-02.png) |
-| [AI](../AI/README.md) | 169 | 66-09 | [FaGeL 从织物传感到家居控制与反馈](../../figures/collections/66-09.png) |
-| [AI](../AI/README.md) | 174 | 135-01 | [BAR 任务规划中前向与反向推理的对比](../../figures/leon/135-01.png) |
-| [AI](../AI/README.md) | 175 | 135-02 | [BAR 子目标分解、初始计划与反馈修订](../../figures/leon/135-02.png) |
-| [AI](../AI/README.md) | 177 | 44-01 | [智能体工作流的图结构生成与评估](../../figures/papers/44-01.png) |
-| [AI](../AI/README.md) | 178 | 66-05 | [真实交互轨迹采集与智能体防护模型训练](../../figures/collections/66-05.png) |
-| [AI](../AI/README.md) | 179 | 66-06 | [EvoBreak 智能体经验记忆的风险评估框架](../../figures/collections/66-06.png) |
-| [AI](../AI/README.md) | 180 | 67-03 | [智能体安全规则演化与策略联合优化](../../figures/collections/67-03.png) |
-| [AI](../AI/README.md) | 181 | 77-01 | [AgentAuditor 智能体安全评估与特征记忆](../../figures/leon/77-01.png) |
-| [AI](../AI/README.md) | 182 | 161-01 | [CheatAgent 推荐场景中的正常与异常交互](../../figures/leon/161-01.png) |
-| [AI](../AI/README.md) | 183 | 161-02 | [CheatAgent 推荐系统鲁棒性评估流程](../../figures/leon/161-02.png) |
-| [AI](../AI/README.md) | 184 | 164-01 | [从语言模型训练到智能体部署的安全体系](../../figures/leon/164-01.png) |
-| [AI](../AI/README.md) | 185 | 164-02 | [智能体工具、记忆与多智能体交互的安全风险](../../figures/leon/164-02.png) |
-| [AI](../AI/README.md) | 186 | 164-03 | [智能体与多智能体系统的组件、评估与防护](../../figures/leon/164-03.png) |
-| [AI](../AI/README.md) | 187 | 164-08 | [智能体环境交互中的风险识别与缓解](../../figures/leon/164-08.png) |
+| [Agent](../Agent/README.md) | 133 | 66-01 | [教师介入、轨迹回溯与分歧点优势重估](../../figures/collections/66-01.png) |
+| [Agent](../Agent/README.md) | 134 | 66-03 | [长程任务的规划难度与决策步数缩减](../../figures/collections/66-03.png) |
+| [Agent](../Agent/README.md) | 135 | 66-04 | [SEED 回顾式技能标注与在线自蒸馏](../../figures/collections/66-04.png) |
+| [Agent](../Agent/README.md) | 136 | 67-01 | [智能体关键步骤分析与选择性自蒸馏](../../figures/collections/67-01.png) |
+| [Agent](../Agent/README.md) | 137 | 67-02 | [轨迹错误诊断与逐步强化学习](../../figures/collections/67-02.png) |
+| [Agent](../Agent/README.md) | 139 | 67-05 | [PCSD 多轮交互中的持续一致性自蒸馏](../../figures/collections/67-05.png) |
+| [Agent](../Agent/README.md) | 141 | 67-07 | [GRSD 轨迹组反思与策略自蒸馏](../../figures/collections/67-07.png) |
+| [Agent](../Agent/README.md) | 142 | 134-01 | [Agent-Pro 从动作反思到策略更新](../../figures/leon/134-01.png) |
+| [Agent](../Agent/README.md) | 143 | 134-02 | [Agent-Pro 环境交互、信念更新与策略评估](../../figures/leon/134-02.png) |
+| [Agent](../Agent/README.md) | 144 | 152-01 | [分层决策智能体的离线强化学习与策略微调](../../figures/leon/152-01.png) |
+| [Agent](../Agent/README.md) | 145 | 152-02 | [高层规划器与低层执行器的任务拆解示例](../../figures/leon/152-02.png) |
+| [Agent](../Agent/README.md) | 146 | 36-01 | [LightMem 分层记忆与检索增强生成](../../figures/papers/36-01.png) |
+| [Agent](../Agent/README.md) | 147 | 47-01 | [AgentInit 多智能体的专长分配与协作初始化](../../figures/papers/47-01.png) |
+| [Agent](../Agent/README.md) | 148 | 53-01 | [MAS² 多智能体系统的自动构建、配置与纠错](../../figures/papers/53-01.png) |
+| [Agent](../Agent/README.md) | 149 | 78-01 | [ARGUS 多智能体协作中的错误信息识别与纠正](../../figures/leon/78-01.png) |
+| [Agent](../Agent/README.md) | 150 | 79-01 | [视觉语言智能体协作定位与动态社交网络](../../figures/leon/79-01.png) |
+| [Agent](../Agent/README.md) | 151 | 80-01 | [G-Memory 多智能体分层记忆与轨迹检索](../../figures/leon/80-01.png) |
+| [Agent](../Agent/README.md) | 152 | 81-01 | [G-Memory 在三种协作任务中的经验复用](../../figures/leon/81-01.png) |
+| [Agent](../Agent/README.md) | 153 | 83-01 | [CoMaPOI 轨迹分析与多智能体地点预测](../../figures/leon/83-01.png) |
+| [Agent](../Agent/README.md) | 154 | 151-01 | [多领域专家智能体的任务分派](../../figures/leon/151-01.png) |
+| [Agent](../Agent/README.md) | 155 | 151-02 | [专家匹配、协作模式与团队规模设计](../../figures/leon/151-02.png) |
+| [Agent](../Agent/README.md) | 156 | 29-01 | [MMGraph-Agent 多模态知识超图检索与动态记忆](../../figures/papers/29-01.png) |
+| [Agent](../Agent/README.md) | 157 | 61-01 | [SurveyGen-I 综述写作中的动态规划与记忆检索](../../figures/papers/61-01.png) |
+| [Agent](../Agent/README.md) | 158 | 120-01 | [MaskSearch 智能体检索预训练与搜索工具调用](../../figures/leon/120-01.png) |
+| [Agent](../Agent/README.md) | 159 | 124-01 | [大语言模型智能体的方法、评估与应用全景](../../figures/leon/124-01.png) |
+| [Agent](../Agent/README.md) | 160 | 124-02 | [智能体真实应用中的安全、隐私与社会影响](../../figures/leon/124-02.png) |
+| [Agent](../Agent/README.md) | 161 | 124-03 | [智能体评估基准、数据集与工具分类](../../figures/leon/124-03.png) |
+| [Agent](../Agent/README.md) | 162 | 125-01 | [WebAgent 感知、规划与网页操作循环](../../figures/leon/125-01.png) |
+| [Agent](../Agent/README.md) | 163 | 125-02 | [网页智能体的页面理解、推理与行动](../../figures/leon/125-02.png) |
+| [Agent](../Agent/README.md) | 164 | 125-03 | [网页智能体的数据准备与分阶段训练](../../figures/leon/125-03.png) |
+| [Agent](../Agent/README.md) | 165 | 130-01 | [NovelSeek 研究构想、人工反馈与实验验证](../../figures/leon/130-01.png) |
+| [Agent](../Agent/README.md) | 167 | 66-02 | [MedEVM 逐轮证据下的等待与诊断决策](../../figures/collections/66-02.png) |
+| [Agent](../Agent/README.md) | 169 | 66-09 | [FaGeL 从织物传感到家居控制与反馈](../../figures/collections/66-09.png) |
+| [Agent](../Agent/README.md) | 174 | 135-01 | [BAR 任务规划中前向与反向推理的对比](../../figures/leon/135-01.png) |
+| [Agent](../Agent/README.md) | 175 | 135-02 | [BAR 子目标分解、初始计划与反馈修订](../../figures/leon/135-02.png) |
+| [Agent](../Agent/README.md) | 177 | 44-01 | [智能体工作流的图结构生成与评估](../../figures/papers/44-01.png) |
+| [Agent](../Agent/README.md) | 178 | 66-05 | [真实交互轨迹采集与智能体防护模型训练](../../figures/collections/66-05.png) |
+| [Agent](../Agent/README.md) | 179 | 66-06 | [EvoBreak 智能体经验记忆的风险评估框架](../../figures/collections/66-06.png) |
+| [Agent](../Agent/README.md) | 180 | 67-03 | [智能体安全规则演化与策略联合优化](../../figures/collections/67-03.png) |
+| [Agent](../Agent/README.md) | 181 | 77-01 | [AgentAuditor 智能体安全评估与特征记忆](../../figures/leon/77-01.png) |
+| [Agent](../Agent/README.md) | 182 | 161-01 | [CheatAgent 推荐场景中的正常与异常交互](../../figures/leon/161-01.png) |
+| [Agent](../Agent/README.md) | 183 | 161-02 | [CheatAgent 推荐系统鲁棒性评估流程](../../figures/leon/161-02.png) |
+| [Agent](../Agent/README.md) | 184 | 164-01 | [从语言模型训练到智能体部署的安全体系](../../figures/leon/164-01.png) |
+| [Agent](../Agent/README.md) | 185 | 164-02 | [智能体工具、记忆与多智能体交互的安全风险](../../figures/leon/164-02.png) |
+| [Agent](../Agent/README.md) | 186 | 164-03 | [智能体与多智能体系统的组件、评估与防护](../../figures/leon/164-03.png) |
+| [Agent](../Agent/README.md) | 187 | 164-08 | [智能体环境交互中的风险识别与缓解](../../figures/leon/164-08.png) |
 | [CV](../CV/README.md) | 190 | 16-05 | [RGB 与事件流的图构建、训练数据与编码器](../../figures/multimodal/16-05.png) |
 | [CV](../CV/README.md) | 191 | 16-07 | [多视图三维点图、语义聚类与空间编码](../../figures/multimodal/16-07.png) |
 | [CV](../CV/README.md) | 201 | 18-01 | [视频扩散中的运动词元识别与选择](../../figures/generation/18-01.png) |
