@@ -4,6 +4,8 @@
 
 ## PAR-VLA
 
+[在 VLA 分册中查看这组动作预判图](domains/VLA/README.md)
+
 [原视频](https://www.xiaohongshu.com/user/profile/676018670000000018014725/6b196617000000001b02ab6f) · [图文 23-01](figures/multimodal/23-01.png) · [图文 23-02](figures/multimodal/23-02.png)
 
 | 时间 | 截图 |

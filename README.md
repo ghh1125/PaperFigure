@@ -1,24 +1,29 @@
 # PaperFigure
 
-[下载总册 · 338 页](PaperFigure.pdf?raw=1) · [Agent 分册 · 55 页](domains/Agent/PaperFigure-Agent.pdf?raw=1) · [浏览新增图](GALLERY.md#本次新增)
+[下载总册 · 338 页](PaperFigure.pdf?raw=1) · [Agent 分册 · 53 页](domains/Agent/PaperFigure-Agent.pdf?raw=1) · [VLA 分册 · 20 页](domains/VLA/PaperFigure-VLA.pdf?raw=1) · [浏览图库](GALLERY.md)
 
-290 张图文参考图和 48 张视频截图按研究任务分为五个领域。每页一图，页眉可跳转到各领域，页脚可回到原笔记。
+290 张图文参考图和 48 张视频截图按研究任务分为六个领域。每页一图，页眉可跳转到各领域，页脚可回到原笔记。
 
-| 领域与原图 | 主要内容 | 总册页码 | 本次新增 | 下载 |
-| --- | --- | ---: | ---: | --- |
-| [ML · 机器学习](domains/ML/README.md) | 图学习、推荐系统、时空预测、迁移与蒸馏 | 1–93 | 62 | [93 页 PDF](domains/ML/PaperFigure-ML.pdf?raw=1) |
-| [AI · 智能系统与科学应用](domains/AI/README.md) | 具身决策、动作预测、科学研究与工程设计 | 94–132 | 11 | [39 页 PDF](domains/AI/PaperFigure-AI.pdf?raw=1) |
-| [Agent · 智能体](domains/Agent/README.md) | 轨迹蒸馏、多智能体协作、工具调用、具身执行与安全评测 | 133–187 | 49 | [55 页 PDF](domains/Agent/PaperFigure-Agent.pdf?raw=1) |
-| [CV · 计算机视觉](domains/CV/README.md) | 视频理解、三维场景、目标检测与分割 | 188–251 | 25 | [64 页 PDF](domains/CV/PaperFigure-CV.pdf?raw=1) |
-| [NLP · 自然语言处理](domains/NLP/README.md) | 检索增强生成、知识推理、语言模型后训练与对齐 | 252–338 | 52 | [87 页 PDF](domains/NLP/PaperFigure-NLP.pdf?raw=1) |
+| 领域与原图 | 主要内容 | 总册页码 | 下载 |
+| --- | --- | ---: | --- |
+| [ML · 机器学习](domains/ML/README.md) | 图学习、推荐系统、时空预测、迁移与蒸馏 | 1–93 | [93 页 PDF](domains/ML/PaperFigure-ML.pdf?raw=1) |
+| [AI · 智能系统与科学应用](domains/AI/README.md) | 多模态推理、智能搜索、科学研究与工程设计 | 94–114 | [21 页 PDF](domains/AI/PaperFigure-AI.pdf?raw=1) |
+| [Agent · 智能体](domains/Agent/README.md) | 轨迹蒸馏、多智能体协作、工具调用、具身执行与安全评测 | 115–167 | [53 页 PDF](domains/Agent/PaperFigure-Agent.pdf?raw=1) |
+| [VLA · 视觉语言动作模型](domains/VLA/README.md) | 机器人策略、动作生成与相关动作预判 | 168–187 | [20 页 PDF](domains/VLA/PaperFigure-VLA.pdf?raw=1) |
+| [CV · 计算机视觉](domains/CV/README.md) | 视频理解、三维场景、目标检测与分割 | 188–251 | [64 页 PDF](domains/CV/PaperFigure-CV.pdf?raw=1) |
+| [NLP · 自然语言处理](domains/NLP/README.md) | 检索增强生成、知识推理、语言模型后训练与对齐 | 252–338 | [87 页 PDF](domains/NLP/PaperFigure-NLP.pdf?raw=1) |
 
-五个分册各自独立，每张图只归入一个主领域。跨领域内容可通过分册索引中的相关图查找。
+每张图只归入一个主领域。VLA 分册前 5 页为机器人动作生成与策略学习，后 15 页是单列的 PAR-VLA 动作预判参考图。
+
+## 按原帖浏览
+
+[顶会主图审美积累 · 18 张图的页码对照表](SOURCES.md#顶会主图审美积累)按两篇笔记的原始顺序排列，含 Agent 15 张、VLA 2 张、ML 1 张。打开总册第 115 页或第 118 页，点击图下方的数字即可在同组图片之间跳转。
 
 ## 2026 年 12 月 19 日补录
 
 新增 199 张图文框架图，包含[顶会主图审美积累 1](https://www.xiaohongshu.com/explore/6ae773e5000000001200ce22)、[顶会主图审美积累 2](https://www.xiaohongshu.com/explore/6ae82954000000002701737b) 各 9 张，以及莱昂的科研日记 181 张。保留原有 48 张视频截图。
 
-Agent 分册新增 49 张，另纳入原有的 6 张。可从 [SEED 轨迹蒸馏](figures/collections/66-04.png)、[G-Memory 分层记忆](figures/leon/80-01.png)、[WebAgent 网页操作](figures/leon/125-02.png) 和 [NovelSeek 科研流程](figures/leon/130-01.png) 开始浏览。
+按当前分类，这批图中有 47 张归入 Agent，2 张归入 VLA。可从 [SEED 轨迹蒸馏](figures/collections/66-04.png)、[G-Memory 分层记忆](figures/leon/80-01.png)、[WebAgent 网页操作](figures/leon/125-02.png) 和 [NovelSeek 科研流程](figures/leon/130-01.png) 开始浏览。
 
 ![六张论文框架图预览](previews/overview.jpg)
 

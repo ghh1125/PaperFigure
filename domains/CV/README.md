@@ -4,7 +4,7 @@
 
 [下载分册 · 64 页](PaperFigure-CV.pdf?raw=1) · [总册第 188–251 页](../../PaperFigure.pdf#page=188) · [全部领域](../../README.md)
 
-本次新增 25 张。点击图名可查看原尺寸 PNG，图号在各册中保持一致。
+点击图名可查看原尺寸 PNG，图号在各册中保持一致。
 
 ## 视觉感知与三维场景
 
@@ -134,42 +134,42 @@
 | [ML](../ML/README.md) | 73 | 167-02 | [多模态推荐中的用户偏好与自监督增强](../../figures/leon/167-02.png) |
 | [ML](../ML/README.md) | 82 | 142-01 | [城市区域图的上下文融合与城中村检测](../../figures/leon/142-01.png) |
 | [ML](../ML/README.md) | 83 | 142-02 | [空间邻近、道路连通与区域关系构建](../../figures/leon/142-02.png) |
-| [AI](../AI/README.md) | 94 | 21-01 | [视觉语言动作模型的训练路径与推理流程](../../figures/training/21-01.png) |
-| [AI](../AI/README.md) | 95 | 21-02 | [回看与前瞻视觉信号引导动作预测](../../figures/training/21-02.png) |
-| [AI](../AI/README.md) | 96 | 18-02 | [潜在学生模型、奖励信号与动作预测](../../figures/training/18-02.png) |
-| [AI](../AI/README.md) | 97 | 16-08 | [视觉推理中的过程奖励与优势估计](../../figures/training/16-08.png) |
-| [AI](../AI/README.md) | 98 | 23-01 | [PAR-VLA 时空位置编码与动词、名词双路预测](../../figures/multimodal/23-01.png) |
-| [AI](../AI/README.md) | 99 | 23-02 | [视觉提示与动词、名词原型分组](../../figures/multimodal/23-02.png) |
-| [AI](../AI/README.md) | 100 | V01-123 | [PAR-VLA 框架总览与配色](../../video-frames/01/123s.png) |
-| [AI](../AI/README.md) | 101 | V01-008 | [两个解码器的交叉注意力](../../video-frames/01/008s.png) |
-| [AI](../AI/README.md) | 102 | V01-017 | [视觉特征编码器与历史观测](../../video-frames/01/017s.png) |
-| [AI](../AI/README.md) | 103 | V01-022 | [动词解码器](../../video-frames/01/022s.png) |
-| [AI](../AI/README.md) | 104 | V01-027 | [动词与名词的联合预测头](../../video-frames/01/027s.png) |
-| [AI](../AI/README.md) | 105 | V01-060 | [动词与名词的原型编码](../../video-frames/01/060s.png) |
-| [AI](../AI/README.md) | 106 | V01-063 | [视觉词元与文本提示的对齐](../../video-frames/01/063s.png) |
-| [AI](../AI/README.md) | 107 | V01-069 | [动词和名词的分组原型](../../video-frames/01/069s.png) |
-| [AI](../AI/README.md) | 108 | V01-079 | [按观测选择类别原型](../../video-frames/01/079s.png) |
-| [AI](../AI/README.md) | 109 | V01-085 | [时间位置编码与多头注意力](../../video-frames/01/085s.png) |
-| [AI](../AI/README.md) | 110 | V01-091 | [名词解码器](../../video-frames/01/091s.png) |
-| [AI](../AI/README.md) | 111 | V01-093 | [两条分支的特征合并](../../video-frames/01/093s.png) |
-| [AI](../AI/README.md) | 112 | V01-099 | [名词线索输入动词解码器](../../video-frames/01/099s.png) |
-| [AI](../AI/README.md) | 113 | 07-02 | [病理图像与基因组的训练、缺失模态推理及生存预测](../../figures/multimodal/07-02.png) |
-| [AI](../AI/README.md) | 119 | 59-01 | [UniECS 电商搜索中的门控跨模态融合](../../figures/papers/59-01.png) |
-| [AI](../AI/README.md) | 120 | 40-01 | [MEPNet 医学实体提示与脑部 CT 报告生成](../../figures/papers/40-01.png) |
-| [AI](../AI/README.md) | 121 | 65-01 | [ViEEG 层次神经编码与脑电视觉解码](../../figures/papers/65-01.png) |
-| [AI](../AI/README.md) | 130 | 147-01 | [CAD 程序审查中的图像理解与错误反馈](../../figures/leon/147-01.png) |
-| [AI](../AI/README.md) | 131 | 147-02 | [CADReview 图像程序配对、错误构造与反馈标注](../../figures/leon/147-02.png) |
-| [AI](../AI/README.md) | 132 | 147-04 | [CAD 视觉编码与程序审查模型的分阶段训练](../../figures/leon/147-04.png) |
-| [Agent](../Agent/README.md) | 150 | 79-01 | [视觉语言智能体协作定位与动态社交网络](../../figures/leon/79-01.png) |
-| [Agent](../Agent/README.md) | 156 | 29-01 | [MMGraph-Agent 多模态知识超图检索与动态记忆](../../figures/papers/29-01.png) |
-| [Agent](../Agent/README.md) | 162 | 125-01 | [WebAgent 感知、规划与网页操作循环](../../figures/leon/125-01.png) |
-| [Agent](../Agent/README.md) | 163 | 125-02 | [网页智能体的页面理解、推理与行动](../../figures/leon/125-02.png) |
-| [Agent](../Agent/README.md) | 166 | 130-02 | [NovelSeek 在科学任务中的分工与应用](../../figures/leon/130-02.png) |
-| [Agent](../Agent/README.md) | 169 | 66-09 | [FaGeL 从织物传感到家居控制与反馈](../../figures/collections/66-09.png) |
-| [Agent](../Agent/README.md) | 170 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](../../figures/collections/67-08.png) |
-| [Agent](../Agent/README.md) | 171 | 67-09 | [机器人场景仿真、轨迹规划与策略迁移](../../figures/collections/67-09.png) |
-| [Agent](../Agent/README.md) | 172 | 104-01 | [REGNav 房间专家训练与图像目标导航](../../figures/leon/104-01.png) |
-| [Agent](../Agent/README.md) | 173 | 104-02 | [REGNav 目标图像与当前位置的房间匹配](../../figures/leon/104-02.png) |
+| [AI](../AI/README.md) | 94 | 16-08 | [视觉推理中的过程奖励与优势估计](../../figures/training/16-08.png) |
+| [AI](../AI/README.md) | 95 | 07-02 | [病理图像与基因组的训练、缺失模态推理及生存预测](../../figures/multimodal/07-02.png) |
+| [AI](../AI/README.md) | 101 | 59-01 | [UniECS 电商搜索中的门控跨模态融合](../../figures/papers/59-01.png) |
+| [AI](../AI/README.md) | 102 | 40-01 | [MEPNet 医学实体提示与脑部 CT 报告生成](../../figures/papers/40-01.png) |
+| [AI](../AI/README.md) | 103 | 65-01 | [ViEEG 层次神经编码与脑电视觉解码](../../figures/papers/65-01.png) |
+| [AI](../AI/README.md) | 112 | 147-01 | [CAD 程序审查中的图像理解与错误反馈](../../figures/leon/147-01.png) |
+| [AI](../AI/README.md) | 113 | 147-02 | [CADReview 图像程序配对、错误构造与反馈标注](../../figures/leon/147-02.png) |
+| [AI](../AI/README.md) | 114 | 147-04 | [CAD 视觉编码与程序审查模型的分阶段训练](../../figures/leon/147-04.png) |
+| [Agent](../Agent/README.md) | 132 | 79-01 | [视觉语言智能体协作定位与动态社交网络](../../figures/leon/79-01.png) |
+| [Agent](../Agent/README.md) | 138 | 29-01 | [MMGraph-Agent 多模态知识超图检索与动态记忆](../../figures/papers/29-01.png) |
+| [Agent](../Agent/README.md) | 144 | 125-01 | [WebAgent 感知、规划与网页操作循环](../../figures/leon/125-01.png) |
+| [Agent](../Agent/README.md) | 145 | 125-02 | [网页智能体的页面理解、推理与行动](../../figures/leon/125-02.png) |
+| [Agent](../Agent/README.md) | 148 | 130-02 | [NovelSeek 在科学任务中的分工与应用](../../figures/leon/130-02.png) |
+| [Agent](../Agent/README.md) | 151 | 66-09 | [FaGeL 从织物传感到家居控制与反馈](../../figures/collections/66-09.png) |
+| [Agent](../Agent/README.md) | 152 | 104-01 | [REGNav 房间专家训练与图像目标导航](../../figures/leon/104-01.png) |
+| [Agent](../Agent/README.md) | 153 | 104-02 | [REGNav 目标图像与当前位置的房间匹配](../../figures/leon/104-02.png) |
+| [VLA](../VLA/README.md) | 168 | 21-01 | [HiF-VLA 历史观测、子目标与动作预测的推理流程](../../figures/training/21-01.png) |
+| [VLA](../VLA/README.md) | 169 | 21-02 | [HiF-VLA 回看与前瞻视觉信号引导的联合动作预测](../../figures/training/21-02.png) |
+| [VLA](../VLA/README.md) | 170 | 18-02 | [潜在学生模型、奖励信号与动作预测](../../figures/training/18-02.png) |
+| [VLA](../VLA/README.md) | 171 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](../../figures/collections/67-08.png) |
+| [VLA](../VLA/README.md) | 172 | 67-09 | [EmbodiRSI 机器人场景仿真、轨迹规划与策略迁移](../../figures/collections/67-09.png) |
+| [VLA](../VLA/README.md) | 173 | 23-01 | [PAR-VLA 时空位置编码与动词、名词双路预测](../../figures/multimodal/23-01.png) |
+| [VLA](../VLA/README.md) | 174 | 23-02 | [视觉提示与动词、名词原型分组](../../figures/multimodal/23-02.png) |
+| [VLA](../VLA/README.md) | 175 | V01-123 | [PAR-VLA 框架总览与配色](../../video-frames/01/123s.png) |
+| [VLA](../VLA/README.md) | 176 | V01-008 | [两个解码器的交叉注意力](../../video-frames/01/008s.png) |
+| [VLA](../VLA/README.md) | 177 | V01-017 | [视觉特征编码器与历史观测](../../video-frames/01/017s.png) |
+| [VLA](../VLA/README.md) | 178 | V01-022 | [动词解码器](../../video-frames/01/022s.png) |
+| [VLA](../VLA/README.md) | 179 | V01-027 | [动词与名词的联合预测头](../../video-frames/01/027s.png) |
+| [VLA](../VLA/README.md) | 180 | V01-060 | [动词与名词的原型编码](../../video-frames/01/060s.png) |
+| [VLA](../VLA/README.md) | 181 | V01-063 | [视觉词元与文本提示的对齐](../../video-frames/01/063s.png) |
+| [VLA](../VLA/README.md) | 182 | V01-069 | [动词和名词的分组原型](../../video-frames/01/069s.png) |
+| [VLA](../VLA/README.md) | 183 | V01-079 | [按观测选择类别原型](../../video-frames/01/079s.png) |
+| [VLA](../VLA/README.md) | 184 | V01-085 | [时间位置编码与多头注意力](../../video-frames/01/085s.png) |
+| [VLA](../VLA/README.md) | 185 | V01-091 | [名词解码器](../../video-frames/01/091s.png) |
+| [VLA](../VLA/README.md) | 186 | V01-093 | [两条分支的特征合并](../../video-frames/01/093s.png) |
+| [VLA](../VLA/README.md) | 187 | V01-099 | [名词线索输入动词解码器](../../video-frames/01/099s.png) |
 | [NLP](../NLP/README.md) | 252 | 10-01 | [全局与局部语义提取、双向验证及分层聚合](../../figures/multimodal/10-01.png) |
 | [NLP](../NLP/README.md) | 253 | 10-02 | [图文篡改检测中的全局与局部语义融合](../../figures/multimodal/10-02.png) |
 | [NLP](../NLP/README.md) | 254 | 10-03 | [多标签浅层融合与深层交叉注意力](../../figures/multimodal/10-03.png) |

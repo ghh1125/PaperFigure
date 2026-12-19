@@ -110,8 +110,8 @@
         "CV"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 113,
-      "domain_page": 20
+      "pdf_page": 95,
+      "domain_page": 2
     },
     {
       "id": "07-03",
@@ -743,9 +743,9 @@
         "CV",
         "NLP"
       ],
-      "subtopic": "具身决策与动作推理",
-      "pdf_page": 97,
-      "domain_page": 4
+      "subtopic": "多模态推理与奖励建模",
+      "pdf_page": 94,
+      "domain_page": 1
     },
     {
       "id": "16-09",
@@ -767,8 +767,8 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 115,
-      "domain_page": 22
+      "pdf_page": 97,
+      "domain_page": 4
     },
     {
       "id": "17-01",
@@ -861,14 +861,14 @@
       ],
       "width": 1284,
       "height": 466,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "ML",
         "CV",
         "NLP"
       ],
-      "subtopic": "具身决策与动作推理",
-      "pdf_page": 96,
+      "subtopic": "视觉观测、语言指令与动作生成",
+      "pdf_page": 170,
       "domain_page": 3
     },
     {
@@ -914,8 +914,8 @@
         "NLP"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 114,
-      "domain_page": 21
+      "pdf_page": 96,
+      "domain_page": 3
     },
     {
       "id": "20-01",
@@ -945,7 +945,7 @@
       "id": "21-01",
       "kind": "图文",
       "topic": "训练与推理",
-      "title": "视觉语言动作模型的训练路径与推理流程",
+      "title": "HiF-VLA 历史观测、子目标与动作预测的推理流程",
       "file": "figures/training/21-01.png",
       "sources": [
         {
@@ -956,20 +956,20 @@
       ],
       "width": 1312,
       "height": 634,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV",
         "NLP"
       ],
-      "subtopic": "具身决策与动作推理",
-      "pdf_page": 94,
+      "subtopic": "视觉观测、语言指令与动作生成",
+      "pdf_page": 168,
       "domain_page": 1
     },
     {
       "id": "21-02",
       "kind": "图文",
       "topic": "训练与推理",
-      "title": "回看与前瞻视觉信号引导动作预测",
+      "title": "HiF-VLA 回看与前瞻视觉信号引导的联合动作预测",
       "file": "figures/training/21-02.png",
       "sources": [
         {
@@ -980,13 +980,13 @@
       ],
       "width": 1396,
       "height": 622,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV",
         "NLP"
       ],
-      "subtopic": "具身决策与动作推理",
-      "pdf_page": 95,
+      "subtopic": "视觉观测、语言指令与动作生成",
+      "pdf_page": 169,
       "domain_page": 2
     },
     {
@@ -1052,14 +1052,14 @@
       ],
       "width": 1354,
       "height": 686,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV",
         "NLP"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 98,
-      "domain_page": 5
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 173,
+      "domain_page": 6
     },
     {
       "id": "23-02",
@@ -1076,14 +1076,14 @@
       ],
       "width": 1004,
       "height": 638,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV",
         "NLP"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 99,
-      "domain_page": 6
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 174,
+      "domain_page": 7
     },
     {
       "id": "24-01",
@@ -1276,8 +1276,8 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 116,
-      "domain_page": 23
+      "pdf_page": 98,
+      "domain_page": 5
     },
     {
       "id": "28-03",
@@ -1299,8 +1299,8 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 117,
-      "domain_page": 24
+      "pdf_page": 99,
+      "domain_page": 6
     },
     {
       "id": "V01-123",
@@ -1321,13 +1321,13 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 100,
-      "domain_page": 7
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 175,
+      "domain_page": 8
     },
     {
       "id": "V01-008",
@@ -1348,13 +1348,13 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 101,
-      "domain_page": 8
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 176,
+      "domain_page": 9
     },
     {
       "id": "V01-017",
@@ -1375,13 +1375,13 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 102,
-      "domain_page": 9
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 177,
+      "domain_page": 10
     },
     {
       "id": "V01-022",
@@ -1402,14 +1402,14 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV",
         "NLP"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 103,
-      "domain_page": 10
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 178,
+      "domain_page": 11
     },
     {
       "id": "V01-091",
@@ -1430,14 +1430,14 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV",
         "NLP"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 110,
-      "domain_page": 17
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 185,
+      "domain_page": 18
     },
     {
       "id": "V01-027",
@@ -1458,14 +1458,14 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV",
         "NLP"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 104,
-      "domain_page": 11
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 179,
+      "domain_page": 12
     },
     {
       "id": "V01-060",
@@ -1486,14 +1486,14 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV",
         "NLP"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 105,
-      "domain_page": 12
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 180,
+      "domain_page": 13
     },
     {
       "id": "V01-063",
@@ -1514,14 +1514,14 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV",
         "NLP"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 106,
-      "domain_page": 13
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 181,
+      "domain_page": 14
     },
     {
       "id": "V01-069",
@@ -1542,15 +1542,15 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "ML",
         "CV",
         "NLP"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 107,
-      "domain_page": 14
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 182,
+      "domain_page": 15
     },
     {
       "id": "V01-079",
@@ -1571,14 +1571,14 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "ML",
         "CV"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 108,
-      "domain_page": 15
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 183,
+      "domain_page": 16
     },
     {
       "id": "V01-085",
@@ -1599,13 +1599,13 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 109,
-      "domain_page": 16
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 184,
+      "domain_page": 17
     },
     {
       "id": "V01-093",
@@ -1626,13 +1626,13 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 111,
-      "domain_page": 18
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 186,
+      "domain_page": 19
     },
     {
       "id": "V01-099",
@@ -1653,14 +1653,14 @@
       ],
       "width": 3840,
       "height": 2160,
-      "domain": "AI",
+      "domain": "VLA",
       "related_domains": [
         "CV",
         "NLP"
       ],
-      "subtopic": "PAR-VLA · 动作预测",
-      "pdf_page": 112,
-      "domain_page": 19
+      "subtopic": "相关方法 · PAR-VLA 动作预判",
+      "pdf_page": 187,
+      "domain_page": 20
     },
     {
       "id": "V02-099",
@@ -2644,7 +2644,7 @@
       ],
       "subtopic": "工具调用、检索与科研工作流",
       "collected_on": "2026-12-19",
-      "pdf_page": 156,
+      "pdf_page": 138,
       "domain_page": 24
     },
     {
@@ -2840,7 +2840,7 @@
       ],
       "subtopic": "多智能体协作与记忆",
       "collected_on": "2026-12-19",
-      "pdf_page": 146,
+      "pdf_page": 128,
       "domain_page": 14
     },
     {
@@ -2953,8 +2953,8 @@
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 120,
-      "domain_page": 27
+      "pdf_page": 102,
+      "domain_page": 9
     },
     {
       "id": "41-01",
@@ -3066,8 +3066,8 @@
       ],
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
-      "pdf_page": 177,
-      "domain_page": 45
+      "pdf_page": 157,
+      "domain_page": 43
     },
     {
       "id": "45-01",
@@ -3152,7 +3152,7 @@
       ],
       "subtopic": "多智能体协作与记忆",
       "collected_on": "2026-12-19",
-      "pdf_page": 147,
+      "pdf_page": 129,
       "domain_page": 15
     },
     {
@@ -3207,8 +3207,8 @@
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 118,
-      "domain_page": 25
+      "pdf_page": 100,
+      "domain_page": 7
     },
     {
       "id": "50-01",
@@ -3317,7 +3317,7 @@
       ],
       "subtopic": "多智能体协作与记忆",
       "collected_on": "2026-12-19",
-      "pdf_page": 148,
+      "pdf_page": 130,
       "domain_page": 16
     },
     {
@@ -3488,8 +3488,8 @@
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 119,
-      "domain_page": 26
+      "pdf_page": 101,
+      "domain_page": 8
     },
     {
       "id": "60-01",
@@ -3545,7 +3545,7 @@
       ],
       "subtopic": "工具调用、检索与科研工作流",
       "collected_on": "2026-12-19",
-      "pdf_page": 157,
+      "pdf_page": 139,
       "domain_page": 25
     },
     {
@@ -3658,8 +3658,8 @@
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 121,
-      "domain_page": 28
+      "pdf_page": 103,
+      "domain_page": 10
     },
     {
       "id": "66-01",
@@ -3687,7 +3687,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 133,
+      "pdf_page": 115,
       "domain_page": 1
     },
     {
@@ -3715,7 +3715,7 @@
       "subtopic": "具身执行与领域决策",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 167,
+      "pdf_page": 149,
       "domain_page": 35
     },
     {
@@ -3744,7 +3744,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 134,
+      "pdf_page": 116,
       "domain_page": 2
     },
     {
@@ -3773,7 +3773,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 135,
+      "pdf_page": 117,
       "domain_page": 3
     },
     {
@@ -3801,8 +3801,8 @@
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 178,
-      "domain_page": 46
+      "pdf_page": 158,
+      "domain_page": 44
     },
     {
       "id": "66-06",
@@ -3829,8 +3829,8 @@
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 179,
-      "domain_page": 47
+      "pdf_page": 159,
+      "domain_page": 45
     },
     {
       "id": "66-07",
@@ -3885,7 +3885,7 @@
       "subtopic": "具身执行与领域决策",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 168,
+      "pdf_page": 150,
       "domain_page": 36
     },
     {
@@ -3914,7 +3914,7 @@
       "subtopic": "具身执行与领域决策",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 169,
+      "pdf_page": 151,
       "domain_page": 37
     },
     {
@@ -3943,7 +3943,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 136,
+      "pdf_page": 118,
       "domain_page": 4
     },
     {
@@ -3972,7 +3972,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 137,
+      "pdf_page": 119,
       "domain_page": 5
     },
     {
@@ -4001,8 +4001,8 @@
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 180,
-      "domain_page": 48
+      "pdf_page": 160,
+      "domain_page": 46
     },
     {
       "id": "67-04",
@@ -4029,7 +4029,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 138,
+      "pdf_page": 120,
       "domain_page": 6
     },
     {
@@ -4058,7 +4058,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 139,
+      "pdf_page": 121,
       "domain_page": 7
     },
     {
@@ -4086,7 +4086,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 140,
+      "pdf_page": 122,
       "domain_page": 8
     },
     {
@@ -4115,7 +4115,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 141,
+      "pdf_page": 123,
       "domain_page": 9
     },
     {
@@ -4136,22 +4136,24 @@
       ],
       "width": 1513,
       "height": 1080,
-      "domain": "Agent",
+      "domain": "VLA",
       "related_domains": [
+        "Agent",
         "CV",
-        "ML"
+        "ML",
+        "NLP"
       ],
-      "subtopic": "具身执行与领域决策",
+      "subtopic": "机器人策略训练与迁移",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 170,
-      "domain_page": 38
+      "pdf_page": 171,
+      "domain_page": 4
     },
     {
       "id": "67-09",
       "kind": "图文",
       "topic": "具身执行与领域决策",
-      "title": "机器人场景仿真、轨迹规划与策略迁移",
+      "title": "EmbodiRSI 机器人场景仿真、轨迹规划与策略迁移",
       "file": "figures/collections/67-09.png",
       "sources": [
         {
@@ -4165,16 +4167,18 @@
       ],
       "width": 1574,
       "height": 1080,
-      "domain": "Agent",
+      "domain": "VLA",
       "related_domains": [
+        "Agent",
         "CV",
-        "ML"
+        "ML",
+        "NLP"
       ],
-      "subtopic": "具身执行与领域决策",
+      "subtopic": "机器人策略训练与迁移",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 171,
-      "domain_page": 39
+      "pdf_page": 172,
+      "domain_page": 5
     },
     {
       "id": "68-01",
@@ -4230,8 +4234,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "AI4Research: A Survey of Artificial Intelligence for Scientific Research",
-      "pdf_page": 122,
-      "domain_page": 29
+      "pdf_page": 104,
+      "domain_page": 11
     },
     {
       "id": "70-01",
@@ -4259,8 +4263,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CohortNet: Empowering Cohort Discovery for Interpretable Healthcare Analytics",
-      "pdf_page": 123,
-      "domain_page": 30
+      "pdf_page": 105,
+      "domain_page": 12
     },
     {
       "id": "71-01",
@@ -4288,8 +4292,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CohortNet: Empowering Cohort Discovery for Interpretable Healthcare Analytics",
-      "pdf_page": 124,
-      "domain_page": 31
+      "pdf_page": 106,
+      "domain_page": 13
     },
     {
       "id": "72-01",
@@ -4458,8 +4462,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "AgentAuditor: Human-Level Safety and Security Evaluation for LLM Agents",
-      "pdf_page": 181,
-      "domain_page": 49
+      "pdf_page": 161,
+      "domain_page": 47
     },
     {
       "id": "78-01",
@@ -4487,7 +4491,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Goal-Aware Identification and Rectification of Misinformation in Multi-Agent Systems",
-      "pdf_page": 149,
+      "pdf_page": 131,
       "domain_page": 17
     },
     {
@@ -4517,7 +4521,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Swarm Intelligence in Geo-Localization: A Multi-Agent Large Vision-Language Model Collaborative Framework",
-      "pdf_page": 150,
+      "pdf_page": 132,
       "domain_page": 18
     },
     {
@@ -4546,7 +4550,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems",
-      "pdf_page": 151,
+      "pdf_page": 133,
       "domain_page": 19
     },
     {
@@ -4575,7 +4579,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems",
-      "pdf_page": 152,
+      "pdf_page": 134,
       "domain_page": 20
     },
     {
@@ -4634,7 +4638,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CoMaPOI: A Collaborative Multi-Agent Framework for Next POI Prediction Bridging the Gap Between Trajectory and Language",
-      "pdf_page": 153,
+      "pdf_page": 135,
       "domain_page": 21
     },
     {
@@ -5300,8 +5304,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "REGNav: Room Expert Guided Image-Goal Navigation",
-      "pdf_page": 172,
-      "domain_page": 40
+      "pdf_page": 152,
+      "domain_page": 38
     },
     {
       "id": "104-02",
@@ -5329,8 +5333,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "REGNav: Room Expert Guided Image-Goal Navigation",
-      "pdf_page": 173,
-      "domain_page": 41
+      "pdf_page": 153,
+      "domain_page": 39
     },
     {
       "id": "105-01",
@@ -5543,8 +5547,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MedGNN: Capturing the Links Between Urban Characteristics and Medical Prescriptions",
-      "pdf_page": 125,
-      "domain_page": 32
+      "pdf_page": 107,
+      "domain_page": 14
     },
     {
       "id": "110-01",
@@ -6179,7 +6183,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MASKSEARCH: A Universal Pre-Training Framework to Enhance Agentic Search Capability",
-      "pdf_page": 158,
+      "pdf_page": 140,
       "domain_page": 26
     },
     {
@@ -6613,7 +6617,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Large Language Model Agent: A Survey on Methodology, Applications and Challenges",
-      "pdf_page": 159,
+      "pdf_page": 141,
       "domain_page": 27
     },
     {
@@ -6642,7 +6646,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Large Language Model Agent: A Survey on Methodology, Applications and Challenges",
-      "pdf_page": 160,
+      "pdf_page": 142,
       "domain_page": 28
     },
     {
@@ -6671,7 +6675,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Large Language Model Agent: A Survey on Methodology, Applications and Challenges",
-      "pdf_page": 161,
+      "pdf_page": 143,
       "domain_page": 29
     },
     {
@@ -6701,7 +6705,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models",
-      "pdf_page": 162,
+      "pdf_page": 144,
       "domain_page": 30
     },
     {
@@ -6731,7 +6735,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models",
-      "pdf_page": 163,
+      "pdf_page": 145,
       "domain_page": 31
     },
     {
@@ -6761,7 +6765,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models",
-      "pdf_page": 164,
+      "pdf_page": 146,
       "domain_page": 32
     },
     {
@@ -6994,8 +6998,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Protein Large Language Models: A Comprehensive Survey",
-      "pdf_page": 126,
-      "domain_page": 33
+      "pdf_page": 108,
+      "domain_page": 15
     },
     {
       "id": "129-02",
@@ -7024,8 +7028,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Protein Large Language Models: A Comprehensive Survey",
-      "pdf_page": 127,
-      "domain_page": 34
+      "pdf_page": 109,
+      "domain_page": 16
     },
     {
       "id": "130-01",
@@ -7053,7 +7057,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "NovelSeek: When Agent Becomes the Scientist – Building Closed-Loop System from Hypothesis to Verification",
-      "pdf_page": 165,
+      "pdf_page": 147,
       "domain_page": 33
     },
     {
@@ -7083,7 +7087,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "NovelSeek: When Agent Becomes the Scientist – Building Closed-Loop System from Hypothesis to Verification",
-      "pdf_page": 166,
+      "pdf_page": 148,
       "domain_page": 34
     },
     {
@@ -7345,7 +7349,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Agent-Pro: Learning to Evolve via Policy-Level Reflection and Optimization",
-      "pdf_page": 142,
+      "pdf_page": 124,
       "domain_page": 10
     },
     {
@@ -7375,7 +7379,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Agent-Pro: Learning to Evolve via Policy-Level Reflection and Optimization",
-      "pdf_page": 143,
+      "pdf_page": 125,
       "domain_page": 11
     },
     {
@@ -7405,8 +7409,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "BAR: A Backward Reasoning based Agent for Complex Minecraft Tasks",
-      "pdf_page": 174,
-      "domain_page": 42
+      "pdf_page": 154,
+      "domain_page": 40
     },
     {
       "id": "135-02",
@@ -7435,8 +7439,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "BAR: A Backward Reasoning based Agent for Complex Minecraft Tasks",
-      "pdf_page": 175,
-      "domain_page": 43
+      "pdf_page": 155,
+      "domain_page": 41
     },
     {
       "id": "135-03",
@@ -7464,8 +7468,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "BAR: A Backward Reasoning based Agent for Complex Minecraft Tasks",
-      "pdf_page": 176,
-      "domain_page": 44
+      "pdf_page": 156,
+      "domain_page": 42
     },
     {
       "id": "136-01",
@@ -8060,8 +8064,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction",
-      "pdf_page": 130,
-      "domain_page": 37
+      "pdf_page": 112,
+      "domain_page": 19
     },
     {
       "id": "147-02",
@@ -8090,8 +8094,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction",
-      "pdf_page": 131,
-      "domain_page": 38
+      "pdf_page": 113,
+      "domain_page": 20
     },
     {
       "id": "147-04",
@@ -8120,8 +8124,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction",
-      "pdf_page": 132,
-      "domain_page": 39
+      "pdf_page": 114,
+      "domain_page": 21
     },
     {
       "id": "148-01",
@@ -8236,7 +8240,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Towards Multi-Agent Reasoning Systems for Collaborative Expertise Delegation: An Exploratory Design Study",
-      "pdf_page": 154,
+      "pdf_page": 136,
       "domain_page": 22
     },
     {
@@ -8265,7 +8269,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Towards Multi-Agent Reasoning Systems for Collaborative Expertise Delegation: An Exploratory Design Study",
-      "pdf_page": 155,
+      "pdf_page": 137,
       "domain_page": 23
     },
     {
@@ -8295,7 +8299,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning",
-      "pdf_page": 144,
+      "pdf_page": 126,
       "domain_page": 12
     },
     {
@@ -8324,7 +8328,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning",
-      "pdf_page": 145,
+      "pdf_page": 127,
       "domain_page": 13
     },
     {
@@ -8469,8 +8473,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Microbiome–metabolome dynamics associated with impaired glucose control and responses to lifestyle changes",
-      "pdf_page": 128,
-      "domain_page": 35
+      "pdf_page": 110,
+      "domain_page": 17
     },
     {
       "id": "157-01",
@@ -8901,8 +8905,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CheatAgent: Attacking LLM-Empowered Recommender Systems via LLM Agent",
-      "pdf_page": 182,
-      "domain_page": 50
+      "pdf_page": 162,
+      "domain_page": 48
     },
     {
       "id": "161-02",
@@ -8931,8 +8935,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CheatAgent: Attacking LLM-Empowered Recommender Systems via LLM Agent",
-      "pdf_page": 183,
-      "domain_page": 51
+      "pdf_page": 163,
+      "domain_page": 49
     },
     {
       "id": "162-01",
@@ -9047,8 +9051,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "pdf_page": 184,
-      "domain_page": 52
+      "pdf_page": 164,
+      "domain_page": 50
     },
     {
       "id": "164-02",
@@ -9076,8 +9080,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "pdf_page": 185,
-      "domain_page": 53
+      "pdf_page": 165,
+      "domain_page": 51
     },
     {
       "id": "164-03",
@@ -9105,8 +9109,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "pdf_page": 186,
-      "domain_page": 54
+      "pdf_page": 166,
+      "domain_page": 52
     },
     {
       "id": "164-05",
@@ -9221,8 +9225,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "pdf_page": 187,
-      "domain_page": 55
+      "pdf_page": 167,
+      "domain_page": 53
     },
     {
       "id": "165-01",
@@ -9453,8 +9457,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Neurophysiologically Realistic Environment for Comparing Adaptive Deep Brain Stimulation Algorithms in Parkinson Disease",
-      "pdf_page": 129,
-      "domain_page": 36
+      "pdf_page": 111,
+      "domain_page": 18
     }
   ],
   "domains": {
@@ -9468,18 +9472,26 @@
     },
     "AI": {
       "name": "智能系统与科学应用",
-      "description": "具身决策、动作预测、科学研究与工程设计",
-      "count": 39,
+      "description": "多模态推理、智能搜索、科学研究与工程设计",
+      "count": 21,
       "pdf": "domains/AI/PaperFigure-AI.pdf",
       "first_page": 94,
-      "last_page": 132
+      "last_page": 114
     },
     "Agent": {
       "name": "智能体",
       "description": "轨迹蒸馏、多智能体协作、工具调用、具身执行与安全评测",
-      "count": 55,
+      "count": 53,
       "pdf": "domains/Agent/PaperFigure-Agent.pdf",
-      "first_page": 133,
+      "first_page": 115,
+      "last_page": 167
+    },
+    "VLA": {
+      "name": "视觉语言动作模型",
+      "description": "机器人策略、动作生成与相关动作预判",
+      "pdf": "domains/VLA/PaperFigure-VLA.pdf",
+      "count": 20,
+      "first_page": 168,
       "last_page": 187
     },
     "CV": {

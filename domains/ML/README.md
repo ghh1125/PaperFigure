@@ -4,7 +4,7 @@
 
 [下载分册 · 93 页](PaperFigure-ML.pdf?raw=1) · [总册第 1–93 页](../../PaperFigure.pdf#page=1) · [全部领域](../../README.md)
 
-本次新增 62 张。点击图名可查看原尺寸 PNG，图号在各册中保持一致。
+点击图名可查看原尺寸 PNG，图号在各册中保持一致。
 
 ## 知识蒸馏与模型压缩
 
@@ -153,49 +153,49 @@
 
 | 主领域 | 总册页 | 图号 | 图名 |
 | --- | ---: | --- | --- |
-| [AI](../AI/README.md) | 96 | 18-02 | [潜在学生模型、奖励信号与动作预测](../../figures/training/18-02.png) |
-| [AI](../AI/README.md) | 97 | 16-08 | [视觉推理中的过程奖励与优势估计](../../figures/training/16-08.png) |
-| [AI](../AI/README.md) | 107 | V01-069 | [动词和名词的分组原型](../../video-frames/01/069s.png) |
-| [AI](../AI/README.md) | 108 | V01-079 | [按观测选择类别原型](../../video-frames/01/079s.png) |
-| [AI](../AI/README.md) | 113 | 07-02 | [病理图像与基因组的训练、缺失模态推理及生存预测](../../figures/multimodal/07-02.png) |
-| [AI](../AI/README.md) | 115 | 16-09 | [酶反应适配器与蛋白质语言模型专家模块](../../figures/structure/16-09.png) |
-| [AI](../AI/README.md) | 116 | 28-02 | [电磁超表面拓扑结构的条件扩散设计流程](../../figures/generation/28-02.png) |
-| [AI](../AI/README.md) | 117 | 28-03 | [拓扑结构生成的扩散 Transformer 架构](../../figures/generation/28-03.png) |
-| [AI](../AI/README.md) | 118 | 49-01 | [COMPASS 基于知识图谱的会话推荐与偏好推理](../../figures/papers/49-01.png) |
-| [AI](../AI/README.md) | 121 | 65-01 | [ViEEG 层次神经编码与脑电视觉解码](../../figures/papers/65-01.png) |
-| [AI](../AI/README.md) | 122 | 69-01 | [AI4Research 人工智能辅助科学研究的任务图谱](../../figures/leon/69-01.png) |
-| [AI](../AI/README.md) | 123 | 70-01 | [CohortNet 病历特征学习、队列发现与预测](../../figures/leon/70-01.png) |
-| [AI](../AI/README.md) | 124 | 71-01 | [CohortNet 队列匹配与预测结果解释](../../figures/leon/71-01.png) |
-| [AI](../AI/README.md) | 125 | 109-01 | [MedGNN 城市特征与处方数据的图建模](../../figures/leon/109-01.png) |
-| [AI](../AI/README.md) | 126 | 129-01 | [蛋白质语言模型的表征、预测与生成任务](../../figures/leon/129-01.png) |
-| [AI](../AI/README.md) | 127 | 129-02 | [蛋白质结构、功能预测与序列生成流程](../../figures/leon/129-02.png) |
-| [AI](../AI/README.md) | 128 | 156-02 | [队列研究中的采样、数据整合与分析流程](../../figures/leon/156-02.png) |
-| [AI](../AI/README.md) | 129 | 168-01 | [自适应脑深部刺激的算法评估框架](../../figures/leon/168-01.png) |
-| [Agent](../Agent/README.md) | 133 | 66-01 | [教师介入、轨迹回溯与分歧点优势重估](../../figures/collections/66-01.png) |
-| [Agent](../Agent/README.md) | 134 | 66-03 | [长程任务的规划难度与决策步数缩减](../../figures/collections/66-03.png) |
-| [Agent](../Agent/README.md) | 135 | 66-04 | [SEED 回顾式技能标注与在线自蒸馏](../../figures/collections/66-04.png) |
-| [Agent](../Agent/README.md) | 136 | 67-01 | [智能体关键步骤分析与选择性自蒸馏](../../figures/collections/67-01.png) |
-| [Agent](../Agent/README.md) | 137 | 67-02 | [轨迹错误诊断与逐步强化学习](../../figures/collections/67-02.png) |
-| [Agent](../Agent/README.md) | 138 | 67-04 | [多视角教师监督与半马尔可夫分层信用分配](../../figures/collections/67-04.png) |
-| [Agent](../Agent/README.md) | 139 | 67-05 | [PCSD 多轮交互中的持续一致性自蒸馏](../../figures/collections/67-05.png) |
-| [Agent](../Agent/README.md) | 140 | 67-06 | [GRPO 预热、技能回顾与隐藏状态对齐](../../figures/collections/67-06.png) |
-| [Agent](../Agent/README.md) | 141 | 67-07 | [GRSD 轨迹组反思与策略自蒸馏](../../figures/collections/67-07.png) |
-| [Agent](../Agent/README.md) | 142 | 134-01 | [Agent-Pro 从动作反思到策略更新](../../figures/leon/134-01.png) |
-| [Agent](../Agent/README.md) | 143 | 134-02 | [Agent-Pro 环境交互、信念更新与策略评估](../../figures/leon/134-02.png) |
-| [Agent](../Agent/README.md) | 144 | 152-01 | [分层决策智能体的离线强化学习与策略微调](../../figures/leon/152-01.png) |
-| [Agent](../Agent/README.md) | 153 | 83-01 | [CoMaPOI 轨迹分析与多智能体地点预测](../../figures/leon/83-01.png) |
-| [Agent](../Agent/README.md) | 158 | 120-01 | [MaskSearch 智能体检索预训练与搜索工具调用](../../figures/leon/120-01.png) |
-| [Agent](../Agent/README.md) | 164 | 125-03 | [网页智能体的数据准备与分阶段训练](../../figures/leon/125-03.png) |
-| [Agent](../Agent/README.md) | 166 | 130-02 | [NovelSeek 在科学任务中的分工与应用](../../figures/leon/130-02.png) |
-| [Agent](../Agent/README.md) | 168 | 66-08 | [分子优化智能体的多轮采样与轨迹奖励](../../figures/collections/66-08.png) |
-| [Agent](../Agent/README.md) | 170 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](../../figures/collections/67-08.png) |
-| [Agent](../Agent/README.md) | 171 | 67-09 | [机器人场景仿真、轨迹规划与策略迁移](../../figures/collections/67-09.png) |
-| [Agent](../Agent/README.md) | 174 | 135-01 | [BAR 任务规划中前向与反向推理的对比](../../figures/leon/135-01.png) |
-| [Agent](../Agent/README.md) | 175 | 135-02 | [BAR 子目标分解、初始计划与反馈修订](../../figures/leon/135-02.png) |
-| [Agent](../Agent/README.md) | 176 | 135-03 | [分层任务树中的资源依赖与合成路线](../../figures/leon/135-03.png) |
-| [Agent](../Agent/README.md) | 180 | 67-03 | [智能体安全规则演化与策略联合优化](../../figures/collections/67-03.png) |
-| [Agent](../Agent/README.md) | 182 | 161-01 | [CheatAgent 推荐场景中的正常与异常交互](../../figures/leon/161-01.png) |
-| [Agent](../Agent/README.md) | 183 | 161-02 | [CheatAgent 推荐系统鲁棒性评估流程](../../figures/leon/161-02.png) |
+| [AI](../AI/README.md) | 94 | 16-08 | [视觉推理中的过程奖励与优势估计](../../figures/training/16-08.png) |
+| [AI](../AI/README.md) | 95 | 07-02 | [病理图像与基因组的训练、缺失模态推理及生存预测](../../figures/multimodal/07-02.png) |
+| [AI](../AI/README.md) | 97 | 16-09 | [酶反应适配器与蛋白质语言模型专家模块](../../figures/structure/16-09.png) |
+| [AI](../AI/README.md) | 98 | 28-02 | [电磁超表面拓扑结构的条件扩散设计流程](../../figures/generation/28-02.png) |
+| [AI](../AI/README.md) | 99 | 28-03 | [拓扑结构生成的扩散 Transformer 架构](../../figures/generation/28-03.png) |
+| [AI](../AI/README.md) | 100 | 49-01 | [COMPASS 基于知识图谱的会话推荐与偏好推理](../../figures/papers/49-01.png) |
+| [AI](../AI/README.md) | 103 | 65-01 | [ViEEG 层次神经编码与脑电视觉解码](../../figures/papers/65-01.png) |
+| [AI](../AI/README.md) | 104 | 69-01 | [AI4Research 人工智能辅助科学研究的任务图谱](../../figures/leon/69-01.png) |
+| [AI](../AI/README.md) | 105 | 70-01 | [CohortNet 病历特征学习、队列发现与预测](../../figures/leon/70-01.png) |
+| [AI](../AI/README.md) | 106 | 71-01 | [CohortNet 队列匹配与预测结果解释](../../figures/leon/71-01.png) |
+| [AI](../AI/README.md) | 107 | 109-01 | [MedGNN 城市特征与处方数据的图建模](../../figures/leon/109-01.png) |
+| [AI](../AI/README.md) | 108 | 129-01 | [蛋白质语言模型的表征、预测与生成任务](../../figures/leon/129-01.png) |
+| [AI](../AI/README.md) | 109 | 129-02 | [蛋白质结构、功能预测与序列生成流程](../../figures/leon/129-02.png) |
+| [AI](../AI/README.md) | 110 | 156-02 | [队列研究中的采样、数据整合与分析流程](../../figures/leon/156-02.png) |
+| [AI](../AI/README.md) | 111 | 168-01 | [自适应脑深部刺激的算法评估框架](../../figures/leon/168-01.png) |
+| [Agent](../Agent/README.md) | 115 | 66-01 | [教师介入、轨迹回溯与分歧点优势重估](../../figures/collections/66-01.png) |
+| [Agent](../Agent/README.md) | 116 | 66-03 | [长程任务的规划难度与决策步数缩减](../../figures/collections/66-03.png) |
+| [Agent](../Agent/README.md) | 117 | 66-04 | [SEED 回顾式技能标注与在线自蒸馏](../../figures/collections/66-04.png) |
+| [Agent](../Agent/README.md) | 118 | 67-01 | [智能体关键步骤分析与选择性自蒸馏](../../figures/collections/67-01.png) |
+| [Agent](../Agent/README.md) | 119 | 67-02 | [轨迹错误诊断与逐步强化学习](../../figures/collections/67-02.png) |
+| [Agent](../Agent/README.md) | 120 | 67-04 | [多视角教师监督与半马尔可夫分层信用分配](../../figures/collections/67-04.png) |
+| [Agent](../Agent/README.md) | 121 | 67-05 | [PCSD 多轮交互中的持续一致性自蒸馏](../../figures/collections/67-05.png) |
+| [Agent](../Agent/README.md) | 122 | 67-06 | [GRPO 预热、技能回顾与隐藏状态对齐](../../figures/collections/67-06.png) |
+| [Agent](../Agent/README.md) | 123 | 67-07 | [GRSD 轨迹组反思与策略自蒸馏](../../figures/collections/67-07.png) |
+| [Agent](../Agent/README.md) | 124 | 134-01 | [Agent-Pro 从动作反思到策略更新](../../figures/leon/134-01.png) |
+| [Agent](../Agent/README.md) | 125 | 134-02 | [Agent-Pro 环境交互、信念更新与策略评估](../../figures/leon/134-02.png) |
+| [Agent](../Agent/README.md) | 126 | 152-01 | [分层决策智能体的离线强化学习与策略微调](../../figures/leon/152-01.png) |
+| [Agent](../Agent/README.md) | 135 | 83-01 | [CoMaPOI 轨迹分析与多智能体地点预测](../../figures/leon/83-01.png) |
+| [Agent](../Agent/README.md) | 140 | 120-01 | [MaskSearch 智能体检索预训练与搜索工具调用](../../figures/leon/120-01.png) |
+| [Agent](../Agent/README.md) | 146 | 125-03 | [网页智能体的数据准备与分阶段训练](../../figures/leon/125-03.png) |
+| [Agent](../Agent/README.md) | 148 | 130-02 | [NovelSeek 在科学任务中的分工与应用](../../figures/leon/130-02.png) |
+| [Agent](../Agent/README.md) | 150 | 66-08 | [分子优化智能体的多轮采样与轨迹奖励](../../figures/collections/66-08.png) |
+| [Agent](../Agent/README.md) | 154 | 135-01 | [BAR 任务规划中前向与反向推理的对比](../../figures/leon/135-01.png) |
+| [Agent](../Agent/README.md) | 155 | 135-02 | [BAR 子目标分解、初始计划与反馈修订](../../figures/leon/135-02.png) |
+| [Agent](../Agent/README.md) | 156 | 135-03 | [分层任务树中的资源依赖与合成路线](../../figures/leon/135-03.png) |
+| [Agent](../Agent/README.md) | 160 | 67-03 | [智能体安全规则演化与策略联合优化](../../figures/collections/67-03.png) |
+| [Agent](../Agent/README.md) | 162 | 161-01 | [CheatAgent 推荐场景中的正常与异常交互](../../figures/leon/161-01.png) |
+| [Agent](../Agent/README.md) | 163 | 161-02 | [CheatAgent 推荐系统鲁棒性评估流程](../../figures/leon/161-02.png) |
+| [VLA](../VLA/README.md) | 170 | 18-02 | [潜在学生模型、奖励信号与动作预测](../../figures/training/18-02.png) |
+| [VLA](../VLA/README.md) | 171 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](../../figures/collections/67-08.png) |
+| [VLA](../VLA/README.md) | 172 | 67-09 | [EmbodiRSI 机器人场景仿真、轨迹规划与策略迁移](../../figures/collections/67-09.png) |
+| [VLA](../VLA/README.md) | 182 | V01-069 | [动词和名词的分组原型](../../video-frames/01/069s.png) |
+| [VLA](../VLA/README.md) | 183 | V01-079 | [按观测选择类别原型](../../video-frames/01/079s.png) |
 | [CV](../CV/README.md) | 192 | 17-01 | [遥感地物分类的光谱与空间提示融合及模型微调](../../figures/training/17-01.png) |
 | [CV](../CV/README.md) | 193 | 74-01 | [HAC++ 三维高斯表示的上下文压缩](../../figures/leon/74-01.png) |
 | [CV](../CV/README.md) | 194 | 84-01 | [CA-I2P 通道自适应匹配与图像点云配准](../../figures/leon/84-01.png) |

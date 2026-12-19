@@ -194,3 +194,37 @@
 | 166 | [顶会论文学习科研绘图，一学一个不吱声‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/682edf990000000022037bad) | 5 | [p1](figures/leon/166-01.png)、[p5](figures/leon/166-05.png) |
 | 167 | [审稿人都忍不住称赞的科研绘图！学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/682edbee0000000022036557) | 6 | [p1](figures/leon/167-01.png)、[p2](figures/leon/167-02.png) |
 | 168 | [每日学习科研绘图，培养科研审美！](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/682db17e00000000220369fe) | 7 | [p1](figures/leon/168-01.png) |
+
+## 顶会主图审美积累
+
+2026 年 12 月 19 日复核 [xxxxx 的主页](https://www.xiaohongshu.com/user/profile/63101f8a000000001200f621)。主页显示 35 篇公开笔记。两篇图集各 9 张，原图内容与顺序均与已有记录一致。另逐页检查了 22 篇候选笔记的 89 页配图，未发现其他论文框架图。
+
+按原帖顺序列出 18 张图。点击图名查看原尺寸 PNG。总册中可点击图下方的数字，在同一篇笔记的 9 张图之间跳转。
+
+### [顶会主图审美积累 1](https://www.xiaohongshu.com/explore/6ae773e5000000001200ce22)
+
+| 原页 | 图号 | 图名 | 分册 | 分册页 | 总册页 |
+| ---: | --- | --- | --- | ---: | ---: |
+| 1 | 66-01 | [教师介入、轨迹回溯与分歧点优势重估](figures/collections/66-01.png) | [Agent](domains/Agent/README.md) | 1 | 115 |
+| 2 | 66-02 | [MedEVM 逐轮证据下的等待与诊断决策](figures/collections/66-02.png) | [Agent](domains/Agent/README.md) | 35 | 149 |
+| 3 | 66-03 | [长程任务的规划难度与决策步数缩减](figures/collections/66-03.png) | [Agent](domains/Agent/README.md) | 2 | 116 |
+| 4 | 66-04 | [SEED 回顾式技能标注与在线自蒸馏](figures/collections/66-04.png) | [Agent](domains/Agent/README.md) | 3 | 117 |
+| 5 | 66-05 | [真实交互轨迹采集与智能体防护模型训练](figures/collections/66-05.png) | [Agent](domains/Agent/README.md) | 44 | 158 |
+| 6 | 66-06 | [EvoBreak 智能体经验记忆的风险评估框架](figures/collections/66-06.png) | [Agent](domains/Agent/README.md) | 45 | 159 |
+| 7 | 66-07 | [多种教师解题视角与学生分布对齐](figures/collections/66-07.png) | [ML](domains/ML/README.md) | 74 | 74 |
+| 8 | 66-08 | [分子优化智能体的多轮采样与轨迹奖励](figures/collections/66-08.png) | [Agent](domains/Agent/README.md) | 36 | 150 |
+| 9 | 66-09 | [FaGeL 从织物传感到家居控制与反馈](figures/collections/66-09.png) | [Agent](domains/Agent/README.md) | 37 | 151 |
+
+### [顶会主图审美积累 2](https://www.xiaohongshu.com/explore/6ae82954000000002701737b)
+
+| 原页 | 图号 | 图名 | 分册 | 分册页 | 总册页 |
+| ---: | --- | --- | --- | ---: | ---: |
+| 1 | 67-01 | [智能体关键步骤分析与选择性自蒸馏](figures/collections/67-01.png) | [Agent](domains/Agent/README.md) | 4 | 118 |
+| 2 | 67-02 | [轨迹错误诊断与逐步强化学习](figures/collections/67-02.png) | [Agent](domains/Agent/README.md) | 5 | 119 |
+| 3 | 67-03 | [智能体安全规则演化与策略联合优化](figures/collections/67-03.png) | [Agent](domains/Agent/README.md) | 46 | 160 |
+| 4 | 67-04 | [多视角教师监督与半马尔可夫分层信用分配](figures/collections/67-04.png) | [Agent](domains/Agent/README.md) | 6 | 120 |
+| 5 | 67-05 | [PCSD 多轮交互中的持续一致性自蒸馏](figures/collections/67-05.png) | [Agent](domains/Agent/README.md) | 7 | 121 |
+| 6 | 67-06 | [GRPO 预热、技能回顾与隐藏状态对齐](figures/collections/67-06.png) | [Agent](domains/Agent/README.md) | 8 | 122 |
+| 7 | 67-07 | [GRSD 轨迹组反思与策略自蒸馏](figures/collections/67-07.png) | [Agent](domains/Agent/README.md) | 9 | 123 |
+| 8 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](figures/collections/67-08.png) | [VLA](domains/VLA/README.md) | 4 | 171 |
+| 9 | 67-09 | [EmbodiRSI 机器人场景仿真、轨迹规划与策略迁移](figures/collections/67-09.png) | [VLA](domains/VLA/README.md) | 5 | 172 |
