@@ -1,6 +1,6 @@
 # PaperFigure
 
-[下载总册 · 338 页](PaperFigure.pdf?raw=1) · [Agent 分册 · 53 页](domains/Agent/PaperFigure-Agent.pdf?raw=1) · [VLA 分册 · 20 页](domains/VLA/PaperFigure-VLA.pdf?raw=1) · [浏览图库](GALLERY.md)
+[下载总册 · 338 页](PaperFigure.pdf?raw=1) · [Agent 分册 · 53 页](domains/Agent/PaperFigure-Agent.pdf?raw=1) · [VLA 分册 · 20 页](domains/VLA/PaperFigure-VLA.pdf?raw=1) · [浏览图库](GALLERY.md) · [画论文框架图](#用参考图画论文框架图)
 
 290 张图文参考图和 48 张视频截图按研究任务分为六个领域。每页一图，页眉可跳转到各领域，页脚可回到原笔记。
 
@@ -14,6 +14,29 @@
 | [NLP · 自然语言处理](domains/NLP/README.md) | 检索增强生成、知识推理、语言模型后训练与对齐 | 252–338 | [87 页 PDF](domains/NLP/PaperFigure-NLP.pdf?raw=1) |
 
 每张图只归入一个主领域。VLA 分册前 5 页为机器人动作生成与策略学习，后 15 页是单列的 PAR-VLA 动作预判参考图。
+
+## 用参考图画论文框架图
+
+[`$paper-figure`](skills/paper-figure/SKILL.md) 是用于论文方法图的 Codex 技能。先读论文、打开原图并说明借鉴之处，再画关键机制、整合全图，最后沿箭头核对计算逻辑和版面。也可以先看[按画图问题整理的 10 张参考图](skills/paper-figure/references/patterns.md)，按分支、反馈、门控或局部放大等需求选图。
+
+在 Codex 中发送下面的安装请求。
+
+```text
+用 $skill-installer 安装 https://github.com/ghh1125/PaperFigure/tree/main/skills/paper-figure
+```
+
+安装后在新会话附上论文或方法章节，即可这样使用。
+
+```text
+$paper-figure 先找两张结构相近的参考图，说明各借鉴什么，再画论文框架图，交付可编辑源文件和 PDF。
+$paper-figure 只看这个模块的反馈箭头，帮我核对是否与公式一致。
+```
+
+已克隆仓库时也可在根目录直接检索原图。把下方的关键词换成图号或方法名即可。
+
+```bash
+python3 skills/paper-figure/scripts/find_references.py 反馈 循环
+```
 
 ## 按原帖浏览
 
