@@ -80,3 +80,117 @@
 | 63 | [ICCV极致清爽的论文绘图风格！🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/686dfbb1000000001201450e) | CV | [DeRIS 指代表达分割中的感知与认知解耦](figures/papers/63-01.png) |
 | 64 | [CV的高质量论文绘图总是亮眼！🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/686cdfd30000000010013139) | CV | [FrDiff 频域扩散与无配对图像去雾](figures/papers/64-01.png) |
 | 65 | [MM25最新高质量论文绘图！学习🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/686a2b6a000000000b02ec44) | AI | [ViEEG 层次神经编码与脑电视觉解码](figures/papers/65-01.png) |
+
+## 第三批
+
+第 66、67 号为 [xxxxx](https://www.xiaohongshu.com/user/profile/63101f8a000000001200f621) 的两组《顶会主图审美积累》。第 68 至 168 号来自[莱昂的科研日记](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c)。
+
+主页翻至底部共显示 153 个条目，扣除两条重复置顶后为 151 篇。其中 36 篇已在第二批收录，本次逐页核对另外 101 篇图文。其余 14 篇为 1 条视频和 13 篇配色网站、素材、会议动态等非框架主题笔记。
+
+本批共核对 318 页，收录 199 张。表中 p 表示图集原页码。封面或拼图与单页重复时优先保留无遮挡的单页。同篇论文中展示不同模块、流程或案例的图分别保留。
+
+| 编号 | 原笔记 | 图集页数 | 收录原页 |
+| --- | --- | ---: | --- |
+| 66 | [顶会主图审美积累1](https://www.xiaohongshu.com/explore/6ae773e5000000001200ce22) | 9 | [p1](figures/collections/66-01.png)、[p2](figures/collections/66-02.png)、[p3](figures/collections/66-03.png)、[p4](figures/collections/66-04.png)、[p5](figures/collections/66-05.png)、[p6](figures/collections/66-06.png)、[p7](figures/collections/66-07.png)、[p8](figures/collections/66-08.png)、[p9](figures/collections/66-09.png) |
+| 67 | [顶会主图审美积累2](https://www.xiaohongshu.com/explore/6ae82954000000002701737b) | 9 | [p1](figures/collections/67-01.png)、[p2](figures/collections/67-02.png)、[p3](figures/collections/67-03.png)、[p4](figures/collections/67-04.png)、[p5](figures/collections/67-05.png)、[p6](figures/collections/67-06.png)、[p7](figures/collections/67-07.png)、[p8](figures/collections/67-08.png)、[p9](figures/collections/67-09.png) |
+| 68 | [优质绘图鉴赏｜大笔泼墨式绘图风格学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68a69417000000001d024070) | 1 | [p1](figures/leon/68-01.png) |
+| 69 | [科研绘图鉴赏｜用优质图标讲好论文故事‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68a4099f000000001d000be1) | 1 | [p1](figures/leon/69-01.png) |
+| 70 | [每日绘图学习之清凉一夏 ｜ AAAI刚好用‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6874b516000000000b01d261) | 1 | [p1](figures/leon/70-01.png) |
+| 71 | [A会的高质量论文绘图鉴赏！🀄顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68737316000000000b01dbcb) | 1 | [p1](figures/leon/71-01.png) |
+| 72 | [AAAI25的大开大合式绘图！学习🀄顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/687224600000000011003827) | 1 | [p1](figures/leon/72-01.png) |
+| 73 | [这么高级的绘图模板！确定不来学习吗‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68709977000000000d01b088) | 1 | [p1](figures/leon/73-01.png) |
+| 74 | [我好像发现了一个究极亮眼的绘图模板‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/686b826e00000000120147e0) | 1 | [p1](figures/leon/74-01.png) |
+| 75 | [ICCV的绝佳舒适绘图配色！学习🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6868ce74000000000b02e20d) | 1 | [p1](figures/leon/75-01.png) |
+| 76 | [ICML高质量绘图鉴赏！一起学习🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68678c700000000010012278) | 1 | [p1](figures/leon/76-01.png) |
+| 77 | [大模型Agent绘图就这么画！🀄️顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68674d19000000000b02c273) | 1 | [p1](figures/leon/77-01.png) |
+| 78 | [清新风绘图你就这么画！直接🀄️顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/686632da000000001001134f) | 1 | [p1](figures/leon/78-01.png) |
+| 79 | [绝佳清爽风格绘图！一起学习🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6864ed93000000000d01b2fd) | 1 | [p1](figures/leon/79-01.png) |
+| 80 | [多智能体高质量绘图！学习起来🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6864c2a2000000000d02627e) | 1 | [p1](figures/leon/80-01.png) |
+| 81 | [Multi-Agent高质量绘图！学习🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6864aad700000000120151ba) | 1 | [p1](figures/leon/81-01.png) |
+| 82 | [ICCV25清爽简洁论文绘图！学习🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6863938b00000000100128ca) | 1 | [p1](figures/leon/82-01.png) |
+| 83 | [大模型浅色系风格绘图！学习🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68623d56000000000b01e1d1) | 1 | [p1](figures/leon/83-01.png) |
+| 84 | [ICCV25高分论文绘图鉴赏！学习🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6862379400000000100262fc) | 1 | [p1](figures/leon/84-01.png) |
+| 85 | [ICCV25高质量论文绘图！学习🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6860e181000000000d025a31) | 1 | [p1](figures/leon/85-01.png) |
+| 86 | [ICCV25高质量论文绘图！学习🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685fa391000000000d019af0) | 1 | [p1](figures/leon/86-01.png) |
+| 87 | [新鲜出炉的ICCV论文绘图！学习🎯顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685e2e9c0000000010012b52) | 2 | [p2](figures/leon/87-02.png)（p1 为封面） |
+| 88 | [ICML25高质量绘图配色鉴赏｜就这么学‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685e2b1a0000000012016f9d) | 2 | [p1](figures/leon/88-01.png)（p2 为封面） |
+| 89 | [被限流了！这么高质量的绘图刷到就是赚‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685cfcc8000000000d0276d5) | 1 | [p1](figures/leon/89-01.png) |
+| 90 | [这是导师都赞不绝口的论文绘图｜学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685cc45200000000110035ed) | 1 | [p1](figures/leon/90-01.png) |
+| 91 | [AAAI高质量绘图鉴赏｜这么学拿Accept‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685b6fb6000000000b02dcd4) | 1 | [p1](figures/leon/91-01.png) |
+| 92 | [高质量时空挖掘论文绘图｜学到就是赚到‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685b5fda000000000b02faf5) | 1 | [p1](figures/leon/92-01.png) |
+| 93 | [时序预测的绘图就得这么画！暗深色系‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685a1df9000000000d01a3a1) | 1 | [p1](figures/leon/93-01.png) |
+| 94 | [多模态大模型高质量绘图鉴赏｜顶刊配色‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6858c575000000000b01f4fc) | 1 | [p1](figures/leon/94-01.png) |
+| 95 | [高质量论文绘图就得这么画！快来学习吧‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6857c7ec000000000b01c682) | 1 | [p1](figures/leon/95-01.png) |
+| 96 | [NeurIPS优质绘图鉴赏 ｜ 时空挖掘预测‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68577c05000000000d0279e6) | 1 | [p1](figures/leon/96-01.png) |
+| 97 | [CVPR25优质绘图学配色 ｜ 3D高斯溅射‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685660b90000000011003034) | 1 | [p1](figures/leon/97-01.png) |
+| 98 | [CVPR25优质绘图鉴赏系列 ｜ 3D高斯溅射‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68562c8a0000000010024481) | 1 | [p1](figures/leon/98-01.png) |
+| 99 | [AAAI25优质绘图鉴赏系列｜多模态推荐‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6855292d0000000010011a03) | 1 | [p1](figures/leon/99-01.png) |
+| 100 | [AAAI25优质绘图鉴赏系列｜图神经网络‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6854d7a30000000010013346) | 1 | [p1](figures/leon/100-01.png) |
+| 101 | [AAAI25优质绘图鉴赏系列｜零样本学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68541413000000000b02c4b9) | 1 | [p1](figures/leon/101-01.png) |
+| 102 | [AAAI25优质绘图鉴赏系列｜黎曼几何学‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6853d5eb000000000b01e9d7) | 1 | [p1](figures/leon/102-01.png) |
+| 103 | [AAAI25优质绘图鉴赏系列｜图神经网络‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6853a0b00000000011003965) | 3 | [p1](figures/leon/103-01.png)、[p2](figures/leon/103-02.png)、[p3](figures/leon/103-03.png) |
+| 104 | [为论文画图苦恼？来学高分AAAI的绘图‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685297c7000000000b02cbfc) | 3 | [p1](figures/leon/104-01.png)、[p2](figures/leon/104-02.png) |
+| 105 | [AAAI25优质绘图鉴赏｜适合新手模仿‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68525011000000002301f58b) | 2 | [p1](figures/leon/105-01.png)、[p2](figures/leon/105-02.png) |
+| 106 | [AAAI25的优质绘图鉴赏！赶ddl的来学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685234f2000000002202f774) | 3 | [p1](figures/leon/106-01.png)、[p2](figures/leon/106-02.png) |
+| 107 | [听说你LLM绘图没有思路？那就来学学吧‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/685134ad00000000220361c8) | 4 | [p2](figures/leon/107-02.png)（p1 为合辑） |
+| 108 | [AAAI的优质绘图鉴赏！赶ddl的快来学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6850fd44000000002202d61c) | 1 | [p1](figures/leon/108-01.png) |
+| 109 | [简单的图形➕元素也可以绘制饱满的绘图‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6850e3930000000023016fd0) | 3 | [p1](figures/leon/109-01.png) |
+| 110 | [RAG的绘图就这么画！铁定拿高分！学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/684ff23c000000002300113d) | 4 | [p1](figures/leon/110-01.png)、[p2](figures/leon/110-02.png)、[p3](figures/leon/110-03.png) |
+| 111 | [词文达意/言简意赅的绘图也是一种技巧‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/684f91ba0000000023013b5a) | 4 | [p2](figures/leon/111-02.png)、[p3](figures/leon/111-03.png)（p1 为合辑） |
+| 112 | [大半夜学点科研绘图应该很正常吧！学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/684eebf80000000023014608) | 4 | [p2](figures/leon/112-02.png)、[p3](figures/leon/112-03.png)（p1 为合辑） |
+| 113 | [清爽系列｜一脉相承的顶会论文绘图画风‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/684d15d10000000023017b3e) | 2 | [p1](figures/leon/113-01.png) |
+| 114 | [清新明快的RAG绘图风格！学习🀄顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/684d0efd0000000023015278) | 1 | [p1](figures/leon/114-01.png) |
+| 115 | [清爽风格的绘图！审稿人看了都得打高分‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/684cf2cd00000000230137a6) | 3 | [p1](figures/leon/115-01.png) |
+| 116 | [清晰简洁的RAG绘图！学起来🀄️顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/684c0dc6000000002300d20d) | 5 | [p2](figures/leon/116-02.png)、[p3](figures/leon/116-03.png)（p1 为合辑） |
+| 117 | [学习清爽的绘图风格！一举俘获导师芳心‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/684bbdc70000000022035f3b) | 4 | [p2](figures/leon/117-02.png)（p1 为合辑） |
+| 118 | [信息密度高的绘图也是吸引审稿人的策略‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/684b9e31000000002301eb86) | 7 | [p1](figures/leon/118-01.png)、[p3](figures/leon/118-03.png)、[p4](figures/leon/118-04.png)、[p7](figures/leon/118-07.png) |
+| 119 | [一如既往的马卡龙绘图风格！快学习起来‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/684a4c19000000002300eaec) | 3 | [p1](figures/leon/119-01.png)、[p2](figures/leon/119-02.png) |
+| 120 | [经典的信息量拉满的大模型绘图！学不完‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68494bbe0000000022036e7f) | 3 | [p1](figures/leon/120-01.png) |
+| 121 | [卡通风的大模型综述绘图！学起来发顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6848fb850000000023013e05) | 11 | [p1](figures/leon/121-01.png)、[p2](figures/leon/121-02.png)、[p3](figures/leon/121-03.png)、[p5](figures/leon/121-05.png)、[p6](figures/leon/121-06.png)、[p7](figures/leon/121-07.png)、[p8](figures/leon/121-08.png)、[p9](figures/leon/121-09.png)、[p10](figures/leon/121-10.png)、[p11](figures/leon/121-11.png) |
+| 122 | [简洁清爽的绘图是征服审稿人的制胜法宝‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6847bc66000000002202a059) | 2 | [p1](figures/leon/122-01.png) |
+| 123 | [听说MM绘图的标准风格？学了就Accept‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6847a8ff0000000022037b1a) | 4 | [p1](figures/leon/123-01.png)、[p2](figures/leon/123-02.png)、[p3](figures/leon/123-03.png) |
+| 124 | [每日科研分享｜漂亮的绘图总是眉目传情‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6846a8b1000000002301ed2b) | 3 | [p1](figures/leon/124-01.png)、[p2](figures/leon/124-02.png)、[p3](figures/leon/124-03.png) |
+| 125 | [每日科研分享｜好的绘图总是琳琅满目‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68465b3e000000002301f34d) | 3 | [p1](figures/leon/125-01.png)、[p2](figures/leon/125-02.png)、[p3](figures/leon/125-03.png) |
+| 126 | [富有设计感的大模型综述绘图，学了不亏‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/684509f7000000002300df40) | 3 | [p1](figures/leon/126-01.png) |
+| 127 | [多巴胺式科研绘图，舒适清爽，快来学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6843b86900000000230120a5) | 2 | [p1](figures/leon/127-01.png)、[p2](figures/leon/127-02.png) |
+| 128 | [牛马科研人之深夜偷偷学绘图！卷死同门‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6842fa79000000002300ee5c) | 5 | [p1](figures/leon/128-01.png)、[p2](figures/leon/128-02.png)、[p3](figures/leon/128-03.png)、[p4](figures/leon/128-04.png) |
+| 129 | [重生之我在学大模型绘图，偷偷惊艳导师‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6842621c000000002202d691) | 2 | [p1](figures/leon/129-01.png)、[p2](figures/leon/129-02.png) |
+| 130 | [精美绝伦的Agent绘图！一学一个不吱声‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6841c1e900000000230001c2) | 2 | [p1](figures/leon/130-01.png)、[p2](figures/leon/130-02.png) |
+| 131 | [大模型的绘图总是很有设计感！好好学‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68411422000000002202bdeb) | 4 | [p1](figures/leon/131-01.png)、[p2](figures/leon/131-02.png)、[p3](figures/leon/131-03.png) |
+| 132 | [饱满的LLM绘图/审稿人看了都得Accept‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6840760d0000000022029ed2) | 4 | [p1](figures/leon/132-01.png)、[p2](figures/leon/132-02.png)、[p4](figures/leon/132-04.png) |
+| 133 | [清爽舒适的绘图是LLM论文必备！快学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6840795900000000220367e3) | 3 | [p1](figures/leon/133-01.png)、[p2](figures/leon/133-02.png) |
+| 134 | [什么❗️你问我同花打不打得过俘虏豪斯❓](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683ff2a3000000002202888e) | 3 | [p1](figures/leon/134-01.png)、[p2](figures/leon/134-02.png) |
+| 135 | [调教Agent就能愉快的玩耍《我的世界》 ❓](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683fd8da000000002300f3f5) | 4 | [p1](figures/leon/135-01.png)、[p2](figures/leon/135-02.png)、[p3](figures/leon/135-03.png) |
+| 136 | [卡通插图风的框架绘图也很有意思！学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683fc24c000000002301d979) | 4 | [p1](figures/leon/136-01.png)、[p2](figures/leon/136-02.png) |
+| 137 | [一见如故的清爽绘图！愣着干嘛还不快学‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683fc090000000002202c176) | 2 | [p1](figures/leon/137-01.png) |
+| 138 | [时空数据挖掘绘图风格很扎实！还不快学‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683e6e69000000002202de6e) | 5 | [p1](figures/leon/138-01.png)、[p2](figures/leon/138-02.png)、[p4](figures/leon/138-04.png) |
+| 139 | [ICML的清爽绘图风格！学了就能Accept‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683e6c99000000002300d4a5) | 3 | [p1](figures/leon/139-01.png) |
+| 140 | [LLM序列推荐高质感绘图，快来学习吧‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683d1c170000000023000816) | 3 | [p1](figures/leon/140-01.png)、[p2](figures/leon/140-02.png) |
+| 141 | [这绘图好，我爱学！SIGIR质感绘图学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683d18f4000000002300d912) | 3 | [p1](figures/leon/141-01.png)、[p2](figures/leon/141-02.png) |
+| 142 | [时空数据挖掘⛏️学绘图，指定有东西‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683bf84f000000002202a6d4) | 3 | [p1](figures/leon/142-01.png)、[p2](figures/leon/142-02.png) |
+| 143 | [简单元素➕线条也可画出顶会绘图，学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683bce82000000002202c211) | 2 | [p1](figures/leon/143-01.png)、[p2](figures/leon/143-02.png) |
+| 144 | [跟ACL学习SiGIR的绘图/主打信息量拉满‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683bca5d000000002301fc72) | 2 | [p1](figures/leon/144-01.png)、[p2](figures/leon/144-02.png) |
+| 145 | [跟ACL学习绘图之快速出图，快来学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683a7b3d00000000230170c5) | 2 | [p1](figures/leon/145-01.png)、[p2](figures/leon/145-02.png) |
+| 146 | [ACL的框架绘图是有东西哦！根本学不完‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683a793800000000230020e3) | 3 | [p1](figures/leon/146-01.png) |
+| 147 | [LLM绘图还得看ACL！学起来接Accept‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68392c590000000023003579) | 6 | [p1](figures/leon/147-01.png)、[p2](figures/leon/147-02.png)、[p4](figures/leon/147-04.png) |
+| 148 | [跟着ACL25学LLM绘图/学起来接Accept‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68392b170000000022035f29) | 3 | [p1](figures/leon/148-01.png)、[p2](figures/leon/148-02.png) |
+| 149 | [5个科研绘图素材网站推荐！快来学习吧‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683803bc000000002202c05e) | 1 | 未收录 · 图标网站 |
+| 150 | [通往男人心经过胃！好的绘图就是调味剂‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6837d686000000002202d8df) | 4 | [p1](figures/leon/150-01.png) |
+| 151 | [极简风科研绘图也是一种情调！快学习吧‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6837d46d000000002301dfc7) | 3 | [p1](figures/leon/151-01.png)、[p2](figures/leon/151-02.png) |
+| 152 | [LLM的手绘风框架绘图非常nice！快学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68368a3d0000000023015ae9) | 4 | [p1](figures/leon/152-01.png)、[p2](figures/leon/152-02.png) |
+| 153 | [简单风的科研绘图，模仿起来，必中顶会‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68368890000000002202efdf) | 5 | [p1](figures/leon/153-01.png)、[p2](figures/leon/153-02.png)、[p3](figures/leon/153-03.png)、[p4](figures/leon/153-04.png) |
+| 154 | [AAAI进展如何/能否一把Accept？必须滴‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683680670000000022006e2d) | 1 | 未收录 · 会议时间表 |
+| 155 | [跟着Nature子刊学绘图之 生物信息篇‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6835558800000000230127c2) | 4 | 未收录 · 统计结果图 |
+| 156 | [跟着Nature子刊学绘图之 生物信息篇‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/683553f2000000002300fa95) | 4 | [p2](figures/leon/156-02.png) |
+| 157 | [Latex就能绘制复杂模型图!开源好库推荐‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68342913000000002300d9d4) | 17 | [p1](figures/leon/157-01.png)、[p4](figures/leon/157-04.png)、[p5](figures/leon/157-05.png)、[p6](figures/leon/157-06.png)、[p7](figures/leon/157-07.png)、[p10](figures/leon/157-10.png)、[p13](figures/leon/157-13.png)、[p14](figures/leon/157-14.png)、[p17](figures/leon/157-17.png) |
+| 158 | [如何绘制LLM漫画风框架图？快来学习吧‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68342025000000002202ed58) | 4 | [p1](figures/leon/158-01.png)、[p2](figures/leon/158-02.png)、[p3](figures/leon/158-03.png) |
+| 159 | [还是熟悉的绘图配方，学了就能Accept‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68341ce3000000002202a8cc) | 5 | [p1](figures/leon/159-01.png) |
+| 160 | [听说照着学就Accept的绘图风格！学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6832b7e80000000023000135) | 6 | [p1](figures/leon/160-01.png)、[p2](figures/leon/160-02.png) |
+| 161 | [科研绘图如何生动饱满？快进来学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/6832b59d000000002301eed6) | 4 | [p1](figures/leon/161-01.png)、[p2](figures/leon/161-02.png) |
+| 162 | [审稿人看了都直接Accept的绘图！学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68313e5a000000002300242e) | 5 | [p1](figures/leon/162-01.png)、[p2](figures/leon/162-02.png)、[p3](figures/leon/162-03.png) |
+| 163 | [跟着Nature子刊学绘图！还不快来学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/68313c9e000000002301d76d) | 7 | 未收录 · 实验结果与统计图 |
+| 164 | [导师看了都迷糊的综述绘图！快来学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/682ff1bc000000002202a525) | 9 | [p1](figures/leon/164-01.png)、[p2](figures/leon/164-02.png)、[p3](figures/leon/164-03.png)、[p5](figures/leon/164-05.png)、[p6](figures/leon/164-06.png)、[p7](figures/leon/164-07.png)、[p8](figures/leon/164-08.png) |
+| 165 | [听说全网都在看的绘图素材！速速学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/682fe58f000000002301e423) | 7 | [p1](figures/leon/165-01.png)、[p2](figures/leon/165-02.png)、[p3](figures/leon/165-03.png) |
+| 166 | [顶会论文学习科研绘图，一学一个不吱声‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/682edf990000000022037bad) | 5 | [p1](figures/leon/166-01.png)、[p5](figures/leon/166-05.png) |
+| 167 | [审稿人都忍不住称赞的科研绘图！学习‼️](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/682edbee0000000022036557) | 6 | [p1](figures/leon/167-01.png)、[p2](figures/leon/167-02.png) |
+| 168 | [每日学习科研绘图，培养科研审美！](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c/682db17e00000000220369fe) | 7 | [p1](figures/leon/168-01.png) |
