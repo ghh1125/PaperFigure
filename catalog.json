@@ -110,7 +110,7 @@
         "CV"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 95,
+      "pdf_page": 96,
       "domain_page": 2
     },
     {
@@ -133,8 +133,8 @@
         "AI"
       ],
       "subtopic": "扩散模型与知识分解",
-      "pdf_page": 35,
-      "domain_page": 35
+      "pdf_page": 17,
+      "domain_page": 17
     },
     {
       "id": "08-02",
@@ -162,8 +162,8 @@
         "AI"
       ],
       "subtopic": "扩散模型与知识分解",
-      "pdf_page": 36,
-      "domain_page": 36
+      "pdf_page": 18,
+      "domain_page": 18
     },
     {
       "id": "08-03",
@@ -185,8 +185,8 @@
         "AI"
       ],
       "subtopic": "扩散模型与知识分解",
-      "pdf_page": 37,
-      "domain_page": 37
+      "pdf_page": 19,
+      "domain_page": 19
     },
     {
       "id": "09-02",
@@ -214,7 +214,7 @@
         "CV",
         "NLP"
       ],
-      "subtopic": "图学习与跨任务对齐",
+      "subtopic": "跨任务图文对齐与正则化",
       "pdf_page": 15,
       "domain_page": 15
     },
@@ -238,7 +238,7 @@
         "CV",
         "NLP"
       ],
-      "subtopic": "图学习与跨任务对齐",
+      "subtopic": "跨任务图文对齐与正则化",
       "pdf_page": 16,
       "domain_page": 16
     },
@@ -443,8 +443,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 38,
-      "domain_page": 38
+      "pdf_page": 20,
+      "domain_page": 20
     },
     {
       "id": "15-02",
@@ -464,8 +464,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 39,
-      "domain_page": 39
+      "pdf_page": 21,
+      "domain_page": 21
     },
     {
       "id": "15-05",
@@ -485,8 +485,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 40,
-      "domain_page": 40
+      "pdf_page": 22,
+      "domain_page": 22
     },
     {
       "id": "15-06",
@@ -506,8 +506,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 41,
-      "domain_page": 41
+      "pdf_page": 23,
+      "domain_page": 23
     },
     {
       "id": "15-07",
@@ -527,8 +527,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 42,
-      "domain_page": 42
+      "pdf_page": 24,
+      "domain_page": 24
     },
     {
       "id": "15-08",
@@ -548,8 +548,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 43,
-      "domain_page": 43
+      "pdf_page": 25,
+      "domain_page": 25
     },
     {
       "id": "15-09",
@@ -569,8 +569,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 44,
-      "domain_page": 44
+      "pdf_page": 26,
+      "domain_page": 26
     },
     {
       "id": "16-02",
@@ -744,7 +744,7 @@
         "NLP"
       ],
       "subtopic": "多模态推理与奖励建模",
-      "pdf_page": 94,
+      "pdf_page": 95,
       "domain_page": 1
     },
     {
@@ -767,7 +767,7 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 97,
+      "pdf_page": 98,
       "domain_page": 4
     },
     {
@@ -914,7 +914,7 @@
         "NLP"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 96,
+      "pdf_page": 97,
       "domain_page": 3
     },
     {
@@ -1240,15 +1240,16 @@
       ],
       "width": 1975,
       "height": 796,
-      "domain": "ML",
+      "domain": "GNN",
       "related_domains": [
+        "ML",
         "AI",
         "CV",
         "NLP"
       ],
-      "subtopic": "图学习与跨任务对齐",
-      "pdf_page": 17,
-      "domain_page": 17
+      "subtopic": "图结构学习与语言模型对齐",
+      "pdf_page": 79,
+      "domain_page": 13
     },
     {
       "id": "28-02",
@@ -1276,7 +1277,7 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 98,
+      "pdf_page": 99,
       "domain_page": 5
     },
     {
@@ -1299,7 +1300,7 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 99,
+      "pdf_page": 100,
       "domain_page": 6
     },
     {
@@ -2670,8 +2671,8 @@
       "related_domains": [],
       "subtopic": "时序分析与模型适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 45,
-      "domain_page": 45
+      "pdf_page": 27,
+      "domain_page": 27
     },
     {
       "id": "31-01",
@@ -2698,8 +2699,8 @@
       ],
       "subtopic": "序列推荐与用户建模",
       "collected_on": "2026-12-19",
-      "pdf_page": 58,
-      "domain_page": 58
+      "pdf_page": 38,
+      "domain_page": 38
     },
     {
       "id": "32-01",
@@ -2755,8 +2756,8 @@
       ],
       "subtopic": "时序分析与模型适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 46,
-      "domain_page": 46
+      "pdf_page": 28,
+      "domain_page": 28
     },
     {
       "id": "34-01",
@@ -2864,7 +2865,8 @@
       "paper_title": "Rethinking Uncertainly Missing and Ambiguous Visual Modality in Multi-Modal Entity Alignment",
       "domain": "NLP",
       "related_domains": [
-        "CV"
+        "CV",
+        "GNN"
       ],
       "subtopic": "实体与关系抽取",
       "collected_on": "2026-12-19",
@@ -2949,11 +2951,12 @@
       "domain": "AI",
       "related_domains": [
         "CV",
-        "NLP"
+        "NLP",
+        "GNN"
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 102,
+      "pdf_page": 103,
       "domain_page": 9
     },
     {
@@ -2982,8 +2985,8 @@
       ],
       "subtopic": "序列推荐与用户建模",
       "collected_on": "2026-12-19",
-      "pdf_page": 59,
-      "domain_page": 59
+      "pdf_page": 39,
+      "domain_page": 39
     },
     {
       "id": "42-01",
@@ -3010,8 +3013,8 @@
       ],
       "subtopic": "时序分析与模型适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 47,
-      "domain_page": 47
+      "pdf_page": 29,
+      "domain_page": 29
     },
     {
       "id": "43-01",
@@ -3175,11 +3178,13 @@
       "height": 1356,
       "paper_title": "CaDRec: Contextualized and Debiased Recommender Model",
       "domain": "ML",
-      "related_domains": [],
+      "related_domains": [
+        "GNN"
+      ],
       "subtopic": "序列推荐与用户建模",
       "collected_on": "2026-12-19",
-      "pdf_page": 60,
-      "domain_page": 60
+      "pdf_page": 40,
+      "domain_page": 40
     },
     {
       "id": "49-01",
@@ -3207,7 +3212,7 @@
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 100,
+      "pdf_page": 101,
       "domain_page": 7
     },
     {
@@ -3235,8 +3240,8 @@
       ],
       "subtopic": "序列推荐与用户建模",
       "collected_on": "2026-12-19",
-      "pdf_page": 61,
-      "domain_page": 61
+      "pdf_page": 41,
+      "domain_page": 41
     },
     {
       "id": "51-01",
@@ -3261,8 +3266,8 @@
       "related_domains": [],
       "subtopic": "序列推荐与用户建模",
       "collected_on": "2026-12-19",
-      "pdf_page": 62,
-      "domain_page": 62
+      "pdf_page": 42,
+      "domain_page": 42
     },
     {
       "id": "52-01",
@@ -3346,8 +3351,8 @@
       ],
       "subtopic": "时序分析与模型适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 48,
-      "domain_page": 48
+      "pdf_page": 30,
+      "domain_page": 30
     },
     {
       "id": "55-01",
@@ -3488,7 +3493,7 @@
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 101,
+      "pdf_page": 102,
       "domain_page": 8
     },
     {
@@ -3658,7 +3663,7 @@
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 103,
+      "pdf_page": 104,
       "domain_page": 10
     },
     {
@@ -3857,8 +3862,8 @@
       "subtopic": "强化学习与知识蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 74,
-      "domain_page": 74
+      "pdf_page": 53,
+      "domain_page": 53
     },
     {
       "id": "66-08",
@@ -4204,8 +4209,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Breaking the Aggregation Bottleneck in Federated Recommendation: A Personalized Model Merging Approach",
-      "pdf_page": 63,
-      "domain_page": 63
+      "pdf_page": 43,
+      "domain_page": 43
     },
     {
       "id": "69-01",
@@ -4234,7 +4239,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "AI4Research: A Survey of Artificial Intelligence for Scientific Research",
-      "pdf_page": 104,
+      "pdf_page": 105,
       "domain_page": 11
     },
     {
@@ -4263,7 +4268,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CohortNet: Empowering Cohort Discovery for Interpretable Healthcare Analytics",
-      "pdf_page": 105,
+      "pdf_page": 106,
       "domain_page": 12
     },
     {
@@ -4292,13 +4297,13 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CohortNet: Empowering Cohort Discovery for Interpretable Healthcare Analytics",
-      "pdf_page": 106,
+      "pdf_page": 107,
       "domain_page": 13
     },
     {
       "id": "72-01",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "图网络剪枝与鲁棒性",
       "title": "图神经网络的一次性剪枝与子网筛选",
       "file": "figures/leon/72-01.png",
       "sources": [
@@ -4313,14 +4318,16 @@
       ],
       "width": 1080,
       "height": 1279,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "图网络剪枝与鲁棒性",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Fast Track to Winning Tickets: Repowering One-Shot Pruning for Graph Neural Networks",
-      "pdf_page": 18,
-      "domain_page": 18
+      "pdf_page": 72,
+      "domain_page": 6
     },
     {
       "id": "73-01",
@@ -4412,7 +4419,7 @@
     {
       "id": "76-01",
       "kind": "图文",
-      "topic": "时序分析与模型适配",
+      "topic": "时序图与社区搜索",
       "title": "TimeFilter 时空分块与图过滤预测",
       "file": "figures/leon/76-01.png",
       "sources": [
@@ -4427,14 +4434,16 @@
       ],
       "width": 1080,
       "height": 1275,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "时序分析与模型适配",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "时序图与社区搜索",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "TimeFilter: Patch-Specific Spatial-Temporal Graph Filtration for Time Series Forecasting",
-      "pdf_page": 49,
-      "domain_page": 49
+      "pdf_page": 85,
+      "domain_page": 19
     },
     {
       "id": "77-01",
@@ -4515,7 +4524,8 @@
       "domain": "Agent",
       "related_domains": [
         "CV",
-        "NLP"
+        "NLP",
+        "GNN"
       ],
       "subtopic": "多智能体协作与记忆",
       "collected_on": "2026-12-19",
@@ -4799,8 +4809,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Breaking Silos: Adaptive Model Fusion Unlocks Better Time Series Forecasting",
-      "pdf_page": 50,
-      "domain_page": 50
+      "pdf_page": 31,
+      "domain_page": 31
     },
     {
       "id": "89-01",
@@ -4852,7 +4862,8 @@
       "domain": "CV",
       "related_domains": [
         "ML",
-        "NLP"
+        "NLP",
+        "GNN"
       ],
       "subtopic": "视频理解与跨模态检索",
       "collected_on": "2026-12-19",
@@ -4914,8 +4925,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Rethinking Irregular Time Series Forecasting: A Simple yet Effective Baseline",
-      "pdf_page": 51,
-      "domain_page": 51
+      "pdf_page": 32,
+      "domain_page": 32
     },
     {
       "id": "93-01",
@@ -4941,8 +4952,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "BLAST: Balanced Sampling Time Series Corpus for Universal Forecasting Models",
-      "pdf_page": 52,
-      "domain_page": 52
+      "pdf_page": 33,
+      "domain_page": 33
     },
     {
       "id": "94-01",
@@ -5024,8 +5035,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Causal Deciphering and Inpainting in Spatio-Temporal Dynamics via Diffusion Model",
-      "pdf_page": 53,
-      "domain_page": 53
+      "pdf_page": 34,
+      "domain_page": 34
     },
     {
       "id": "97-01",
@@ -5111,13 +5122,13 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Beyond Graph Convolution: Multimodal Recommendation with Topology-aware MLPs",
-      "pdf_page": 64,
-      "domain_page": 64
+      "pdf_page": 44,
+      "domain_page": 44
     },
     {
       "id": "100-01",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "图网络剪枝与鲁棒性",
       "title": "多目标图注入下的图神经网络鲁棒性评估",
       "file": "figures/leon/100-01.png",
       "sources": [
@@ -5132,14 +5143,16 @@
       ],
       "width": 1520,
       "height": 1080,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "图网络剪枝与鲁棒性",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Unveiling the Threat of Fraud Gangs to Graph Neural Networks: Multi-Target Graph Injection Attacks Against GNN-Based Fraud Detection",
-      "pdf_page": 19,
-      "domain_page": 19
+      "pdf_page": 73,
+      "domain_page": 7
     },
     {
       "id": "101-01",
@@ -5173,7 +5186,7 @@
     {
       "id": "102-01",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "节点分类、联邦学习与图域迁移",
       "title": "GraphMoRE 黎曼专家混合与图拓扑异质性",
       "file": "figures/leon/102-01.png",
       "sources": [
@@ -5188,19 +5201,21 @@
       ],
       "width": 1488,
       "height": 1080,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "节点分类、联邦学习与图域迁移",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "GraphMoRE: Mitigating Topological Heterogeneity via Mixture of Riemannian Experts",
-      "pdf_page": 20,
-      "domain_page": 20
+      "pdf_page": 67,
+      "domain_page": 1
     },
     {
       "id": "103-01",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "图聚类与多尺度图凝缩",
       "title": "图数据集凝缩的训练方式与多尺度比较",
       "file": "figures/leon/103-01.png",
       "sources": [
@@ -5215,19 +5230,21 @@
       ],
       "width": 2220,
       "height": 904,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "图聚类与多尺度图凝缩",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Bi-Directional Multi-Scale Graph Dataset Condensation via Information Bottleneck",
-      "pdf_page": 21,
-      "domain_page": 21
+      "pdf_page": 76,
+      "domain_page": 10
     },
     {
       "id": "103-02",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "图聚类与多尺度图凝缩",
       "title": "从粗到细的双向多尺度图凝缩",
       "file": "figures/leon/103-02.png",
       "sources": [
@@ -5242,19 +5259,21 @@
       ],
       "width": 988,
       "height": 834,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "图聚类与多尺度图凝缩",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Bi-Directional Multi-Scale Graph Dataset Condensation via Information Bottleneck",
-      "pdf_page": 22,
-      "domain_page": 22
+      "pdf_page": 77,
+      "domain_page": 11
     },
     {
       "id": "103-03",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "图聚类与多尺度图凝缩",
       "title": "信息瓶颈、特征基匹配与跨尺度重建",
       "file": "figures/leon/103-03.png",
       "sources": [
@@ -5269,14 +5288,16 @@
       ],
       "width": 2338,
       "height": 746,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "图聚类与多尺度图凝缩",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Bi-Directional Multi-Scale Graph Dataset Condensation via Information Bottleneck",
-      "pdf_page": 23,
-      "domain_page": 23
+      "pdf_page": 78,
+      "domain_page": 12
     },
     {
       "id": "104-01",
@@ -5524,7 +5545,7 @@
     {
       "id": "109-01",
       "kind": "图文",
-      "topic": "科研流程与医学建模",
+      "topic": "推荐与医疗应用",
       "title": "MedGNN 城市特征与处方数据的图建模",
       "file": "figures/leon/109-01.png",
       "sources": [
@@ -5539,16 +5560,17 @@
       ],
       "width": 1853,
       "height": 1080,
-      "domain": "AI",
+      "domain": "GNN",
       "related_domains": [
+        "AI",
         "ML"
       ],
-      "subtopic": "科研流程与医学建模",
+      "subtopic": "推荐与医疗应用",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MedGNN: Capturing the Links Between Urban Characteristics and Medical Prescriptions",
-      "pdf_page": 107,
-      "domain_page": 14
+      "pdf_page": 94,
+      "domain_page": 28
     },
     {
       "id": "110-01",
@@ -5672,8 +5694,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "TRACE: Grounding Time Series in Context for Multimodal Embedding and Retrieval",
-      "pdf_page": 54,
-      "domain_page": 54
+      "pdf_page": 35,
+      "domain_page": 35
     },
     {
       "id": "111-03",
@@ -5710,13 +5732,13 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "TRACE: Grounding Time Series in Context for Multimodal Embedding and Retrieval",
-      "pdf_page": 55,
-      "domain_page": 55
+      "pdf_page": 36,
+      "domain_page": 36
     },
     {
       "id": "112-02",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "节点分类、联邦学习与图域迁移",
       "title": "异质拓扑下的社区划分与联邦图学习",
       "file": "figures/leon/112-02.png",
       "sources": [
@@ -5740,19 +5762,21 @@
       ],
       "width": 1066,
       "height": 762,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "节点分类、联邦学习与图域迁移",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "AdaFGL: A New Paradigm for Federated Node Classification with Topology Heterogeneity",
-      "pdf_page": 24,
-      "domain_page": 24
+      "pdf_page": 68,
+      "domain_page": 2
     },
     {
       "id": "112-03",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "节点分类、联邦学习与图域迁移",
       "title": "AdaFGL 同配与异配图的联邦节点分类",
       "file": "figures/leon/112-03.png",
       "sources": [
@@ -5776,14 +5800,16 @@
       ],
       "width": 2120,
       "height": 740,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "节点分类、联邦学习与图域迁移",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "AdaFGL: A New Paradigm for Federated Node Classification with Topology Heterogeneity",
-      "pdf_page": 25,
-      "domain_page": 25
+      "pdf_page": 69,
+      "domain_page": 3
     },
     {
       "id": "113-01",
@@ -5981,8 +6007,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "GORACS: Group-level Optimal Transport-guided Coreset Selection for LLM-based Recommender Systems",
-      "pdf_page": 65,
-      "domain_page": 65
+      "pdf_page": 45,
+      "domain_page": 45
     },
     {
       "id": "118-01",
@@ -6479,7 +6505,7 @@
     {
       "id": "122-01",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "时序图与社区搜索",
       "title": "UTCS 时序社区搜索与子图知识预训练",
       "file": "figures/leon/122-01.png",
       "sources": [
@@ -6494,14 +6520,16 @@
       ],
       "width": 2378,
       "height": 1066,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "时序图与社区搜索",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "UTCS: Effective Unsupervised Temporal Community Search with Pre-training of Temporal Dynamics and Subgraph Knowledge",
-      "pdf_page": 26,
-      "domain_page": 26
+      "pdf_page": 86,
+      "domain_page": 20
     },
     {
       "id": "123-01",
@@ -6999,7 +7027,7 @@
       "batch": "leon-remaining",
       "paper_title": "Protein Large Language Models: A Comprehensive Survey",
       "pdf_page": 108,
-      "domain_page": 15
+      "domain_page": 14
     },
     {
       "id": "129-02",
@@ -7029,7 +7057,7 @@
       "batch": "leon-remaining",
       "paper_title": "Protein Large Language Models: A Comprehensive Survey",
       "pdf_page": 109,
-      "domain_page": 16
+      "domain_page": 15
     },
     {
       "id": "130-01",
@@ -7180,7 +7208,7 @@
     {
       "id": "132-01",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "图结构学习与语言模型对齐",
       "title": "LLaTA 文本属性图的结构优化与语言模型对齐",
       "file": "figures/leon/132-01.png",
       "sources": [
@@ -7195,21 +7223,22 @@
       ],
       "width": 1917,
       "height": 1080,
-      "domain": "ML",
+      "domain": "GNN",
       "related_domains": [
+        "ML",
         "NLP"
       ],
-      "subtopic": "图学习与跨任务对齐",
+      "subtopic": "图结构学习与语言模型对齐",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Rethinking Graph Structure Learning in The Era of LLMs",
-      "pdf_page": 27,
-      "domain_page": 27
+      "pdf_page": 80,
+      "domain_page": 14
     },
     {
       "id": "132-02",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "图结构学习与语言模型对齐",
       "title": "结构熵、分层编码树与上下文构建",
       "file": "figures/leon/132-02.png",
       "sources": [
@@ -7224,21 +7253,22 @@
       ],
       "width": 2099,
       "height": 1080,
-      "domain": "ML",
+      "domain": "GNN",
       "related_domains": [
+        "ML",
         "NLP"
       ],
-      "subtopic": "图学习与跨任务对齐",
+      "subtopic": "图结构学习与语言模型对齐",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Rethinking Graph Structure Learning in The Era of LLMs",
-      "pdf_page": 28,
-      "domain_page": 28
+      "pdf_page": 81,
+      "domain_page": 15
     },
     {
       "id": "132-04",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "图结构学习与语言模型对齐",
       "title": "文本引导的社区聚类与叶节点分配",
       "file": "figures/leon/132-04.png",
       "sources": [
@@ -7253,16 +7283,17 @@
       ],
       "width": 1908,
       "height": 826,
-      "domain": "ML",
+      "domain": "GNN",
       "related_domains": [
+        "ML",
         "NLP"
       ],
-      "subtopic": "图学习与跨任务对齐",
+      "subtopic": "图结构学习与语言模型对齐",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Rethinking Graph Structure Learning in The Era of LLMs",
-      "pdf_page": 29,
-      "domain_page": 29
+      "pdf_page": 82,
+      "domain_page": 16
     },
     {
       "id": "133-01",
@@ -7495,8 +7526,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Enhancing New-item Fairness in Dynamic Recommender Systems",
-      "pdf_page": 66,
-      "domain_page": 66
+      "pdf_page": 46,
+      "domain_page": 46
     },
     {
       "id": "136-02",
@@ -7522,8 +7553,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Enhancing New-item Fairness in Dynamic Recommender Systems",
-      "pdf_page": 67,
-      "domain_page": 67
+      "pdf_page": 47,
+      "domain_page": 47
     },
     {
       "id": "137-01",
@@ -7551,13 +7582,13 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Unleash The Power of Pre-Trained Language Models for Irregularly Sampled Time Series",
-      "pdf_page": 56,
-      "domain_page": 56
+      "pdf_page": 37,
+      "domain_page": 37
     },
     {
       "id": "138-01",
       "kind": "图文",
-      "topic": "城市时空图与关系推断",
+      "topic": "城市空间建图与消息传递",
       "title": "多时段城市地点关系的编码与预测",
       "file": "figures/leon/138-01.png",
       "sources": [
@@ -7572,21 +7603,22 @@
       ],
       "width": 1930,
       "height": 752,
-      "domain": "ML",
+      "domain": "GNN",
       "related_domains": [
+        "ML",
         "AI"
       ],
-      "subtopic": "城市时空图与关系推断",
+      "subtopic": "城市空间建图与消息传递",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Multi-Temporal Relationship Inference in Urban Areas",
-      "pdf_page": 79,
-      "domain_page": 79
+      "pdf_page": 87,
+      "domain_page": 21
     },
     {
       "id": "138-02",
       "kind": "图文",
-      "topic": "城市时空图与关系推断",
+      "topic": "城市空间建图与消息传递",
       "title": "跨时段邻居采样与空间关系传播",
       "file": "figures/leon/138-02.png",
       "sources": [
@@ -7601,21 +7633,22 @@
       ],
       "width": 1256,
       "height": 684,
-      "domain": "ML",
+      "domain": "GNN",
       "related_domains": [
+        "ML",
         "AI"
       ],
-      "subtopic": "城市时空图与关系推断",
+      "subtopic": "城市空间建图与消息传递",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Multi-Temporal Relationship Inference in Urban Areas",
-      "pdf_page": 80,
-      "domain_page": 80
+      "pdf_page": 88,
+      "domain_page": 22
     },
     {
       "id": "138-04",
       "kind": "图文",
-      "topic": "城市时空图与关系推断",
+      "topic": "城市空间建图与消息传递",
       "title": "不同时间段的地点竞争与互补关系",
       "file": "figures/leon/138-04.png",
       "sources": [
@@ -7630,21 +7663,22 @@
       ],
       "width": 1024,
       "height": 368,
-      "domain": "ML",
+      "domain": "GNN",
       "related_domains": [
+        "ML",
         "AI"
       ],
-      "subtopic": "城市时空图与关系推断",
+      "subtopic": "城市空间建图与消息传递",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Multi-Temporal Relationship Inference in Urban Areas",
-      "pdf_page": 81,
-      "domain_page": 81
+      "pdf_page": 89,
+      "domain_page": 23
     },
     {
       "id": "139-01",
       "kind": "图文",
-      "topic": "时序分析与模型适配",
+      "topic": "时序图与社区搜索",
       "title": "不规则多变量预测的可变分块与图网络",
       "file": "figures/leon/139-01.png",
       "sources": [
@@ -7659,14 +7693,16 @@
       ],
       "width": 1878,
       "height": 1080,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "时序分析与模型适配",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "时序图与社区搜索",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Irregular Multivariate Time Series Forecasting: A Transformable Patching Graph Neural Networks Approach",
-      "pdf_page": 57,
-      "domain_page": 57
+      "pdf_page": 84,
+      "domain_page": 18
     },
     {
       "id": "140-01",
@@ -7692,8 +7728,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "ConsRec: Denoising Sequential Recommendation through User-Consistent Preference Modeling",
-      "pdf_page": 68,
-      "domain_page": 68
+      "pdf_page": 48,
+      "domain_page": 48
     },
     {
       "id": "140-02",
@@ -7719,8 +7755,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "ConsRec: Denoising Sequential Recommendation through User-Consistent Preference Modeling",
-      "pdf_page": 69,
-      "domain_page": 69
+      "pdf_page": 49,
+      "domain_page": 49
     },
     {
       "id": "141-01",
@@ -7783,7 +7819,7 @@
     {
       "id": "142-01",
       "kind": "图文",
-      "topic": "城市时空图与关系推断",
+      "topic": "城市空间建图与消息传递",
       "title": "城市区域图的上下文融合与城中村检测",
       "file": "figures/leon/142-01.png",
       "sources": [
@@ -7798,21 +7834,22 @@
       ],
       "width": 2110,
       "height": 940,
-      "domain": "ML",
+      "domain": "GNN",
       "related_domains": [
+        "ML",
         "CV"
       ],
-      "subtopic": "城市时空图与关系推断",
+      "subtopic": "城市空间建图与消息传递",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Contextual Master-Slave Framework on Urban Region Graph for Urban Village Detection",
-      "pdf_page": 82,
-      "domain_page": 82
+      "pdf_page": 90,
+      "domain_page": 24
     },
     {
       "id": "142-02",
       "kind": "图文",
-      "topic": "城市时空图与关系推断",
+      "topic": "城市空间建图与消息传递",
       "title": "空间邻近、道路连通与区域关系构建",
       "file": "figures/leon/142-02.png",
       "sources": [
@@ -7827,16 +7864,17 @@
       ],
       "width": 1125,
       "height": 1080,
-      "domain": "ML",
+      "domain": "GNN",
       "related_domains": [
+        "ML",
         "CV"
       ],
-      "subtopic": "城市时空图与关系推断",
+      "subtopic": "城市空间建图与消息传递",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Contextual Master-Slave Framework on Urban Region Graph for Urban Village Detection",
-      "pdf_page": 83,
-      "domain_page": 83
+      "pdf_page": 91,
+      "domain_page": 25
     },
     {
       "id": "143-01",
@@ -7862,8 +7900,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "STAR-Rec: Making Peace with Length Variance and Pattern Diversity in Sequential Recommendation",
-      "pdf_page": 70,
-      "domain_page": 70
+      "pdf_page": 50,
+      "domain_page": 50
     },
     {
       "id": "143-02",
@@ -7889,8 +7927,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "STAR-Rec: Making Peace with Length Variance and Pattern Diversity in Sequential Recommendation",
-      "pdf_page": 71,
-      "domain_page": 71
+      "pdf_page": 51,
+      "domain_page": 51
     },
     {
       "id": "144-01",
@@ -8065,7 +8103,7 @@
       "batch": "leon-remaining",
       "paper_title": "CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction",
       "pdf_page": 112,
-      "domain_page": 19
+      "domain_page": 18
     },
     {
       "id": "147-02",
@@ -8095,7 +8133,7 @@
       "batch": "leon-remaining",
       "paper_title": "CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction",
       "pdf_page": 113,
-      "domain_page": 20
+      "domain_page": 19
     },
     {
       "id": "147-04",
@@ -8125,7 +8163,7 @@
       "batch": "leon-remaining",
       "paper_title": "CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction",
       "pdf_page": 114,
-      "domain_page": 21
+      "domain_page": 20
     },
     {
       "id": "148-01",
@@ -8188,7 +8226,7 @@
     {
       "id": "150-01",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "图结构学习与语言模型对齐",
       "title": "GraphGPT 图词元对齐与图指令微调",
       "file": "figures/leon/150-01.png",
       "sources": [
@@ -8203,16 +8241,17 @@
       ],
       "width": 2250,
       "height": 750,
-      "domain": "ML",
+      "domain": "GNN",
       "related_domains": [
+        "ML",
         "NLP"
       ],
-      "subtopic": "图学习与跨任务对齐",
+      "subtopic": "图结构学习与语言模型对齐",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "GraphGPT: Graph Instruction Tuning for Large Language Models",
-      "pdf_page": 30,
-      "domain_page": 30
+      "pdf_page": 83,
+      "domain_page": 17
     },
     {
       "id": "151-01",
@@ -8357,8 +8396,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation",
-      "pdf_page": 75,
-      "domain_page": 75
+      "pdf_page": 54,
+      "domain_page": 54
     },
     {
       "id": "153-02",
@@ -8386,8 +8425,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation",
-      "pdf_page": 76,
-      "domain_page": 76
+      "pdf_page": 55,
+      "domain_page": 55
     },
     {
       "id": "153-03",
@@ -8415,8 +8454,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation",
-      "pdf_page": 77,
-      "domain_page": 77
+      "pdf_page": 56,
+      "domain_page": 56
     },
     {
       "id": "153-04",
@@ -8444,8 +8483,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation",
-      "pdf_page": 78,
-      "domain_page": 78
+      "pdf_page": 57,
+      "domain_page": 57
     },
     {
       "id": "156-02",
@@ -8474,7 +8513,7 @@
       "batch": "leon-remaining",
       "paper_title": "Microbiome–metabolome dynamics associated with impaired glucose control and responses to lifestyle changes",
       "pdf_page": 110,
-      "domain_page": 17
+      "domain_page": 16
     },
     {
       "id": "157-01",
@@ -8499,8 +8538,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 85,
-      "domain_page": 85
+      "pdf_page": 58,
+      "domain_page": 58
     },
     {
       "id": "157-04",
@@ -8525,8 +8564,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 86,
-      "domain_page": 86
+      "pdf_page": 59,
+      "domain_page": 59
     },
     {
       "id": "157-05",
@@ -8551,8 +8590,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 87,
-      "domain_page": 87
+      "pdf_page": 60,
+      "domain_page": 60
     },
     {
       "id": "157-06",
@@ -8577,8 +8616,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 88,
-      "domain_page": 88
+      "pdf_page": 61,
+      "domain_page": 61
     },
     {
       "id": "157-07",
@@ -8603,8 +8642,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 89,
-      "domain_page": 89
+      "pdf_page": 62,
+      "domain_page": 62
     },
     {
       "id": "157-10",
@@ -8629,8 +8668,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 90,
-      "domain_page": 90
+      "pdf_page": 63,
+      "domain_page": 63
     },
     {
       "id": "157-13",
@@ -8655,8 +8694,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 91,
-      "domain_page": 91
+      "pdf_page": 64,
+      "domain_page": 64
     },
     {
       "id": "157-14",
@@ -8681,8 +8720,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 92,
-      "domain_page": 92
+      "pdf_page": 65,
+      "domain_page": 65
     },
     {
       "id": "157-17",
@@ -8707,8 +8746,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 93,
-      "domain_page": 93
+      "pdf_page": 66,
+      "domain_page": 66
     },
     {
       "id": "158-01",
@@ -8788,7 +8827,8 @@
       "height": 1080,
       "domain": "NLP",
       "related_domains": [
-        "ML"
+        "ML",
+        "GNN"
       ],
       "subtopic": "检索增强生成与知识推理",
       "collected_on": "2026-12-19",
@@ -8800,7 +8840,7 @@
     {
       "id": "159-01",
       "kind": "图文",
-      "topic": "序列推荐与用户建模",
+      "topic": "推荐与医疗应用",
       "title": "多行为推荐中的图元网络与元知识迁移",
       "file": "figures/leon/159-01.png",
       "sources": [
@@ -8815,19 +8855,21 @@
       ],
       "width": 2038,
       "height": 734,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "序列推荐与用户建模",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "推荐与医疗应用",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Graph Meta Network for Multi-Behavior Recommendation",
-      "pdf_page": 72,
-      "domain_page": 72
+      "pdf_page": 93,
+      "domain_page": 27
     },
     {
       "id": "160-01",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "节点分类、联邦学习与图域迁移",
       "title": "GCAL 演化图的自适应学习与域迁移",
       "file": "figures/leon/160-01.png",
       "sources": [
@@ -8842,19 +8884,21 @@
       ],
       "width": 1696,
       "height": 582,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "节点分类、联邦学习与图域迁移",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "GCAL: Adapting Graph Models to Evolving Domain Shifts",
-      "pdf_page": 31,
-      "domain_page": 31
+      "pdf_page": 70,
+      "domain_page": 4
     },
     {
       "id": "160-02",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "节点分类、联邦学习与图域迁移",
       "title": "图结构演变中的连续适配与域偏移",
       "file": "figures/leon/160-02.png",
       "sources": [
@@ -8869,14 +8913,16 @@
       ],
       "width": 850,
       "height": 390,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "节点分类、联邦学习与图域迁移",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "GCAL: Adapting Graph Models to Evolving Domain Shifts",
-      "pdf_page": 32,
-      "domain_page": 32
+      "pdf_page": 71,
+      "domain_page": 5
     },
     {
       "id": "161-01",
@@ -9321,7 +9367,7 @@
     {
       "id": "166-01",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "图聚类与多尺度图凝缩",
       "title": "深层结构熵驱动的无监督图聚类",
       "file": "figures/leon/166-01.png",
       "sources": [
@@ -9336,19 +9382,21 @@
       ],
       "width": 1544,
       "height": 868,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "图聚类与多尺度图凝缩",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Unsupervised Graph Clustering with Deep Structural Entropy",
-      "pdf_page": 33,
-      "domain_page": 33
+      "pdf_page": 74,
+      "domain_page": 8
     },
     {
       "id": "166-05",
       "kind": "图文",
-      "topic": "图学习与跨任务对齐",
+      "topic": "图聚类与多尺度图凝缩",
       "title": "图聚类中节点嵌入和图结构的优化路径",
       "file": "figures/leon/166-05.png",
       "sources": [
@@ -9363,19 +9411,21 @@
       ],
       "width": 1054,
       "height": 612,
-      "domain": "ML",
-      "related_domains": [],
-      "subtopic": "图学习与跨任务对齐",
+      "domain": "GNN",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "图聚类与多尺度图凝缩",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Unsupervised Graph Clustering with Deep Structural Entropy",
-      "pdf_page": 34,
-      "domain_page": 34
+      "pdf_page": 75,
+      "domain_page": 9
     },
     {
       "id": "167-01",
       "kind": "图文",
-      "topic": "城市时空图与关系推断",
+      "topic": "城市空间建图与消息传递",
       "title": "城市异构图的自动化时空对比学习",
       "file": "figures/leon/167-01.png",
       "sources": [
@@ -9390,16 +9440,17 @@
       ],
       "width": 1854,
       "height": 766,
-      "domain": "ML",
+      "domain": "GNN",
       "related_domains": [
+        "ML",
         "AI"
       ],
-      "subtopic": "城市时空图与关系推断",
+      "subtopic": "城市空间建图与消息传递",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Automated Spatio-Temporal Graph Contrastive Learning",
-      "pdf_page": 84,
-      "domain_page": 84
+      "pdf_page": 92,
+      "domain_page": 26
     },
     {
       "id": "167-02",
@@ -9428,8 +9479,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Multi-Modal Self-Supervised Learning for Recommendation",
-      "pdf_page": 73,
-      "domain_page": 73
+      "pdf_page": 52,
+      "domain_page": 52
     },
     {
       "id": "168-01",
@@ -9458,24 +9509,32 @@
       "batch": "leon-remaining",
       "paper_title": "Neurophysiologically Realistic Environment for Comparing Adaptive Deep Brain Stimulation Algorithms in Parkinson Disease",
       "pdf_page": 111,
-      "domain_page": 18
+      "domain_page": 17
     }
   ],
   "domains": {
     "ML": {
       "name": "机器学习",
-      "description": "图学习、推荐系统、时空预测、迁移与蒸馏",
-      "count": 93,
+      "description": "模型压缩、时序分析、推荐系统、迁移与蒸馏",
+      "count": 66,
       "pdf": "domains/ML/PaperFigure-ML.pdf",
       "first_page": 1,
-      "last_page": 93
+      "last_page": 66
+    },
+    "GNN": {
+      "name": "图神经网络",
+      "description": "节点分类、图聚类、图凝缩、时空图与图语言模型",
+      "pdf": "domains/GNN/PaperFigure-GNN.pdf",
+      "count": 28,
+      "first_page": 67,
+      "last_page": 94
     },
     "AI": {
       "name": "智能系统与科学应用",
       "description": "多模态推理、智能搜索、科学研究与工程设计",
-      "count": 21,
+      "count": 20,
       "pdf": "domains/AI/PaperFigure-AI.pdf",
-      "first_page": 94,
+      "first_page": 95,
       "last_page": 114
     },
     "Agent": {
@@ -9511,7 +9570,7 @@
       "last_page": 338
     }
   },
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-20",
   "profiles": [
     {
       "name": "爱科研的堂堂",

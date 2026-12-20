@@ -87,7 +87,7 @@
 | 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
 | ---: | ---: | --- | --- | --- |
 | 47 | 234 | 73-01 | [Flash-VStream 长视频流的实时理解与记忆更新](../../figures/leon/73-01.png) | NLP |
-| 48 | 235 | 90-01 | [视频与文本对齐的时空图 Transformer](../../figures/leon/90-01.png) | ML、NLP |
+| 48 | 235 | 90-01 | [视频与文本对齐的时空图 Transformer](../../figures/leon/90-01.png) | ML、NLP、GNN |
 | 49 | 236 | 91-01 | [部分相关视频检索中的歧义抑制与图文对齐](../../figures/leon/91-01.png) | NLP |
 | 50 | 237 | 101-01 | [CLIP 多模态时空专家与零样本动作识别](../../figures/leon/101-01.png) | NLP |
 | 51 | 238 | 128-01 | [Vad-R1 视频异常的感知与认知推理过程](../../figures/leon/128-01.png) | NLP |
@@ -127,18 +127,18 @@
 | [ML](../ML/README.md) | 14 | 162-03 | [提示分量错位与重排评估](../../figures/leon/162-03.png) |
 | [ML](../ML/README.md) | 15 | 09-02 | [动态图对齐与跨层、跨任务图正则化](../../figures/multimodal/09-02.png) |
 | [ML](../ML/README.md) | 16 | 09-03 | [跨任务训练中的图文对齐与偏移示意](../../figures/multimodal/09-03.png) |
-| [ML](../ML/README.md) | 17 | 27-01 | [多模态图的节点模态偏好与自适应提示路由](../../figures/multimodal/27-01.png) |
-| [ML](../ML/README.md) | 46 | 33-01 | [VT-FSL 通过图文提示与合成样本进行小样本学习](../../figures/papers/33-01.png) |
-| [ML](../ML/README.md) | 47 | 42-01 | [多源主动域迁移中的域偏移估计与样本选择](../../figures/papers/42-01.png) |
-| [ML](../ML/README.md) | 64 | 99-01 | [拓扑感知多层感知机与多模态推荐](../../figures/leon/99-01.png) |
-| [ML](../ML/README.md) | 73 | 167-02 | [多模态推荐中的用户偏好与自监督增强](../../figures/leon/167-02.png) |
-| [ML](../ML/README.md) | 82 | 142-01 | [城市区域图的上下文融合与城中村检测](../../figures/leon/142-01.png) |
-| [ML](../ML/README.md) | 83 | 142-02 | [空间邻近、道路连通与区域关系构建](../../figures/leon/142-02.png) |
-| [AI](../AI/README.md) | 94 | 16-08 | [视觉推理中的过程奖励与优势估计](../../figures/training/16-08.png) |
-| [AI](../AI/README.md) | 95 | 07-02 | [病理图像与基因组的训练、缺失模态推理及生存预测](../../figures/multimodal/07-02.png) |
-| [AI](../AI/README.md) | 101 | 59-01 | [UniECS 电商搜索中的门控跨模态融合](../../figures/papers/59-01.png) |
-| [AI](../AI/README.md) | 102 | 40-01 | [MEPNet 医学实体提示与脑部 CT 报告生成](../../figures/papers/40-01.png) |
-| [AI](../AI/README.md) | 103 | 65-01 | [ViEEG 层次神经编码与脑电视觉解码](../../figures/papers/65-01.png) |
+| [ML](../ML/README.md) | 28 | 33-01 | [VT-FSL 通过图文提示与合成样本进行小样本学习](../../figures/papers/33-01.png) |
+| [ML](../ML/README.md) | 29 | 42-01 | [多源主动域迁移中的域偏移估计与样本选择](../../figures/papers/42-01.png) |
+| [ML](../ML/README.md) | 44 | 99-01 | [拓扑感知多层感知机与多模态推荐](../../figures/leon/99-01.png) |
+| [ML](../ML/README.md) | 52 | 167-02 | [多模态推荐中的用户偏好与自监督增强](../../figures/leon/167-02.png) |
+| [GNN](../GNN/README.md) | 79 | 27-01 | [多模态图的节点模态偏好与自适应提示路由](../../figures/multimodal/27-01.png) |
+| [GNN](../GNN/README.md) | 90 | 142-01 | [城市区域图的上下文融合与城中村检测](../../figures/leon/142-01.png) |
+| [GNN](../GNN/README.md) | 91 | 142-02 | [空间邻近、道路连通与区域关系构建](../../figures/leon/142-02.png) |
+| [AI](../AI/README.md) | 95 | 16-08 | [视觉推理中的过程奖励与优势估计](../../figures/training/16-08.png) |
+| [AI](../AI/README.md) | 96 | 07-02 | [病理图像与基因组的训练、缺失模态推理及生存预测](../../figures/multimodal/07-02.png) |
+| [AI](../AI/README.md) | 102 | 59-01 | [UniECS 电商搜索中的门控跨模态融合](../../figures/papers/59-01.png) |
+| [AI](../AI/README.md) | 103 | 40-01 | [MEPNet 医学实体提示与脑部 CT 报告生成](../../figures/papers/40-01.png) |
+| [AI](../AI/README.md) | 104 | 65-01 | [ViEEG 层次神经编码与脑电视觉解码](../../figures/papers/65-01.png) |
 | [AI](../AI/README.md) | 112 | 147-01 | [CAD 程序审查中的图像理解与错误反馈](../../figures/leon/147-01.png) |
 | [AI](../AI/README.md) | 113 | 147-02 | [CADReview 图像程序配对、错误构造与反馈标注](../../figures/leon/147-02.png) |
 | [AI](../AI/README.md) | 114 | 147-04 | [CAD 视觉编码与程序审查模型的分阶段训练](../../figures/leon/147-04.png) |

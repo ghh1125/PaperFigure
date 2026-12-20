@@ -2,7 +2,7 @@
 
 多模态推理、智能搜索、科学研究与工程设计。
 
-[下载分册 · 21 页](PaperFigure-AI.pdf?raw=1) · [总册第 94–114 页](../../PaperFigure.pdf#page=94) · [全部领域](../../README.md)
+[下载分册 · 20 页](PaperFigure-AI.pdf?raw=1) · [总册第 95–114 页](../../PaperFigure.pdf#page=95) · [全部领域](../../README.md)
 
 点击图名可查看原尺寸 PNG，图号在各册中保持一致。
 
@@ -10,47 +10,46 @@
 
 | 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
 | ---: | ---: | --- | --- | --- |
-| 1 | 94 | 16-08 | [视觉推理中的过程奖励与优势估计](../../figures/training/16-08.png) | ML、CV、NLP |
+| 1 | 95 | 16-08 | [视觉推理中的过程奖励与优势估计](../../figures/training/16-08.png) | ML、CV、NLP |
 
 ## 生物医学与科学设计
 
 | 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
 | ---: | ---: | --- | --- | --- |
-| 2 | 95 | 07-02 | [病理图像与基因组的训练、缺失模态推理及生存预测](../../figures/multimodal/07-02.png) | ML、CV |
-| 3 | 96 | 18-05 | [功能磁共振与文本的词元对齐及多任务微调](../../figures/multimodal/18-05.png) | NLP |
-| 4 | 97 | 16-09 | [酶反应适配器与蛋白质语言模型专家模块](../../figures/structure/16-09.png) | ML |
-| 5 | 98 | 28-02 | [电磁超表面拓扑结构的条件扩散设计流程](../../figures/generation/28-02.png) | ML |
-| 6 | 99 | 28-03 | [拓扑结构生成的扩散 Transformer 架构](../../figures/generation/28-03.png) | ML |
+| 2 | 96 | 07-02 | [病理图像与基因组的训练、缺失模态推理及生存预测](../../figures/multimodal/07-02.png) | ML、CV |
+| 3 | 97 | 18-05 | [功能磁共振与文本的词元对齐及多任务微调](../../figures/multimodal/18-05.png) | NLP |
+| 4 | 98 | 16-09 | [酶反应适配器与蛋白质语言模型专家模块](../../figures/structure/16-09.png) | ML |
+| 5 | 99 | 28-02 | [电磁超表面拓扑结构的条件扩散设计流程](../../figures/generation/28-02.png) | ML |
+| 6 | 100 | 28-03 | [拓扑结构生成的扩散 Transformer 架构](../../figures/generation/28-03.png) | ML |
 
 ## 多模态搜索与科学应用
 
 | 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
 | ---: | ---: | --- | --- | --- |
-| 7 | 100 | 49-01 | [COMPASS 基于知识图谱的会话推荐与偏好推理](../../figures/papers/49-01.png) | ML、NLP |
-| 8 | 101 | 59-01 | [UniECS 电商搜索中的门控跨模态融合](../../figures/papers/59-01.png) | NLP、CV |
-| 9 | 102 | 40-01 | [MEPNet 医学实体提示与脑部 CT 报告生成](../../figures/papers/40-01.png) | CV、NLP |
-| 10 | 103 | 65-01 | [ViEEG 层次神经编码与脑电视觉解码](../../figures/papers/65-01.png) | CV、ML |
+| 7 | 101 | 49-01 | [COMPASS 基于知识图谱的会话推荐与偏好推理](../../figures/papers/49-01.png) | ML、NLP |
+| 8 | 102 | 59-01 | [UniECS 电商搜索中的门控跨模态融合](../../figures/papers/59-01.png) | NLP、CV |
+| 9 | 103 | 40-01 | [MEPNet 医学实体提示与脑部 CT 报告生成](../../figures/papers/40-01.png) | CV、NLP、GNN |
+| 10 | 104 | 65-01 | [ViEEG 层次神经编码与脑电视觉解码](../../figures/papers/65-01.png) | CV、ML |
 
 ## 科研流程与医学建模
 
 | 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
 | ---: | ---: | --- | --- | --- |
-| 11 | 104 | 69-01 | [AI4Research 人工智能辅助科学研究的任务图谱](../../figures/leon/69-01.png) | ML、NLP |
-| 12 | 105 | 70-01 | [CohortNet 病历特征学习、队列发现与预测](../../figures/leon/70-01.png) | ML |
-| 13 | 106 | 71-01 | [CohortNet 队列匹配与预测结果解释](../../figures/leon/71-01.png) | ML |
-| 14 | 107 | 109-01 | [MedGNN 城市特征与处方数据的图建模](../../figures/leon/109-01.png) | ML |
-| 15 | 108 | 129-01 | [蛋白质语言模型的表征、预测与生成任务](../../figures/leon/129-01.png) | ML、NLP |
-| 16 | 109 | 129-02 | [蛋白质结构、功能预测与序列生成流程](../../figures/leon/129-02.png) | ML、NLP |
-| 17 | 110 | 156-02 | [队列研究中的采样、数据整合与分析流程](../../figures/leon/156-02.png) | ML |
-| 18 | 111 | 168-01 | [自适应脑深部刺激的算法评估框架](../../figures/leon/168-01.png) | ML |
+| 11 | 105 | 69-01 | [AI4Research 人工智能辅助科学研究的任务图谱](../../figures/leon/69-01.png) | ML、NLP |
+| 12 | 106 | 70-01 | [CohortNet 病历特征学习、队列发现与预测](../../figures/leon/70-01.png) | ML |
+| 13 | 107 | 71-01 | [CohortNet 队列匹配与预测结果解释](../../figures/leon/71-01.png) | ML |
+| 14 | 108 | 129-01 | [蛋白质语言模型的表征、预测与生成任务](../../figures/leon/129-01.png) | ML、NLP |
+| 15 | 109 | 129-02 | [蛋白质结构、功能预测与序列生成流程](../../figures/leon/129-02.png) | ML、NLP |
+| 16 | 110 | 156-02 | [队列研究中的采样、数据整合与分析流程](../../figures/leon/156-02.png) | ML |
+| 17 | 111 | 168-01 | [自适应脑深部刺激的算法评估框架](../../figures/leon/168-01.png) | ML |
 
 ## 工程设计与程序审查
 
 | 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
 | ---: | ---: | --- | --- | --- |
-| 19 | 112 | 147-01 | [CAD 程序审查中的图像理解与错误反馈](../../figures/leon/147-01.png) | CV、NLP |
-| 20 | 113 | 147-02 | [CADReview 图像程序配对、错误构造与反馈标注](../../figures/leon/147-02.png) | CV、NLP |
-| 21 | 114 | 147-04 | [CAD 视觉编码与程序审查模型的分阶段训练](../../figures/leon/147-04.png) | CV、NLP |
+| 18 | 112 | 147-01 | [CAD 程序审查中的图像理解与错误反馈](../../figures/leon/147-01.png) | CV、NLP |
+| 19 | 113 | 147-02 | [CADReview 图像程序配对、错误构造与反馈标注](../../figures/leon/147-02.png) | CV、NLP |
+| 20 | 114 | 147-04 | [CAD 视觉编码与程序审查模型的分阶段训练](../../figures/leon/147-04.png) | CV、NLP |
 
 ## 其他分册中的相关图
 
@@ -61,16 +60,17 @@
 | [ML](../ML/README.md) | 5 | 16-06 | [视听编码与分阶段词元选择](../../figures/multimodal/16-06.png) |
 | [ML](../ML/README.md) | 6 | 20-01 | [全局调制的局部门控与双模态阈值选择](../../figures/training/20-01.png) |
 | [ML](../ML/README.md) | 9 | 14-01 | [因果图、干预与视觉语言模型偏差校正](../../figures/training/14-01.png) |
-| [ML](../ML/README.md) | 17 | 27-01 | [多模态图的节点模态偏好与自适应提示路由](../../figures/multimodal/27-01.png) |
-| [ML](../ML/README.md) | 35 | 07-03 | [去噪 Transformer 的条件输入与双输出](../../figures/generation/07-03.png) |
-| [ML](../ML/README.md) | 36 | 08-02 | [扩散模型的知识分解与多尺寸模型初始化](../../figures/generation/08-02.png) |
-| [ML](../ML/README.md) | 37 | 08-03 | [模型库微调与知识分解的两种路径](../../figures/generation/08-03.png) |
-| [ML](../ML/README.md) | 48 | 54-01 | [LatentEvolve 潜空间检索与记忆巩固](../../figures/papers/54-01.png) |
-| [ML](../ML/README.md) | 59 | 41-01 | [跨场景用户兴趣建模与推荐推理](../../figures/papers/41-01.png) |
-| [ML](../ML/README.md) | 79 | 138-01 | [多时段城市地点关系的编码与预测](../../figures/leon/138-01.png) |
-| [ML](../ML/README.md) | 80 | 138-02 | [跨时段邻居采样与空间关系传播](../../figures/leon/138-02.png) |
-| [ML](../ML/README.md) | 81 | 138-04 | [不同时间段的地点竞争与互补关系](../../figures/leon/138-04.png) |
-| [ML](../ML/README.md) | 84 | 167-01 | [城市异构图的自动化时空对比学习](../../figures/leon/167-01.png) |
+| [ML](../ML/README.md) | 17 | 07-03 | [去噪 Transformer 的条件输入与双输出](../../figures/generation/07-03.png) |
+| [ML](../ML/README.md) | 18 | 08-02 | [扩散模型的知识分解与多尺寸模型初始化](../../figures/generation/08-02.png) |
+| [ML](../ML/README.md) | 19 | 08-03 | [模型库微调与知识分解的两种路径](../../figures/generation/08-03.png) |
+| [ML](../ML/README.md) | 30 | 54-01 | [LatentEvolve 潜空间检索与记忆巩固](../../figures/papers/54-01.png) |
+| [ML](../ML/README.md) | 39 | 41-01 | [跨场景用户兴趣建模与推荐推理](../../figures/papers/41-01.png) |
+| [GNN](../GNN/README.md) | 79 | 27-01 | [多模态图的节点模态偏好与自适应提示路由](../../figures/multimodal/27-01.png) |
+| [GNN](../GNN/README.md) | 87 | 138-01 | [多时段城市地点关系的编码与预测](../../figures/leon/138-01.png) |
+| [GNN](../GNN/README.md) | 88 | 138-02 | [跨时段邻居采样与空间关系传播](../../figures/leon/138-02.png) |
+| [GNN](../GNN/README.md) | 89 | 138-04 | [不同时间段的地点竞争与互补关系](../../figures/leon/138-04.png) |
+| [GNN](../GNN/README.md) | 92 | 167-01 | [城市异构图的自动化时空对比学习](../../figures/leon/167-01.png) |
+| [GNN](../GNN/README.md) | 94 | 109-01 | [MedGNN 城市特征与处方数据的图建模](../../figures/leon/109-01.png) |
 | [CV](../CV/README.md) | 189 | 12-03 | [车辆选择与多车地图特征融合](../../figures/multimodal/12-03.png) |
 | [CV](../CV/README.md) | 190 | 16-05 | [RGB 与事件流的图构建、训练数据与编码器](../../figures/multimodal/16-05.png) |
 | [CV](../CV/README.md) | 191 | 16-07 | [多视图三维点图、语义聚类与空间编码](../../figures/multimodal/16-07.png) |

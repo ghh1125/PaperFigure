@@ -48,7 +48,7 @@
 | ---: | ---: | --- | --- | --- |
 | 27 | 278 | 32-01 | [基于语义检索的多模态关系抽取](../../figures/papers/32-01.png) | CV |
 | 28 | 279 | 35-01 | [MMoE 多层混合专家与多模态实体链接](../../figures/papers/35-01.png) | ML、CV |
-| 29 | 280 | 37-01 | [UMAEA 视觉模态缺失与歧义下的实体对齐](../../figures/papers/37-01.png) | CV |
+| 29 | 280 | 37-01 | [UMAEA 视觉模态缺失与歧义下的实体对齐](../../figures/papers/37-01.png) | CV、GNN |
 | 30 | 281 | 52-01 | [基于实体对齐翻译的零样本跨语言命名实体识别](../../figures/papers/52-01.png) | ML |
 | 31 | 282 | 55-01 | [结构感知对齐微调与知识图谱补全](../../figures/papers/55-01.png) | ML |
 
@@ -88,7 +88,7 @@
 | 56 | 307 | 148-02 | [ClaimPKG 伪子图生成与证据核验](../../figures/leon/148-02.png) | ML |
 | 57 | 308 | 158-01 | [时间推理中的答案生成与结构化解释](../../figures/leon/158-01.png) | ML |
 | 58 | 309 | 158-02 | [时间知识图谱的推理链与解释数据构建](../../figures/leon/158-02.png) | ML |
-| 59 | 310 | 158-03 | [时间图编码器、适配器与语言模型联合生成](../../figures/leon/158-03.png) | ML |
+| 59 | 310 | 158-03 | [时间图编码器、适配器与语言模型联合生成](../../figures/leon/158-03.png) | ML、GNN |
 
 ## 推理、评估与错误分析
 
@@ -141,32 +141,32 @@
 | [ML](../ML/README.md) | 11 | 106-02 | [连续与离散语义中心的匹配机制](../../figures/leon/106-02.png) |
 | [ML](../ML/README.md) | 15 | 09-02 | [动态图对齐与跨层、跨任务图正则化](../../figures/multimodal/09-02.png) |
 | [ML](../ML/README.md) | 16 | 09-03 | [跨任务训练中的图文对齐与偏移示意](../../figures/multimodal/09-03.png) |
-| [ML](../ML/README.md) | 17 | 27-01 | [多模态图的节点模态偏好与自适应提示路由](../../figures/multimodal/27-01.png) |
-| [ML](../ML/README.md) | 27 | 132-01 | [LLaTA 文本属性图的结构优化与语言模型对齐](../../figures/leon/132-01.png) |
-| [ML](../ML/README.md) | 28 | 132-02 | [结构熵、分层编码树与上下文构建](../../figures/leon/132-02.png) |
-| [ML](../ML/README.md) | 29 | 132-04 | [文本引导的社区聚类与叶节点分配](../../figures/leon/132-04.png) |
-| [ML](../ML/README.md) | 30 | 150-01 | [GraphGPT 图词元对齐与图指令微调](../../figures/leon/150-01.png) |
-| [ML](../ML/README.md) | 46 | 33-01 | [VT-FSL 通过图文提示与合成样本进行小样本学习](../../figures/papers/33-01.png) |
-| [ML](../ML/README.md) | 48 | 54-01 | [LatentEvolve 潜空间检索与记忆巩固](../../figures/papers/54-01.png) |
-| [ML](../ML/README.md) | 54 | 111-02 | [TRACE 多模态时间序列的预训练与对齐](../../figures/leon/111-02.png) |
-| [ML](../ML/README.md) | 55 | 111-03 | [TRACE 通道注意力与时序检索编码器](../../figures/leon/111-03.png) |
-| [ML](../ML/README.md) | 56 | 137-01 | [预训练语言模型对非规则采样序列的三种适配](../../figures/leon/137-01.png) |
-| [ML](../ML/README.md) | 58 | 31-01 | [LLM2Rec 协同微调、物品嵌入与序列推荐](../../figures/papers/31-01.png) |
-| [ML](../ML/README.md) | 59 | 41-01 | [跨场景用户兴趣建模与推荐推理](../../figures/papers/41-01.png) |
-| [ML](../ML/README.md) | 61 | 50-01 | [HyMiRec 多兴趣编码与大语言模型序列推荐](../../figures/papers/50-01.png) |
-| [ML](../ML/README.md) | 65 | 117-02 | [GORACS 最优传输与推荐训练样本筛选](../../figures/leon/117-02.png) |
-| [ML](../ML/README.md) | 73 | 167-02 | [多模态推荐中的用户偏好与自监督增强](../../figures/leon/167-02.png) |
-| [ML](../ML/README.md) | 74 | 66-07 | [多种教师解题视角与学生分布对齐](../../figures/collections/66-07.png) |
-| [ML](../ML/README.md) | 75 | 153-01 | [思维链蒸馏中的数据增强、筛选与混合](../../figures/leon/153-01.png) |
-| [ML](../ML/README.md) | 76 | 153-02 | [思维链数据的改写、扩充与逆向生成](../../figures/leon/153-02.png) |
-| [ML](../ML/README.md) | 77 | 153-03 | [正向与反向推理的数据一致性过滤](../../figures/leon/153-03.png) |
-| [ML](../ML/README.md) | 78 | 153-04 | [教师正确性、学生错误与模型评分筛选](../../figures/leon/153-04.png) |
-| [AI](../AI/README.md) | 94 | 16-08 | [视觉推理中的过程奖励与优势估计](../../figures/training/16-08.png) |
-| [AI](../AI/README.md) | 96 | 18-05 | [功能磁共振与文本的词元对齐及多任务微调](../../figures/multimodal/18-05.png) |
-| [AI](../AI/README.md) | 100 | 49-01 | [COMPASS 基于知识图谱的会话推荐与偏好推理](../../figures/papers/49-01.png) |
-| [AI](../AI/README.md) | 101 | 59-01 | [UniECS 电商搜索中的门控跨模态融合](../../figures/papers/59-01.png) |
-| [AI](../AI/README.md) | 102 | 40-01 | [MEPNet 医学实体提示与脑部 CT 报告生成](../../figures/papers/40-01.png) |
-| [AI](../AI/README.md) | 104 | 69-01 | [AI4Research 人工智能辅助科学研究的任务图谱](../../figures/leon/69-01.png) |
+| [ML](../ML/README.md) | 28 | 33-01 | [VT-FSL 通过图文提示与合成样本进行小样本学习](../../figures/papers/33-01.png) |
+| [ML](../ML/README.md) | 30 | 54-01 | [LatentEvolve 潜空间检索与记忆巩固](../../figures/papers/54-01.png) |
+| [ML](../ML/README.md) | 35 | 111-02 | [TRACE 多模态时间序列的预训练与对齐](../../figures/leon/111-02.png) |
+| [ML](../ML/README.md) | 36 | 111-03 | [TRACE 通道注意力与时序检索编码器](../../figures/leon/111-03.png) |
+| [ML](../ML/README.md) | 37 | 137-01 | [预训练语言模型对非规则采样序列的三种适配](../../figures/leon/137-01.png) |
+| [ML](../ML/README.md) | 38 | 31-01 | [LLM2Rec 协同微调、物品嵌入与序列推荐](../../figures/papers/31-01.png) |
+| [ML](../ML/README.md) | 39 | 41-01 | [跨场景用户兴趣建模与推荐推理](../../figures/papers/41-01.png) |
+| [ML](../ML/README.md) | 41 | 50-01 | [HyMiRec 多兴趣编码与大语言模型序列推荐](../../figures/papers/50-01.png) |
+| [ML](../ML/README.md) | 45 | 117-02 | [GORACS 最优传输与推荐训练样本筛选](../../figures/leon/117-02.png) |
+| [ML](../ML/README.md) | 52 | 167-02 | [多模态推荐中的用户偏好与自监督增强](../../figures/leon/167-02.png) |
+| [ML](../ML/README.md) | 53 | 66-07 | [多种教师解题视角与学生分布对齐](../../figures/collections/66-07.png) |
+| [ML](../ML/README.md) | 54 | 153-01 | [思维链蒸馏中的数据增强、筛选与混合](../../figures/leon/153-01.png) |
+| [ML](../ML/README.md) | 55 | 153-02 | [思维链数据的改写、扩充与逆向生成](../../figures/leon/153-02.png) |
+| [ML](../ML/README.md) | 56 | 153-03 | [正向与反向推理的数据一致性过滤](../../figures/leon/153-03.png) |
+| [ML](../ML/README.md) | 57 | 153-04 | [教师正确性、学生错误与模型评分筛选](../../figures/leon/153-04.png) |
+| [GNN](../GNN/README.md) | 79 | 27-01 | [多模态图的节点模态偏好与自适应提示路由](../../figures/multimodal/27-01.png) |
+| [GNN](../GNN/README.md) | 80 | 132-01 | [LLaTA 文本属性图的结构优化与语言模型对齐](../../figures/leon/132-01.png) |
+| [GNN](../GNN/README.md) | 81 | 132-02 | [结构熵、分层编码树与上下文构建](../../figures/leon/132-02.png) |
+| [GNN](../GNN/README.md) | 82 | 132-04 | [文本引导的社区聚类与叶节点分配](../../figures/leon/132-04.png) |
+| [GNN](../GNN/README.md) | 83 | 150-01 | [GraphGPT 图词元对齐与图指令微调](../../figures/leon/150-01.png) |
+| [AI](../AI/README.md) | 95 | 16-08 | [视觉推理中的过程奖励与优势估计](../../figures/training/16-08.png) |
+| [AI](../AI/README.md) | 97 | 18-05 | [功能磁共振与文本的词元对齐及多任务微调](../../figures/multimodal/18-05.png) |
+| [AI](../AI/README.md) | 101 | 49-01 | [COMPASS 基于知识图谱的会话推荐与偏好推理](../../figures/papers/49-01.png) |
+| [AI](../AI/README.md) | 102 | 59-01 | [UniECS 电商搜索中的门控跨模态融合](../../figures/papers/59-01.png) |
+| [AI](../AI/README.md) | 103 | 40-01 | [MEPNet 医学实体提示与脑部 CT 报告生成](../../figures/papers/40-01.png) |
+| [AI](../AI/README.md) | 105 | 69-01 | [AI4Research 人工智能辅助科学研究的任务图谱](../../figures/leon/69-01.png) |
 | [AI](../AI/README.md) | 108 | 129-01 | [蛋白质语言模型的表征、预测与生成任务](../../figures/leon/129-01.png) |
 | [AI](../AI/README.md) | 109 | 129-02 | [蛋白质结构、功能预测与序列生成流程](../../figures/leon/129-02.png) |
 | [AI](../AI/README.md) | 112 | 147-01 | [CAD 程序审查中的图像理解与错误反馈](../../figures/leon/147-01.png) |

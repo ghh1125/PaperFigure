@@ -34,7 +34,7 @@
 | 15 | 129 | 47-01 | [AgentInit 多智能体的专长分配与协作初始化](../../figures/papers/47-01.png) | NLP |
 | 16 | 130 | 53-01 | [MAS² 多智能体系统的自动构建、配置与纠错](../../figures/papers/53-01.png) | NLP |
 | 17 | 131 | 78-01 | [ARGUS 多智能体协作中的错误信息识别与纠正](../../figures/leon/78-01.png) | NLP |
-| 18 | 132 | 79-01 | [视觉语言智能体协作定位与动态社交网络](../../figures/leon/79-01.png) | CV、NLP |
+| 18 | 132 | 79-01 | [视觉语言智能体协作定位与动态社交网络](../../figures/leon/79-01.png) | CV、NLP、GNN |
 | 19 | 133 | 80-01 | [G-Memory 多智能体分层记忆与轨迹检索](../../figures/leon/80-01.png) | NLP |
 | 20 | 134 | 81-01 | [G-Memory 在三种协作任务中的经验复用](../../figures/leon/81-01.png) | NLP |
 | 21 | 135 | 83-01 | [CoMaPOI 轨迹分析与多智能体地点预测](../../figures/leon/83-01.png) | ML、NLP |

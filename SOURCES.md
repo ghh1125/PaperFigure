@@ -211,7 +211,7 @@
 | 4 | 66-04 | [SEED 回顾式技能标注与在线自蒸馏](figures/collections/66-04.png) | [Agent](domains/Agent/README.md) | 3 | 117 |
 | 5 | 66-05 | [真实交互轨迹采集与智能体防护模型训练](figures/collections/66-05.png) | [Agent](domains/Agent/README.md) | 44 | 158 |
 | 6 | 66-06 | [EvoBreak 智能体经验记忆的风险评估框架](figures/collections/66-06.png) | [Agent](domains/Agent/README.md) | 45 | 159 |
-| 7 | 66-07 | [多种教师解题视角与学生分布对齐](figures/collections/66-07.png) | [ML](domains/ML/README.md) | 74 | 74 |
+| 7 | 66-07 | [多种教师解题视角与学生分布对齐](figures/collections/66-07.png) | [ML](domains/ML/README.md) | 53 | 53 |
 | 8 | 66-08 | [分子优化智能体的多轮采样与轨迹奖励](figures/collections/66-08.png) | [Agent](domains/Agent/README.md) | 36 | 150 |
 | 9 | 66-09 | [FaGeL 从织物传感到家居控制与反馈](figures/collections/66-09.png) | [Agent](domains/Agent/README.md) | 37 | 151 |
 

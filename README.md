@@ -1,19 +1,20 @@
 # PaperFigure
 
-[下载总册 · 338 页](PaperFigure.pdf?raw=1) · [Agent 分册 · 53 页](domains/Agent/PaperFigure-Agent.pdf?raw=1) · [VLA 分册 · 20 页](domains/VLA/PaperFigure-VLA.pdf?raw=1) · [浏览图库](GALLERY.md) · [画论文框架图](#用参考图画论文框架图)
+[下载总册 · 338 页](PaperFigure.pdf?raw=1) · [GNN 分册 · 28 页](domains/GNN/PaperFigure-GNN.pdf?raw=1) · [Agent 分册 · 53 页](domains/Agent/PaperFigure-Agent.pdf?raw=1) · [VLA 分册 · 20 页](domains/VLA/PaperFigure-VLA.pdf?raw=1) · [浏览图库](GALLERY.md) · [画论文框架图](#用参考图画论文框架图)
 
-290 张图文参考图和 48 张视频截图按研究任务分为六个领域。每页一图，页眉可跳转到各领域，页脚可回到原笔记。
+290 张图文参考图和 48 张视频截图按研究任务分为七个领域。每页一图，页眉可跳转到各领域，页脚可回到原笔记。
 
 | 领域与原图 | 主要内容 | 总册页码 | 下载 |
 | --- | --- | ---: | --- |
-| [ML · 机器学习](domains/ML/README.md) | 图学习、推荐系统、时空预测、迁移与蒸馏 | 1–93 | [93 页 PDF](domains/ML/PaperFigure-ML.pdf?raw=1) |
-| [AI · 智能系统与科学应用](domains/AI/README.md) | 多模态推理、智能搜索、科学研究与工程设计 | 94–114 | [21 页 PDF](domains/AI/PaperFigure-AI.pdf?raw=1) |
+| [ML · 机器学习](domains/ML/README.md) | 模型压缩、时序分析、推荐系统、迁移与蒸馏 | 1–66 | [66 页 PDF](domains/ML/PaperFigure-ML.pdf?raw=1) |
+| [GNN · 图神经网络](domains/GNN/README.md) | 节点分类、图聚类、图凝缩、时空图与图语言模型 | 67–94 | [28 页 PDF](domains/GNN/PaperFigure-GNN.pdf?raw=1) |
+| [AI · 智能系统与科学应用](domains/AI/README.md) | 多模态推理、智能搜索、科学研究与工程设计 | 95–114 | [20 页 PDF](domains/AI/PaperFigure-AI.pdf?raw=1) |
 | [Agent · 智能体](domains/Agent/README.md) | 轨迹蒸馏、多智能体协作、工具调用、具身执行与安全评测 | 115–167 | [53 页 PDF](domains/Agent/PaperFigure-Agent.pdf?raw=1) |
 | [VLA · 视觉语言动作模型](domains/VLA/README.md) | 机器人策略、动作生成与相关动作预判 | 168–187 | [20 页 PDF](domains/VLA/PaperFigure-VLA.pdf?raw=1) |
 | [CV · 计算机视觉](domains/CV/README.md) | 视频理解、三维场景、目标检测与分割 | 188–251 | [64 页 PDF](domains/CV/PaperFigure-CV.pdf?raw=1) |
 | [NLP · 自然语言处理](domains/NLP/README.md) | 检索增强生成、知识推理、语言模型后训练与对齐 | 252–338 | [87 页 PDF](domains/NLP/PaperFigure-NLP.pdf?raw=1) |
 
-每张图只归入一个主领域。VLA 分册前 5 页为机器人动作生成与策略学习，后 15 页是单列的 PAR-VLA 动作预判参考图。
+每张图只归入一个主领域。GNN 分册包含图神经网络与配套的图结构学习方法，跨领域应用可在 [GNN 索引](domains/GNN/README.md#其他分册中的相关图) 中查找。VLA 分册前 5 页为机器人动作生成与策略学习，后 15 页是单列的 PAR-VLA 动作预判参考图。
 
 ## 用参考图画论文框架图
 
@@ -36,6 +37,7 @@ $paper-figure 只看这个模块的反馈箭头，帮我核对是否与公式一
 
 ```bash
 python3 skills/paper-figure/scripts/find_references.py 反馈 循环
+python3 skills/paper-figure/scripts/find_references.py --domain GNN 图聚类
 ```
 
 ## 按原帖浏览
