@@ -2,7 +2,7 @@
 
 机器人策略、动作生成与相关动作预判。
 
-[下载分册 · 20 页](PaperFigure-VLA.pdf?raw=1) · [总册第 168–187 页](../../PaperFigure.pdf#page=168) · [全部领域](../../README.md)
+[下载分册 · 20 页](PaperFigure-VLA.pdf?raw=1) · [总册第 176–195 页](../../PaperFigure.pdf#page=176) · [全部领域](../../README.md)
 
 第 1–5 页展示视觉观测和语言指令如何引导动作生成、机器人策略训练与迁移。第 6–20 页单列 PAR-VLA 动作预判，包含 2 张原图和 13 张已有讲解截图，可参考动词与名词双路解码的画法。
 
@@ -14,33 +14,33 @@
 
 | 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
 | ---: | ---: | --- | --- | --- |
-| 1 | 168 | 21-01 | [HiF-VLA 历史观测、子目标与动作预测的推理流程](../../figures/training/21-01.png) | CV、NLP |
-| 2 | 169 | 21-02 | [HiF-VLA 回看与前瞻视觉信号引导的联合动作预测](../../figures/training/21-02.png) | CV、NLP |
-| 3 | 170 | 18-02 | [潜在学生模型、奖励信号与动作预测](../../figures/training/18-02.png) | ML、CV、NLP |
+| 1 | 176 | 21-01 | [HiF-VLA 历史观测、子目标与动作预测的推理流程](../../figures/training/21-01.png) | CV、NLP |
+| 2 | 177 | 21-02 | [HiF-VLA 回看与前瞻视觉信号引导的联合动作预测](../../figures/training/21-02.png) | CV、NLP |
+| 3 | 178 | 18-02 | [潜在学生模型、奖励信号与动作预测](../../figures/training/18-02.png) | ML、CV、NLP |
 
 ## 机器人策略训练与迁移
 
 | 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
 | ---: | ---: | --- | --- | --- |
-| 4 | 171 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](../../figures/collections/67-08.png) | Agent、CV、ML、NLP |
-| 5 | 172 | 67-09 | [EmbodiRSI 机器人场景仿真、轨迹规划与策略迁移](../../figures/collections/67-09.png) | Agent、CV、ML、NLP |
+| 4 | 179 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](../../figures/collections/67-08.png) | Agent、CV、ML、NLP |
+| 5 | 180 | 67-09 | [EmbodiRSI 机器人场景仿真、轨迹规划与策略迁移](../../figures/collections/67-09.png) | Agent、CV、ML、NLP |
 
 ## 相关方法 · PAR-VLA 动作预判
 
 | 分册页 | 总册页 | 图号 | 图名 | 相关领域 |
 | ---: | ---: | --- | --- | --- |
-| 6 | 173 | 23-01 | [PAR-VLA 时空位置编码与动词、名词双路预测](../../figures/multimodal/23-01.png) | CV、NLP |
-| 7 | 174 | 23-02 | [视觉提示与动词、名词原型分组](../../figures/multimodal/23-02.png) | CV、NLP |
-| 8 | 175 | V01-123 | [PAR-VLA 框架总览与配色](../../video-frames/01/123s.png) | CV |
-| 9 | 176 | V01-008 | [两个解码器的交叉注意力](../../video-frames/01/008s.png) | CV |
-| 10 | 177 | V01-017 | [视觉特征编码器与历史观测](../../video-frames/01/017s.png) | CV |
-| 11 | 178 | V01-022 | [动词解码器](../../video-frames/01/022s.png) | CV、NLP |
-| 12 | 179 | V01-027 | [动词与名词的联合预测头](../../video-frames/01/027s.png) | CV、NLP |
-| 13 | 180 | V01-060 | [动词与名词的原型编码](../../video-frames/01/060s.png) | CV、NLP |
-| 14 | 181 | V01-063 | [视觉词元与文本提示的对齐](../../video-frames/01/063s.png) | CV、NLP |
-| 15 | 182 | V01-069 | [动词和名词的分组原型](../../video-frames/01/069s.png) | ML、CV、NLP |
-| 16 | 183 | V01-079 | [按观测选择类别原型](../../video-frames/01/079s.png) | ML、CV |
-| 17 | 184 | V01-085 | [时间位置编码与多头注意力](../../video-frames/01/085s.png) | CV |
-| 18 | 185 | V01-091 | [名词解码器](../../video-frames/01/091s.png) | CV、NLP |
-| 19 | 186 | V01-093 | [两条分支的特征合并](../../video-frames/01/093s.png) | CV |
-| 20 | 187 | V01-099 | [名词线索输入动词解码器](../../video-frames/01/099s.png) | CV、NLP |
+| 6 | 181 | 23-01 | [PAR-VLA 时空位置编码与动词、名词双路预测](../../figures/multimodal/23-01.png) | CV、NLP |
+| 7 | 182 | 23-02 | [视觉提示与动词、名词原型分组](../../figures/multimodal/23-02.png) | CV、NLP |
+| 8 | 183 | V01-123 | [PAR-VLA 框架总览与配色](../../video-frames/01/123s.png) | CV |
+| 9 | 184 | V01-008 | [两个解码器的交叉注意力](../../video-frames/01/008s.png) | CV |
+| 10 | 185 | V01-017 | [视觉特征编码器与历史观测](../../video-frames/01/017s.png) | CV |
+| 11 | 186 | V01-022 | [动词解码器](../../video-frames/01/022s.png) | CV、NLP |
+| 12 | 187 | V01-027 | [动词与名词的联合预测头](../../video-frames/01/027s.png) | CV、NLP |
+| 13 | 188 | V01-060 | [动词与名词的原型编码](../../video-frames/01/060s.png) | CV、NLP |
+| 14 | 189 | V01-063 | [视觉词元与文本提示的对齐](../../video-frames/01/063s.png) | CV、NLP |
+| 15 | 190 | V01-069 | [动词和名词的分组原型](../../video-frames/01/069s.png) | ML、CV、NLP |
+| 16 | 191 | V01-079 | [按观测选择类别原型](../../video-frames/01/079s.png) | ML、CV |
+| 17 | 192 | V01-085 | [时间位置编码与多头注意力](../../video-frames/01/085s.png) | CV |
+| 18 | 193 | V01-091 | [名词解码器](../../video-frames/01/091s.png) | CV、NLP |
+| 19 | 194 | V01-093 | [两条分支的特征合并](../../video-frames/01/093s.png) | CV |
+| 20 | 195 | V01-099 | [名词线索输入动词解码器](../../video-frames/01/099s.png) | CV、NLP |

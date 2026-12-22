@@ -28,8 +28,8 @@
         "ML"
       ],
       "subtopic": "图像重建与视频生成",
-      "pdf_page": 200,
-      "domain_page": 13
+      "pdf_page": 209,
+      "domain_page": 14
     },
     {
       "id": "06-02",
@@ -57,8 +57,8 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 207,
-      "domain_page": 20
+      "pdf_page": 216,
+      "domain_page": 21
     },
     {
       "id": "06-03",
@@ -80,8 +80,8 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 208,
-      "domain_page": 21
+      "pdf_page": 217,
+      "domain_page": 22
     },
     {
       "id": "07-02",
@@ -110,8 +110,8 @@
         "CV"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 96,
-      "domain_page": 2
+      "pdf_page": 99,
+      "domain_page": 4
     },
     {
       "id": "07-03",
@@ -133,8 +133,8 @@
         "AI"
       ],
       "subtopic": "扩散模型与知识分解",
-      "pdf_page": 17,
-      "domain_page": 17
+      "pdf_page": 18,
+      "domain_page": 18
     },
     {
       "id": "08-02",
@@ -162,8 +162,8 @@
         "AI"
       ],
       "subtopic": "扩散模型与知识分解",
-      "pdf_page": 18,
-      "domain_page": 18
+      "pdf_page": 19,
+      "domain_page": 19
     },
     {
       "id": "08-03",
@@ -185,8 +185,8 @@
         "AI"
       ],
       "subtopic": "扩散模型与知识分解",
-      "pdf_page": 19,
-      "domain_page": 19
+      "pdf_page": 20,
+      "domain_page": 20
     },
     {
       "id": "09-02",
@@ -215,8 +215,8 @@
         "NLP"
       ],
       "subtopic": "跨任务图文对齐与正则化",
-      "pdf_page": 15,
-      "domain_page": 15
+      "pdf_page": 16,
+      "domain_page": 16
     },
     {
       "id": "09-03",
@@ -239,8 +239,8 @@
         "NLP"
       ],
       "subtopic": "跨任务图文对齐与正则化",
-      "pdf_page": 16,
-      "domain_page": 16
+      "pdf_page": 17,
+      "domain_page": 17
     },
     {
       "id": "10-01",
@@ -262,7 +262,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 252,
+      "pdf_page": 265,
       "domain_page": 1
     },
     {
@@ -285,7 +285,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 253,
+      "pdf_page": 266,
       "domain_page": 2
     },
     {
@@ -309,7 +309,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 254,
+      "pdf_page": 267,
       "domain_page": 3
     },
     {
@@ -330,7 +330,7 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "视觉感知与三维场景",
-      "pdf_page": 188,
+      "pdf_page": 196,
       "domain_page": 1
     },
     {
@@ -374,8 +374,8 @@
         "ML"
       ],
       "subtopic": "图像重建与视频生成",
-      "pdf_page": 199,
-      "domain_page": 12
+      "pdf_page": 208,
+      "domain_page": 13
     },
     {
       "id": "12-03",
@@ -397,7 +397,7 @@
         "AI"
       ],
       "subtopic": "视觉感知与三维场景",
-      "pdf_page": 189,
+      "pdf_page": 197,
       "domain_page": 2
     },
     {
@@ -443,8 +443,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 20,
-      "domain_page": 20
+      "pdf_page": 21,
+      "domain_page": 21
     },
     {
       "id": "15-02",
@@ -464,8 +464,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 21,
-      "domain_page": 21
+      "pdf_page": 22,
+      "domain_page": 22
     },
     {
       "id": "15-05",
@@ -485,8 +485,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 22,
-      "domain_page": 22
+      "pdf_page": 23,
+      "domain_page": 23
     },
     {
       "id": "15-06",
@@ -506,8 +506,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 23,
-      "domain_page": 23
+      "pdf_page": 24,
+      "domain_page": 24
     },
     {
       "id": "15-07",
@@ -527,8 +527,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 24,
-      "domain_page": 24
+      "pdf_page": 25,
+      "domain_page": 25
     },
     {
       "id": "15-08",
@@ -548,8 +548,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 25,
-      "domain_page": 25
+      "pdf_page": 26,
+      "domain_page": 26
     },
     {
       "id": "15-09",
@@ -569,8 +569,8 @@
       "domain": "ML",
       "related_domains": [],
       "subtopic": "通用参考 · 图结构可视化",
-      "pdf_page": 26,
-      "domain_page": 26
+      "pdf_page": 27,
+      "domain_page": 27
     },
     {
       "id": "16-02",
@@ -660,17 +660,26 @@
           "note": 16,
           "url": "https://www.xiaohongshu.com/user/profile/676018670000000018014725/6b042528000000002a02ab41",
           "page": 5
+        },
+        {
+          "note": 169,
+          "url": "https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28",
+          "page": 6,
+          "author": "麦旋风cw5",
+          "profile": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51",
+          "note_title": "🔥顶会顶刊论文模型图，真的太会画了",
+          "relation": "相同图页，采用本来源的较高分辨率版本"
         }
       ],
-      "width": 1338,
-      "height": 568,
+      "width": 1844,
+      "height": 752,
       "domain": "CV",
       "related_domains": [
         "AI",
         "NLP"
       ],
       "subtopic": "视觉感知与三维场景",
-      "pdf_page": 190,
+      "pdf_page": 198,
       "domain_page": 3
     },
     {
@@ -719,7 +728,7 @@
         "NLP"
       ],
       "subtopic": "视觉感知与三维场景",
-      "pdf_page": 191,
+      "pdf_page": 199,
       "domain_page": 4
     },
     {
@@ -744,7 +753,7 @@
         "NLP"
       ],
       "subtopic": "多模态推理与奖励建模",
-      "pdf_page": 95,
+      "pdf_page": 96,
       "domain_page": 1
     },
     {
@@ -767,8 +776,8 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 98,
-      "domain_page": 4
+      "pdf_page": 101,
+      "domain_page": 6
     },
     {
       "id": "17-01",
@@ -787,16 +796,25 @@
           "url": "https://www.xiaohongshu.com/user/profile/676018670000000018014725/6b02d6a5000000002a028de9",
           "page": 4,
           "relation": "相同图页"
+        },
+        {
+          "note": 169,
+          "url": "https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28",
+          "page": 3,
+          "author": "麦旋风cw5",
+          "profile": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51",
+          "note_title": "🔥顶会顶刊论文模型图，真的太会画了",
+          "relation": "相同图页，采用本来源的较高分辨率版本"
         }
       ],
-      "width": 1356,
-      "height": 692,
+      "width": 1822,
+      "height": 916,
       "domain": "CV",
       "related_domains": [
         "ML"
       ],
       "subtopic": "视觉感知与三维场景",
-      "pdf_page": 192,
+      "pdf_page": 200,
       "domain_page": 5
     },
     {
@@ -843,8 +861,8 @@
         "NLP"
       ],
       "subtopic": "图像重建与视频生成",
-      "pdf_page": 201,
-      "domain_page": 14
+      "pdf_page": 210,
+      "domain_page": 15
     },
     {
       "id": "18-02",
@@ -868,7 +886,7 @@
         "NLP"
       ],
       "subtopic": "视觉观测、语言指令与动作生成",
-      "pdf_page": 170,
+      "pdf_page": 178,
       "domain_page": 3
     },
     {
@@ -914,8 +932,8 @@
         "NLP"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 97,
-      "domain_page": 3
+      "pdf_page": 100,
+      "domain_page": 5
     },
     {
       "id": "20-01",
@@ -962,7 +980,7 @@
         "NLP"
       ],
       "subtopic": "视觉观测、语言指令与动作生成",
-      "pdf_page": 168,
+      "pdf_page": 176,
       "domain_page": 1
     },
     {
@@ -976,17 +994,26 @@
           "note": 21,
           "url": "https://www.xiaohongshu.com/user/profile/676018670000000018014725/6b024b3e000000002a00ce8a",
           "page": 2
+        },
+        {
+          "note": 169,
+          "url": "https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28",
+          "page": 7,
+          "author": "麦旋风cw5",
+          "profile": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51",
+          "note_title": "🔥顶会顶刊论文模型图，真的太会画了",
+          "relation": "相同图页，采用本来源的较高分辨率版本"
         }
       ],
-      "width": 1396,
-      "height": 622,
+      "width": 1816,
+      "height": 818,
       "domain": "VLA",
       "related_domains": [
         "CV",
         "NLP"
       ],
       "subtopic": "视觉观测、语言指令与动作生成",
-      "pdf_page": 169,
+      "pdf_page": 177,
       "domain_page": 2
     },
     {
@@ -1010,7 +1037,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 265,
+      "pdf_page": 278,
       "domain_page": 14
     },
     {
@@ -1034,7 +1061,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 266,
+      "pdf_page": 279,
       "domain_page": 15
     },
     {
@@ -1058,7 +1085,7 @@
         "NLP"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 173,
+      "pdf_page": 181,
       "domain_page": 6
     },
     {
@@ -1082,7 +1109,7 @@
         "NLP"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 174,
+      "pdf_page": 182,
       "domain_page": 7
     },
     {
@@ -1106,8 +1133,8 @@
         "NLP"
       ],
       "subtopic": "定位、分割与场景图",
-      "pdf_page": 202,
-      "domain_page": 15
+      "pdf_page": 211,
+      "domain_page": 16
     },
     {
       "id": "24-02",
@@ -1130,8 +1157,8 @@
         "NLP"
       ],
       "subtopic": "定位、分割与场景图",
-      "pdf_page": 203,
-      "domain_page": 16
+      "pdf_page": 212,
+      "domain_page": 17
     },
     {
       "id": "24-03",
@@ -1153,8 +1180,8 @@
         "ML"
       ],
       "subtopic": "定位、分割与场景图",
-      "pdf_page": 204,
-      "domain_page": 17
+      "pdf_page": 213,
+      "domain_page": 18
     },
     {
       "id": "25-01",
@@ -1176,8 +1203,8 @@
         "NLP"
       ],
       "subtopic": "定位、分割与场景图",
-      "pdf_page": 205,
-      "domain_page": 18
+      "pdf_page": 214,
+      "domain_page": 19
     },
     {
       "id": "25-02",
@@ -1199,8 +1226,8 @@
         "NLP"
       ],
       "subtopic": "定位、分割与场景图",
-      "pdf_page": 206,
-      "domain_page": 19
+      "pdf_page": 215,
+      "domain_page": 20
     },
     {
       "id": "26-01",
@@ -1222,8 +1249,8 @@
         "ML"
       ],
       "subtopic": "图像重建与视频生成",
-      "pdf_page": 198,
-      "domain_page": 11
+      "pdf_page": 207,
+      "domain_page": 12
     },
     {
       "id": "27-01",
@@ -1248,7 +1275,7 @@
         "NLP"
       ],
       "subtopic": "图结构学习与语言模型对齐",
-      "pdf_page": 79,
+      "pdf_page": 80,
       "domain_page": 13
     },
     {
@@ -1277,8 +1304,8 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 99,
-      "domain_page": 5
+      "pdf_page": 102,
+      "domain_page": 7
     },
     {
       "id": "28-03",
@@ -1300,8 +1327,8 @@
         "ML"
       ],
       "subtopic": "生物医学与科学设计",
-      "pdf_page": 100,
-      "domain_page": 6
+      "pdf_page": 103,
+      "domain_page": 8
     },
     {
       "id": "V01-123",
@@ -1327,7 +1354,7 @@
         "CV"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 175,
+      "pdf_page": 183,
       "domain_page": 8
     },
     {
@@ -1354,7 +1381,7 @@
         "CV"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 176,
+      "pdf_page": 184,
       "domain_page": 9
     },
     {
@@ -1381,7 +1408,7 @@
         "CV"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 177,
+      "pdf_page": 185,
       "domain_page": 10
     },
     {
@@ -1409,7 +1436,7 @@
         "NLP"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 178,
+      "pdf_page": 186,
       "domain_page": 11
     },
     {
@@ -1437,7 +1464,7 @@
         "NLP"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 185,
+      "pdf_page": 193,
       "domain_page": 18
     },
     {
@@ -1465,7 +1492,7 @@
         "NLP"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 179,
+      "pdf_page": 187,
       "domain_page": 12
     },
     {
@@ -1493,7 +1520,7 @@
         "NLP"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 180,
+      "pdf_page": 188,
       "domain_page": 13
     },
     {
@@ -1521,7 +1548,7 @@
         "NLP"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 181,
+      "pdf_page": 189,
       "domain_page": 14
     },
     {
@@ -1550,7 +1577,7 @@
         "NLP"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 182,
+      "pdf_page": 190,
       "domain_page": 15
     },
     {
@@ -1578,7 +1605,7 @@
         "CV"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 183,
+      "pdf_page": 191,
       "domain_page": 16
     },
     {
@@ -1605,7 +1632,7 @@
         "CV"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 184,
+      "pdf_page": 192,
       "domain_page": 17
     },
     {
@@ -1632,7 +1659,7 @@
         "CV"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 186,
+      "pdf_page": 194,
       "domain_page": 19
     },
     {
@@ -1660,7 +1687,7 @@
         "NLP"
       ],
       "subtopic": "相关方法 · PAR-VLA 动作预判",
-      "pdf_page": 187,
+      "pdf_page": 195,
       "domain_page": 20
     },
     {
@@ -1688,7 +1715,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 255,
+      "pdf_page": 268,
       "domain_page": 4
     },
     {
@@ -1716,7 +1743,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 256,
+      "pdf_page": 269,
       "domain_page": 5
     },
     {
@@ -1744,7 +1771,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 257,
+      "pdf_page": 270,
       "domain_page": 6
     },
     {
@@ -1772,7 +1799,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 258,
+      "pdf_page": 271,
       "domain_page": 7
     },
     {
@@ -1800,7 +1827,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 259,
+      "pdf_page": 272,
       "domain_page": 8
     },
     {
@@ -1828,7 +1855,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 260,
+      "pdf_page": 273,
       "domain_page": 9
     },
     {
@@ -1857,7 +1884,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 261,
+      "pdf_page": 274,
       "domain_page": 10
     },
     {
@@ -1885,7 +1912,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 262,
+      "pdf_page": 275,
       "domain_page": 11
     },
     {
@@ -1913,7 +1940,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 263,
+      "pdf_page": 276,
       "domain_page": 12
     },
     {
@@ -1941,7 +1968,7 @@
         "CV"
       ],
       "subtopic": "MaLSF · 图文语义核验与篡改定位",
-      "pdf_page": 264,
+      "pdf_page": 277,
       "domain_page": 13
     },
     {
@@ -1969,7 +1996,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 267,
+      "pdf_page": 280,
       "domain_page": 16
     },
     {
@@ -1997,7 +2024,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 268,
+      "pdf_page": 281,
       "domain_page": 17
     },
     {
@@ -2025,7 +2052,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 269,
+      "pdf_page": 282,
       "domain_page": 18
     },
     {
@@ -2053,7 +2080,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 270,
+      "pdf_page": 283,
       "domain_page": 19
     },
     {
@@ -2081,7 +2108,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 271,
+      "pdf_page": 284,
       "domain_page": 20
     },
     {
@@ -2109,7 +2136,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 272,
+      "pdf_page": 285,
       "domain_page": 21
     },
     {
@@ -2137,7 +2164,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 273,
+      "pdf_page": 286,
       "domain_page": 22
     },
     {
@@ -2165,7 +2192,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 274,
+      "pdf_page": 287,
       "domain_page": 23
     },
     {
@@ -2193,7 +2220,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 275,
+      "pdf_page": 288,
       "domain_page": 24
     },
     {
@@ -2221,7 +2248,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 276,
+      "pdf_page": 289,
       "domain_page": 25
     },
     {
@@ -2249,7 +2276,7 @@
         "CV"
       ],
       "subtopic": "PTI · 多模态解码与幻觉干预",
-      "pdf_page": 277,
+      "pdf_page": 290,
       "domain_page": 26
     },
     {
@@ -2276,8 +2303,8 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 209,
-      "domain_page": 22
+      "pdf_page": 218,
+      "domain_page": 23
     },
     {
       "id": "V04-007",
@@ -2303,8 +2330,8 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 210,
-      "domain_page": 23
+      "pdf_page": 219,
+      "domain_page": 24
     },
     {
       "id": "V04-011",
@@ -2328,8 +2355,8 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 211,
-      "domain_page": 24
+      "pdf_page": 220,
+      "domain_page": 25
     },
     {
       "id": "V04-025",
@@ -2353,8 +2380,8 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 212,
-      "domain_page": 25
+      "pdf_page": 221,
+      "domain_page": 26
     },
     {
       "id": "V04-035",
@@ -2381,8 +2408,8 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 213,
-      "domain_page": 26
+      "pdf_page": 222,
+      "domain_page": 27
     },
     {
       "id": "V04-048",
@@ -2408,8 +2435,8 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 214,
-      "domain_page": 27
+      "pdf_page": 223,
+      "domain_page": 28
     },
     {
       "id": "V04-055",
@@ -2433,8 +2460,8 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 215,
-      "domain_page": 28
+      "pdf_page": 224,
+      "domain_page": 29
     },
     {
       "id": "V04-057",
@@ -2458,8 +2485,8 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 216,
-      "domain_page": 29
+      "pdf_page": 225,
+      "domain_page": 30
     },
     {
       "id": "V04-060",
@@ -2485,8 +2512,8 @@
         "ML"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 217,
-      "domain_page": 30
+      "pdf_page": 226,
+      "domain_page": 31
     },
     {
       "id": "V04-063",
@@ -2510,8 +2537,8 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 218,
-      "domain_page": 31
+      "pdf_page": 227,
+      "domain_page": 32
     },
     {
       "id": "V04-067",
@@ -2537,8 +2564,8 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 219,
-      "domain_page": 32
+      "pdf_page": 228,
+      "domain_page": 33
     },
     {
       "id": "V04-071",
@@ -2564,8 +2591,8 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 220,
-      "domain_page": 33
+      "pdf_page": 229,
+      "domain_page": 34
     },
     {
       "id": "V04-077",
@@ -2589,8 +2616,8 @@
       "domain": "CV",
       "related_domains": [],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 221,
-      "domain_page": 34
+      "pdf_page": 230,
+      "domain_page": 35
     },
     {
       "id": "V04-081",
@@ -2616,8 +2643,8 @@
         "NLP"
       ],
       "subtopic": "DreamPRVR · 文本到视频检索",
-      "pdf_page": 222,
-      "domain_page": 35
+      "pdf_page": 231,
+      "domain_page": 36
     },
     {
       "id": "29-01",
@@ -2645,8 +2672,8 @@
       ],
       "subtopic": "工具调用、检索与科研工作流",
       "collected_on": "2026-12-19",
-      "pdf_page": 138,
-      "domain_page": 24
+      "pdf_page": 143,
+      "domain_page": 26
     },
     {
       "id": "30-01",
@@ -2671,8 +2698,8 @@
       "related_domains": [],
       "subtopic": "时序分析与模型适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 27,
-      "domain_page": 27
+      "pdf_page": 28,
+      "domain_page": 28
     },
     {
       "id": "31-01",
@@ -2699,8 +2726,8 @@
       ],
       "subtopic": "序列推荐与用户建模",
       "collected_on": "2026-12-19",
-      "pdf_page": 38,
-      "domain_page": 38
+      "pdf_page": 39,
+      "domain_page": 39
     },
     {
       "id": "32-01",
@@ -2727,7 +2754,7 @@
       ],
       "subtopic": "实体与关系抽取",
       "collected_on": "2026-12-19",
-      "pdf_page": 278,
+      "pdf_page": 291,
       "domain_page": 27
     },
     {
@@ -2756,8 +2783,8 @@
       ],
       "subtopic": "时序分析与模型适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 28,
-      "domain_page": 28
+      "pdf_page": 29,
+      "domain_page": 29
     },
     {
       "id": "34-01",
@@ -2784,7 +2811,7 @@
       ],
       "subtopic": "语言模型推理、检索与表征",
       "collected_on": "2026-12-19",
-      "pdf_page": 283,
+      "pdf_page": 296,
       "domain_page": 32
     },
     {
@@ -2813,7 +2840,7 @@
       ],
       "subtopic": "实体与关系抽取",
       "collected_on": "2026-12-19",
-      "pdf_page": 279,
+      "pdf_page": 292,
       "domain_page": 28
     },
     {
@@ -2841,7 +2868,7 @@
       ],
       "subtopic": "多智能体协作与记忆",
       "collected_on": "2026-12-19",
-      "pdf_page": 128,
+      "pdf_page": 131,
       "domain_page": 14
     },
     {
@@ -2870,7 +2897,7 @@
       ],
       "subtopic": "实体与关系抽取",
       "collected_on": "2026-12-19",
-      "pdf_page": 280,
+      "pdf_page": 293,
       "domain_page": 29
     },
     {
@@ -2898,8 +2925,8 @@
       ],
       "subtopic": "行人重识别与视觉适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 223,
-      "domain_page": 36
+      "pdf_page": 232,
+      "domain_page": 37
     },
     {
       "id": "39-01",
@@ -2926,7 +2953,7 @@
       ],
       "subtopic": "语言模型推理、检索与表征",
       "collected_on": "2026-12-19",
-      "pdf_page": 284,
+      "pdf_page": 297,
       "domain_page": 33
     },
     {
@@ -2956,8 +2983,8 @@
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 103,
-      "domain_page": 9
+      "pdf_page": 106,
+      "domain_page": 11
     },
     {
       "id": "41-01",
@@ -2985,8 +3012,8 @@
       ],
       "subtopic": "序列推荐与用户建模",
       "collected_on": "2026-12-19",
-      "pdf_page": 39,
-      "domain_page": 39
+      "pdf_page": 40,
+      "domain_page": 40
     },
     {
       "id": "42-01",
@@ -3013,8 +3040,8 @@
       ],
       "subtopic": "时序分析与模型适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 29,
-      "domain_page": 29
+      "pdf_page": 30,
+      "domain_page": 30
     },
     {
       "id": "43-01",
@@ -3041,8 +3068,8 @@
       ],
       "subtopic": "行人重识别与视觉适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 224,
-      "domain_page": 37
+      "pdf_page": 233,
+      "domain_page": 38
     },
     {
       "id": "44-01",
@@ -3069,8 +3096,8 @@
       ],
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
-      "pdf_page": 157,
-      "domain_page": 43
+      "pdf_page": 165,
+      "domain_page": 48
     },
     {
       "id": "45-01",
@@ -3098,7 +3125,7 @@
       ],
       "subtopic": "语言模型推理、检索与表征",
       "collected_on": "2026-12-19",
-      "pdf_page": 285,
+      "pdf_page": 298,
       "domain_page": 34
     },
     {
@@ -3127,8 +3154,8 @@
       ],
       "subtopic": "视觉生成、分割与恢复",
       "collected_on": "2026-12-19",
-      "pdf_page": 232,
-      "domain_page": 45
+      "pdf_page": 241,
+      "domain_page": 46
     },
     {
       "id": "47-01",
@@ -3155,7 +3182,7 @@
       ],
       "subtopic": "多智能体协作与记忆",
       "collected_on": "2026-12-19",
-      "pdf_page": 129,
+      "pdf_page": 132,
       "domain_page": 15
     },
     {
@@ -3183,8 +3210,8 @@
       ],
       "subtopic": "序列推荐与用户建模",
       "collected_on": "2026-12-19",
-      "pdf_page": 40,
-      "domain_page": 40
+      "pdf_page": 41,
+      "domain_page": 41
     },
     {
       "id": "49-01",
@@ -3212,8 +3239,8 @@
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 101,
-      "domain_page": 7
+      "pdf_page": 104,
+      "domain_page": 9
     },
     {
       "id": "50-01",
@@ -3240,8 +3267,8 @@
       ],
       "subtopic": "序列推荐与用户建模",
       "collected_on": "2026-12-19",
-      "pdf_page": 41,
-      "domain_page": 41
+      "pdf_page": 42,
+      "domain_page": 42
     },
     {
       "id": "51-01",
@@ -3266,8 +3293,8 @@
       "related_domains": [],
       "subtopic": "序列推荐与用户建模",
       "collected_on": "2026-12-19",
-      "pdf_page": 42,
-      "domain_page": 42
+      "pdf_page": 43,
+      "domain_page": 43
     },
     {
       "id": "52-01",
@@ -3294,7 +3321,7 @@
       ],
       "subtopic": "实体与关系抽取",
       "collected_on": "2026-12-19",
-      "pdf_page": 281,
+      "pdf_page": 294,
       "domain_page": 30
     },
     {
@@ -3322,7 +3349,7 @@
       ],
       "subtopic": "多智能体协作与记忆",
       "collected_on": "2026-12-19",
-      "pdf_page": 130,
+      "pdf_page": 133,
       "domain_page": 16
     },
     {
@@ -3351,8 +3378,8 @@
       ],
       "subtopic": "时序分析与模型适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 30,
-      "domain_page": 30
+      "pdf_page": 31,
+      "domain_page": 31
     },
     {
       "id": "55-01",
@@ -3379,7 +3406,7 @@
       ],
       "subtopic": "实体与关系抽取",
       "collected_on": "2026-12-19",
-      "pdf_page": 282,
+      "pdf_page": 295,
       "domain_page": 31
     },
     {
@@ -3407,7 +3434,7 @@
       ],
       "subtopic": "语言模型推理、检索与表征",
       "collected_on": "2026-12-19",
-      "pdf_page": 286,
+      "pdf_page": 299,
       "domain_page": 35
     },
     {
@@ -3436,8 +3463,8 @@
       ],
       "subtopic": "行人重识别与视觉适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 225,
-      "domain_page": 38
+      "pdf_page": 234,
+      "domain_page": 39
     },
     {
       "id": "58-01",
@@ -3464,8 +3491,8 @@
       ],
       "subtopic": "视觉生成、分割与恢复",
       "collected_on": "2026-12-19",
-      "pdf_page": 233,
-      "domain_page": 46
+      "pdf_page": 242,
+      "domain_page": 47
     },
     {
       "id": "59-01",
@@ -3493,8 +3520,8 @@
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 102,
-      "domain_page": 8
+      "pdf_page": 105,
+      "domain_page": 10
     },
     {
       "id": "60-01",
@@ -3522,8 +3549,8 @@
       ],
       "subtopic": "行人重识别与视觉适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 226,
-      "domain_page": 39
+      "pdf_page": 235,
+      "domain_page": 40
     },
     {
       "id": "61-01",
@@ -3550,8 +3577,8 @@
       ],
       "subtopic": "工具调用、检索与科研工作流",
       "collected_on": "2026-12-19",
-      "pdf_page": 139,
-      "domain_page": 25
+      "pdf_page": 144,
+      "domain_page": 27
     },
     {
       "id": "62-01",
@@ -3578,8 +3605,8 @@
       ],
       "subtopic": "行人重识别与视觉适配",
       "collected_on": "2026-12-19",
-      "pdf_page": 227,
-      "domain_page": 40
+      "pdf_page": 236,
+      "domain_page": 41
     },
     {
       "id": "63-01",
@@ -3606,8 +3633,8 @@
       ],
       "subtopic": "视觉生成、分割与恢复",
       "collected_on": "2026-12-19",
-      "pdf_page": 230,
-      "domain_page": 43
+      "pdf_page": 239,
+      "domain_page": 44
     },
     {
       "id": "64-01",
@@ -3634,8 +3661,8 @@
       ],
       "subtopic": "视觉生成、分割与恢复",
       "collected_on": "2026-12-19",
-      "pdf_page": 231,
-      "domain_page": 44
+      "pdf_page": 240,
+      "domain_page": 45
     },
     {
       "id": "65-01",
@@ -3663,8 +3690,8 @@
       ],
       "subtopic": "多模态搜索与科学应用",
       "collected_on": "2026-12-19",
-      "pdf_page": 104,
-      "domain_page": 10
+      "pdf_page": 107,
+      "domain_page": 12
     },
     {
       "id": "66-01",
@@ -3692,7 +3719,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 115,
+      "pdf_page": 118,
       "domain_page": 1
     },
     {
@@ -3720,8 +3747,8 @@
       "subtopic": "具身执行与领域决策",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 149,
-      "domain_page": 35
+      "pdf_page": 156,
+      "domain_page": 39
     },
     {
       "id": "66-03",
@@ -3749,7 +3776,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 116,
+      "pdf_page": 119,
       "domain_page": 2
     },
     {
@@ -3778,7 +3805,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 117,
+      "pdf_page": 120,
       "domain_page": 3
     },
     {
@@ -3806,8 +3833,8 @@
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 158,
-      "domain_page": 44
+      "pdf_page": 166,
+      "domain_page": 49
     },
     {
       "id": "66-06",
@@ -3834,8 +3861,8 @@
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 159,
-      "domain_page": 45
+      "pdf_page": 167,
+      "domain_page": 50
     },
     {
       "id": "66-07",
@@ -3862,8 +3889,8 @@
       "subtopic": "强化学习与知识蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 53,
-      "domain_page": 53
+      "pdf_page": 54,
+      "domain_page": 54
     },
     {
       "id": "66-08",
@@ -3890,8 +3917,8 @@
       "subtopic": "具身执行与领域决策",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 150,
-      "domain_page": 36
+      "pdf_page": 157,
+      "domain_page": 40
     },
     {
       "id": "66-09",
@@ -3919,8 +3946,8 @@
       "subtopic": "具身执行与领域决策",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 151,
-      "domain_page": 37
+      "pdf_page": 158,
+      "domain_page": 41
     },
     {
       "id": "67-01",
@@ -3948,7 +3975,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 118,
+      "pdf_page": 121,
       "domain_page": 4
     },
     {
@@ -3977,7 +4004,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 119,
+      "pdf_page": 122,
       "domain_page": 5
     },
     {
@@ -4006,8 +4033,8 @@
       "subtopic": "智能体评测与安全",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 160,
-      "domain_page": 46
+      "pdf_page": 168,
+      "domain_page": 51
     },
     {
       "id": "67-04",
@@ -4034,7 +4061,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 120,
+      "pdf_page": 123,
       "domain_page": 6
     },
     {
@@ -4063,7 +4090,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 121,
+      "pdf_page": 124,
       "domain_page": 7
     },
     {
@@ -4091,7 +4118,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 122,
+      "pdf_page": 125,
       "domain_page": 8
     },
     {
@@ -4120,7 +4147,7 @@
       "subtopic": "智能体训练与轨迹蒸馏",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 123,
+      "pdf_page": 126,
       "domain_page": 9
     },
     {
@@ -4151,7 +4178,7 @@
       "subtopic": "机器人策略训练与迁移",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 171,
+      "pdf_page": 179,
       "domain_page": 4
     },
     {
@@ -4182,7 +4209,7 @@
       "subtopic": "机器人策略训练与迁移",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 172,
+      "pdf_page": 180,
       "domain_page": 5
     },
     {
@@ -4209,8 +4236,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Breaking the Aggregation Bottleneck in Federated Recommendation: A Personalized Model Merging Approach",
-      "pdf_page": 43,
-      "domain_page": 43
+      "pdf_page": 44,
+      "domain_page": 44
     },
     {
       "id": "69-01",
@@ -4239,8 +4266,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "AI4Research: A Survey of Artificial Intelligence for Scientific Research",
-      "pdf_page": 105,
-      "domain_page": 11
+      "pdf_page": 108,
+      "domain_page": 13
     },
     {
       "id": "70-01",
@@ -4268,8 +4295,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CohortNet: Empowering Cohort Discovery for Interpretable Healthcare Analytics",
-      "pdf_page": 106,
-      "domain_page": 12
+      "pdf_page": 109,
+      "domain_page": 14
     },
     {
       "id": "71-01",
@@ -4297,8 +4324,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CohortNet: Empowering Cohort Discovery for Interpretable Healthcare Analytics",
-      "pdf_page": 107,
-      "domain_page": 13
+      "pdf_page": 110,
+      "domain_page": 15
     },
     {
       "id": "72-01",
@@ -4326,7 +4353,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Fast Track to Winning Tickets: Repowering One-Shot Pruning for Graph Neural Networks",
-      "pdf_page": 72,
+      "pdf_page": 73,
       "domain_page": 6
     },
     {
@@ -4355,8 +4382,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Flash-VStream: Efficient Real-Time Understanding for Long Video Streams",
-      "pdf_page": 234,
-      "domain_page": 47
+      "pdf_page": 243,
+      "domain_page": 48
     },
     {
       "id": "74-01",
@@ -4384,7 +4411,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "HAC++: Towards 100X Compression of 3D Gaussian Splatting",
-      "pdf_page": 193,
+      "pdf_page": 201,
       "domain_page": 6
     },
     {
@@ -4413,8 +4440,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation for Semi-Supervised Lifelong Person Re-Identification",
-      "pdf_page": 228,
-      "domain_page": 41
+      "pdf_page": 237,
+      "domain_page": 42
     },
     {
       "id": "76-01",
@@ -4442,7 +4469,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "TimeFilter: Patch-Specific Spatial-Temporal Graph Filtration for Time Series Forecasting",
-      "pdf_page": 85,
+      "pdf_page": 86,
       "domain_page": 19
     },
     {
@@ -4471,8 +4498,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "AgentAuditor: Human-Level Safety and Security Evaluation for LLM Agents",
-      "pdf_page": 161,
-      "domain_page": 47
+      "pdf_page": 169,
+      "domain_page": 52
     },
     {
       "id": "78-01",
@@ -4500,7 +4527,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Goal-Aware Identification and Rectification of Misinformation in Multi-Agent Systems",
-      "pdf_page": 131,
+      "pdf_page": 134,
       "domain_page": 17
     },
     {
@@ -4531,7 +4558,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Swarm Intelligence in Geo-Localization: A Multi-Agent Large Vision-Language Model Collaborative Framework",
-      "pdf_page": 132,
+      "pdf_page": 135,
       "domain_page": 18
     },
     {
@@ -4560,7 +4587,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems",
-      "pdf_page": 133,
+      "pdf_page": 136,
       "domain_page": 19
     },
     {
@@ -4589,7 +4616,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems",
-      "pdf_page": 134,
+      "pdf_page": 137,
       "domain_page": 20
     },
     {
@@ -4618,8 +4645,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Visual Textualization for Image Prompted Object Detection",
-      "pdf_page": 242,
-      "domain_page": 55
+      "pdf_page": 252,
+      "domain_page": 57
     },
     {
       "id": "83-01",
@@ -4648,7 +4675,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CoMaPOI: A Collaborative Multi-Agent Framework for Next POI Prediction Bridging the Gap Between Trajectory and Language",
-      "pdf_page": 135,
+      "pdf_page": 138,
       "domain_page": 21
     },
     {
@@ -4677,7 +4704,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CA-I2P: Channel-Adaptive Registration Network with Global Optimal Selection",
-      "pdf_page": 194,
+      "pdf_page": 202,
       "domain_page": 7
     },
     {
@@ -4706,8 +4733,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "DuET: Dual Incremental Object Detection via Exemplar-Free Task Arithmetic",
-      "pdf_page": 243,
-      "domain_page": 56
+      "pdf_page": 253,
+      "domain_page": 58
     },
     {
       "id": "86-01",
@@ -4735,8 +4762,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Unlocking Constraints: Source-Free Occlusion-Aware Seamless Segmentation",
-      "pdf_page": 244,
-      "domain_page": 57
+      "pdf_page": 254,
+      "domain_page": 59
     },
     {
       "id": "87-02",
@@ -4773,7 +4800,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "StruMamba3D: Exploring Structural Mamba for Self-supervised Point Cloud Representation Learning",
-      "pdf_page": 195,
+      "pdf_page": 203,
       "domain_page": 8
     },
     {
@@ -4809,8 +4836,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Breaking Silos: Adaptive Model Fusion Unlocks Better Time Series Forecasting",
-      "pdf_page": 31,
-      "domain_page": 31
+      "pdf_page": 32,
+      "domain_page": 32
     },
     {
       "id": "89-01",
@@ -4838,7 +4865,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Magic Mushroom: A Customizable Benchmark for Fine-grained Analysis of Retrieval Noise Erosion in RAG Systems",
-      "pdf_page": 287,
+      "pdf_page": 300,
       "domain_page": 36
     },
     {
@@ -4869,8 +4896,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Video-Language Alignment via Spatio–Temporal Graph Transformer",
-      "pdf_page": 235,
-      "domain_page": 48
+      "pdf_page": 244,
+      "domain_page": 49
     },
     {
       "id": "91-01",
@@ -4898,8 +4925,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Ambiguity-Restrained Text-Video Representation Learning for Partially Relevant Video Retrieval",
-      "pdf_page": 236,
-      "domain_page": 49
+      "pdf_page": 245,
+      "domain_page": 50
     },
     {
       "id": "92-01",
@@ -4925,8 +4952,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Rethinking Irregular Time Series Forecasting: A Simple yet Effective Baseline",
-      "pdf_page": 32,
-      "domain_page": 32
+      "pdf_page": 33,
+      "domain_page": 33
     },
     {
       "id": "93-01",
@@ -4952,8 +4979,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "BLAST: Balanced Sampling Time Series Corpus for Universal Forecasting Models",
-      "pdf_page": 33,
-      "domain_page": 33
+      "pdf_page": 34,
+      "domain_page": 34
     },
     {
       "id": "94-01",
@@ -4981,8 +5008,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "DFBench: Benchmarking Deepfake Image Detection Capability of Large Multimodal Models",
-      "pdf_page": 229,
-      "domain_page": 42
+      "pdf_page": 238,
+      "domain_page": 43
     },
     {
       "id": "95-01",
@@ -5008,8 +5035,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "DPDETR: Decoupled Position Detection Transformer for Infrared-Visible Object Detection",
-      "pdf_page": 245,
-      "domain_page": 58
+      "pdf_page": 255,
+      "domain_page": 60
     },
     {
       "id": "96-01",
@@ -5035,8 +5062,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Causal Deciphering and Inpainting in Spatio-Temporal Dynamics via Diffusion Model",
-      "pdf_page": 34,
-      "domain_page": 34
+      "pdf_page": 35,
+      "domain_page": 35
     },
     {
       "id": "97-01",
@@ -5064,7 +5091,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "SplineGS: Robust Motion-Adaptive Spline for Real-Time Dynamic 3D Gaussians from Video",
-      "pdf_page": 196,
+      "pdf_page": 204,
       "domain_page": 9
     },
     {
@@ -5093,7 +5120,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MoDec-GS: Global-to-Local Motion Decomposition and Temporal Interval Adjustment for Compact Dynamic 3D Gaussian Splatting",
-      "pdf_page": 197,
+      "pdf_page": 205,
       "domain_page": 10
     },
     {
@@ -5122,8 +5149,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Beyond Graph Convolution: Multimodal Recommendation with Topology-aware MLPs",
-      "pdf_page": 44,
-      "domain_page": 44
+      "pdf_page": 45,
+      "domain_page": 45
     },
     {
       "id": "100-01",
@@ -5151,7 +5178,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Unveiling the Threat of Fraud Gangs to Graph Neural Networks: Multi-Target Graph Injection Attacks Against GNN-Based Fraud Detection",
-      "pdf_page": 73,
+      "pdf_page": 74,
       "domain_page": 7
     },
     {
@@ -5180,8 +5207,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Building a Multi-modal Spatiotemporal Expert for Zero-shot Action Recognition with CLIP",
-      "pdf_page": 237,
-      "domain_page": 50
+      "pdf_page": 246,
+      "domain_page": 51
     },
     {
       "id": "102-01",
@@ -5209,7 +5236,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "GraphMoRE: Mitigating Topological Heterogeneity via Mixture of Riemannian Experts",
-      "pdf_page": 67,
+      "pdf_page": 68,
       "domain_page": 1
     },
     {
@@ -5238,7 +5265,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Bi-Directional Multi-Scale Graph Dataset Condensation via Information Bottleneck",
-      "pdf_page": 76,
+      "pdf_page": 77,
       "domain_page": 10
     },
     {
@@ -5267,7 +5294,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Bi-Directional Multi-Scale Graph Dataset Condensation via Information Bottleneck",
-      "pdf_page": 77,
+      "pdf_page": 78,
       "domain_page": 11
     },
     {
@@ -5296,7 +5323,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Bi-Directional Multi-Scale Graph Dataset Condensation via Information Bottleneck",
-      "pdf_page": 78,
+      "pdf_page": 79,
       "domain_page": 12
     },
     {
@@ -5325,8 +5352,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "REGNav: Room Expert Guided Image-Goal Navigation",
-      "pdf_page": 152,
-      "domain_page": 38
+      "pdf_page": 159,
+      "domain_page": 42
     },
     {
       "id": "104-02",
@@ -5354,8 +5381,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "REGNav: Room Expert Guided Image-Goal Navigation",
-      "pdf_page": 153,
-      "domain_page": 39
+      "pdf_page": 160,
+      "domain_page": 43
     },
     {
       "id": "105-01",
@@ -5383,7 +5410,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Knowledge Editing with Dynamic Knowledge Graphs for Multi-Hop Question Answering",
-      "pdf_page": 288,
+      "pdf_page": 301,
       "domain_page": 37
     },
     {
@@ -5412,7 +5439,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Knowledge Editing with Dynamic Knowledge Graphs for Multi-Hop Question Answering",
-      "pdf_page": 289,
+      "pdf_page": 302,
       "domain_page": 38
     },
     {
@@ -5510,7 +5537,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Beyond Safe Answers: A Benchmark for Evaluating True Risk Awareness in Large Reasoning Models",
-      "pdf_page": 311,
+      "pdf_page": 324,
       "domain_page": 60
     },
     {
@@ -5539,7 +5566,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "When Do Program-of-Thought Works for Reasoning?",
-      "pdf_page": 312,
+      "pdf_page": 325,
       "domain_page": 61
     },
     {
@@ -5569,7 +5596,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MedGNN: Capturing the Links Between Urban Characteristics and Medical Prescriptions",
-      "pdf_page": 94,
+      "pdf_page": 95,
       "domain_page": 28
     },
     {
@@ -5598,7 +5625,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Safeguarding Multimodal Knowledge Copyright in the RAG-as-a-Service Environment",
-      "pdf_page": 290,
+      "pdf_page": 303,
       "domain_page": 39
     },
     {
@@ -5627,7 +5654,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Safeguarding Multimodal Knowledge Copyright in the RAG-as-a-Service Environment",
-      "pdf_page": 291,
+      "pdf_page": 304,
       "domain_page": 40
     },
     {
@@ -5656,7 +5683,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Safeguarding Multimodal Knowledge Copyright in the RAG-as-a-Service Environment",
-      "pdf_page": 292,
+      "pdf_page": 305,
       "domain_page": 41
     },
     {
@@ -5694,8 +5721,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "TRACE: Grounding Time Series in Context for Multimodal Embedding and Retrieval",
-      "pdf_page": 35,
-      "domain_page": 35
+      "pdf_page": 36,
+      "domain_page": 36
     },
     {
       "id": "111-03",
@@ -5732,8 +5759,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "TRACE: Grounding Time Series in Context for Multimodal Embedding and Retrieval",
-      "pdf_page": 36,
-      "domain_page": 36
+      "pdf_page": 37,
+      "domain_page": 37
     },
     {
       "id": "112-02",
@@ -5770,7 +5797,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "AdaFGL: A New Paradigm for Federated Node Classification with Topology Heterogeneity",
-      "pdf_page": 68,
+      "pdf_page": 69,
       "domain_page": 2
     },
     {
@@ -5808,7 +5835,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "AdaFGL: A New Paradigm for Federated Node Classification with Topology Heterogeneity",
-      "pdf_page": 69,
+      "pdf_page": 70,
       "domain_page": 3
     },
     {
@@ -5837,7 +5864,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "ExpandR: Teaching Dense Retrievers Beyond Queries with LLM Guidance",
-      "pdf_page": 293,
+      "pdf_page": 306,
       "domain_page": 42
     },
     {
@@ -5864,7 +5891,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "RankCoT: Refining Knowledge for Retrieval-Augmented Generation through Ranking Chain-of-Thoughts",
-      "pdf_page": 294,
+      "pdf_page": 307,
       "domain_page": 43
     },
     {
@@ -5893,7 +5920,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MrM: Black-Box Membership Inference Attacks against Multimodal RAG Systems",
-      "pdf_page": 295,
+      "pdf_page": 308,
       "domain_page": 44
     },
     {
@@ -5931,7 +5958,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation",
-      "pdf_page": 296,
+      "pdf_page": 309,
       "domain_page": 45
     },
     {
@@ -5969,7 +5996,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation",
-      "pdf_page": 297,
+      "pdf_page": 310,
       "domain_page": 46
     },
     {
@@ -6007,8 +6034,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "GORACS: Group-level Optimal Transport-guided Coreset Selection for LLM-based Recommender Systems",
-      "pdf_page": 45,
-      "domain_page": 45
+      "pdf_page": 46,
+      "domain_page": 46
     },
     {
       "id": "118-01",
@@ -6036,7 +6063,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MMMR: Benchmarking Massive Multi-Modal Reasoning Tasks",
-      "pdf_page": 313,
+      "pdf_page": 326,
       "domain_page": 62
     },
     {
@@ -6065,7 +6092,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MMMR: Benchmarking Massive Multi-Modal Reasoning Tasks",
-      "pdf_page": 314,
+      "pdf_page": 327,
       "domain_page": 63
     },
     {
@@ -6094,7 +6121,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MMMR: Benchmarking Massive Multi-Modal Reasoning Tasks",
-      "pdf_page": 315,
+      "pdf_page": 328,
       "domain_page": 64
     },
     {
@@ -6123,7 +6150,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MMMR: Benchmarking Massive Multi-Modal Reasoning Tasks",
-      "pdf_page": 316,
+      "pdf_page": 329,
       "domain_page": 65
     },
     {
@@ -6150,7 +6177,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "ClueAnchor: Clue-Anchored Knowledge Reasoning Exploration and Optimization for Retrieval-Augmented Generation",
-      "pdf_page": 298,
+      "pdf_page": 311,
       "domain_page": 47
     },
     {
@@ -6179,7 +6206,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "ClueAnchor: Clue-Anchored Knowledge Reasoning Exploration and Optimization for Retrieval-Augmented Generation",
-      "pdf_page": 299,
+      "pdf_page": 312,
       "domain_page": 48
     },
     {
@@ -6209,8 +6236,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MASKSEARCH: A Universal Pre-Training Framework to Enhance Agentic Search Capability",
-      "pdf_page": 140,
-      "domain_page": 26
+      "pdf_page": 145,
+      "domain_page": 28
     },
     {
       "id": "121-01",
@@ -6238,7 +6265,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "LARGE LANGUAGE MODELS POST-TRAINING: SURVEYING TECHNIQUES FROM ALIGNMENT TO REASONING",
-      "pdf_page": 322,
+      "pdf_page": 335,
       "domain_page": 71
     },
     {
@@ -6267,7 +6294,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "LARGE LANGUAGE MODELS POST-TRAINING: SURVEYING TECHNIQUES FROM ALIGNMENT TO REASONING",
-      "pdf_page": 323,
+      "pdf_page": 336,
       "domain_page": 72
     },
     {
@@ -6296,7 +6323,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "LARGE LANGUAGE MODELS POST-TRAINING: SURVEYING TECHNIQUES FROM ALIGNMENT TO REASONING",
-      "pdf_page": 324,
+      "pdf_page": 337,
       "domain_page": 73
     },
     {
@@ -6325,7 +6352,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "LARGE LANGUAGE MODELS POST-TRAINING: SURVEYING TECHNIQUES FROM ALIGNMENT TO REASONING",
-      "pdf_page": 325,
+      "pdf_page": 338,
       "domain_page": 74
     },
     {
@@ -6354,7 +6381,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "LARGE LANGUAGE MODELS POST-TRAINING: SURVEYING TECHNIQUES FROM ALIGNMENT TO REASONING",
-      "pdf_page": 326,
+      "pdf_page": 339,
       "domain_page": 75
     },
     {
@@ -6383,7 +6410,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "LARGE LANGUAGE MODELS POST-TRAINING: SURVEYING TECHNIQUES FROM ALIGNMENT TO REASONING",
-      "pdf_page": 327,
+      "pdf_page": 340,
       "domain_page": 76
     },
     {
@@ -6412,7 +6439,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "LARGE LANGUAGE MODELS POST-TRAINING: SURVEYING TECHNIQUES FROM ALIGNMENT TO REASONING",
-      "pdf_page": 328,
+      "pdf_page": 341,
       "domain_page": 77
     },
     {
@@ -6441,7 +6468,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "LARGE LANGUAGE MODELS POST-TRAINING: SURVEYING TECHNIQUES FROM ALIGNMENT TO REASONING",
-      "pdf_page": 329,
+      "pdf_page": 342,
       "domain_page": 78
     },
     {
@@ -6470,7 +6497,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "LARGE LANGUAGE MODELS POST-TRAINING: SURVEYING TECHNIQUES FROM ALIGNMENT TO REASONING",
-      "pdf_page": 330,
+      "pdf_page": 343,
       "domain_page": 79
     },
     {
@@ -6499,7 +6526,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "LARGE LANGUAGE MODELS POST-TRAINING: SURVEYING TECHNIQUES FROM ALIGNMENT TO REASONING",
-      "pdf_page": 331,
+      "pdf_page": 344,
       "domain_page": 80
     },
     {
@@ -6528,7 +6555,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "UTCS: Effective Unsupervised Temporal Community Search with Pre-training of Temporal Dynamics and Subgraph Knowledge",
-      "pdf_page": 86,
+      "pdf_page": 87,
       "domain_page": 20
     },
     {
@@ -6558,8 +6585,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Continual Panoptic Perception: Towards Multi-modal Incremental Interpretation of Remote Sensing Images",
-      "pdf_page": 246,
-      "domain_page": 59
+      "pdf_page": 256,
+      "domain_page": 61
     },
     {
       "id": "123-02",
@@ -6587,8 +6614,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Continual Panoptic Perception: Towards Multi-modal Incremental Interpretation of Remote Sensing Images",
-      "pdf_page": 247,
-      "domain_page": 60
+      "pdf_page": 257,
+      "domain_page": 62
     },
     {
       "id": "123-03",
@@ -6616,8 +6643,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Continual Panoptic Perception: Towards Multi-modal Incremental Interpretation of Remote Sensing Images",
-      "pdf_page": 248,
-      "domain_page": 61
+      "pdf_page": 258,
+      "domain_page": 63
     },
     {
       "id": "124-01",
@@ -6645,8 +6672,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Large Language Model Agent: A Survey on Methodology, Applications and Challenges",
-      "pdf_page": 141,
-      "domain_page": 27
+      "pdf_page": 146,
+      "domain_page": 29
     },
     {
       "id": "124-02",
@@ -6674,8 +6701,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Large Language Model Agent: A Survey on Methodology, Applications and Challenges",
-      "pdf_page": 142,
-      "domain_page": 28
+      "pdf_page": 147,
+      "domain_page": 30
     },
     {
       "id": "124-03",
@@ -6703,8 +6730,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Large Language Model Agent: A Survey on Methodology, Applications and Challenges",
-      "pdf_page": 143,
-      "domain_page": 29
+      "pdf_page": 148,
+      "domain_page": 31
     },
     {
       "id": "125-01",
@@ -6733,8 +6760,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models",
-      "pdf_page": 144,
-      "domain_page": 30
+      "pdf_page": 149,
+      "domain_page": 32
     },
     {
       "id": "125-02",
@@ -6763,8 +6790,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models",
-      "pdf_page": 145,
-      "domain_page": 31
+      "pdf_page": 150,
+      "domain_page": 33
     },
     {
       "id": "125-03",
@@ -6793,8 +6820,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models",
-      "pdf_page": 146,
-      "domain_page": 32
+      "pdf_page": 151,
+      "domain_page": 34
     },
     {
       "id": "126-01",
@@ -6822,7 +6849,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "EFFICIENTLLM: EFFICIENCY IN LARGE LANGUAGE MODELS",
-      "pdf_page": 332,
+      "pdf_page": 345,
       "domain_page": 81
     },
     {
@@ -6849,7 +6876,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Learning More Effective Representations for Dense Retrieval through Deliberate Thinking Before Search",
-      "pdf_page": 300,
+      "pdf_page": 313,
       "domain_page": 49
     },
     {
@@ -6878,7 +6905,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Learning More Effective Representations for Dense Retrieval through Deliberate Thinking Before Search",
-      "pdf_page": 301,
+      "pdf_page": 314,
       "domain_page": 50
     },
     {
@@ -6907,8 +6934,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Vad-R1: Towards Video Anomaly Reasoning via Perception-to-Cognition Chain-of-Thought",
-      "pdf_page": 238,
-      "domain_page": 51
+      "pdf_page": 247,
+      "domain_page": 52
     },
     {
       "id": "128-02",
@@ -6937,8 +6964,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Vad-R1: Towards Video Anomaly Reasoning via Perception-to-Cognition Chain-of-Thought",
-      "pdf_page": 239,
-      "domain_page": 52
+      "pdf_page": 248,
+      "domain_page": 53
     },
     {
       "id": "128-03",
@@ -6967,8 +6994,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Vad-R1: Towards Video Anomaly Reasoning via Perception-to-Cognition Chain-of-Thought",
-      "pdf_page": 240,
-      "domain_page": 53
+      "pdf_page": 249,
+      "domain_page": 54
     },
     {
       "id": "128-04",
@@ -6996,8 +7023,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Vad-R1: Towards Video Anomaly Reasoning via Perception-to-Cognition Chain-of-Thought",
-      "pdf_page": 241,
-      "domain_page": 54
+      "pdf_page": 250,
+      "domain_page": 55
     },
     {
       "id": "129-01",
@@ -7026,8 +7053,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Protein Large Language Models: A Comprehensive Survey",
-      "pdf_page": 108,
-      "domain_page": 14
+      "pdf_page": 111,
+      "domain_page": 16
     },
     {
       "id": "129-02",
@@ -7056,8 +7083,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Protein Large Language Models: A Comprehensive Survey",
-      "pdf_page": 109,
-      "domain_page": 15
+      "pdf_page": 112,
+      "domain_page": 17
     },
     {
       "id": "130-01",
@@ -7085,8 +7112,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "NovelSeek: When Agent Becomes the Scientist – Building Closed-Loop System from Hypothesis to Verification",
-      "pdf_page": 147,
-      "domain_page": 33
+      "pdf_page": 152,
+      "domain_page": 35
     },
     {
       "id": "130-02",
@@ -7115,8 +7142,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "NovelSeek: When Agent Becomes the Scientist – Building Closed-Loop System from Hypothesis to Verification",
-      "pdf_page": 148,
-      "domain_page": 34
+      "pdf_page": 153,
+      "domain_page": 36
     },
     {
       "id": "131-01",
@@ -7144,7 +7171,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "From System 1 to System 2: A Survey of Reasoning Large Language Models",
-      "pdf_page": 317,
+      "pdf_page": 330,
       "domain_page": 66
     },
     {
@@ -7173,7 +7200,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "From System 1 to System 2: A Survey of Reasoning Large Language Models",
-      "pdf_page": 318,
+      "pdf_page": 331,
       "domain_page": 67
     },
     {
@@ -7202,7 +7229,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "From System 1 to System 2: A Survey of Reasoning Large Language Models",
-      "pdf_page": 319,
+      "pdf_page": 332,
       "domain_page": 68
     },
     {
@@ -7232,7 +7259,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Rethinking Graph Structure Learning in The Era of LLMs",
-      "pdf_page": 80,
+      "pdf_page": 81,
       "domain_page": 14
     },
     {
@@ -7262,7 +7289,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Rethinking Graph Structure Learning in The Era of LLMs",
-      "pdf_page": 81,
+      "pdf_page": 82,
       "domain_page": 15
     },
     {
@@ -7292,7 +7319,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Rethinking Graph Structure Learning in The Era of LLMs",
-      "pdf_page": 82,
+      "pdf_page": 83,
       "domain_page": 16
     },
     {
@@ -7321,7 +7348,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "EULER: Enhancing the Reasoning Ability of Large Language Models through Error-Induced Learning",
-      "pdf_page": 320,
+      "pdf_page": 333,
       "domain_page": 69
     },
     {
@@ -7350,7 +7377,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "EULER: Enhancing the Reasoning Ability of Large Language Models through Error-Induced Learning",
-      "pdf_page": 321,
+      "pdf_page": 334,
       "domain_page": 70
     },
     {
@@ -7380,7 +7407,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Agent-Pro: Learning to Evolve via Policy-Level Reflection and Optimization",
-      "pdf_page": 124,
+      "pdf_page": 127,
       "domain_page": 10
     },
     {
@@ -7410,7 +7437,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Agent-Pro: Learning to Evolve via Policy-Level Reflection and Optimization",
-      "pdf_page": 125,
+      "pdf_page": 128,
       "domain_page": 11
     },
     {
@@ -7440,8 +7467,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "BAR: A Backward Reasoning based Agent for Complex Minecraft Tasks",
-      "pdf_page": 154,
-      "domain_page": 40
+      "pdf_page": 161,
+      "domain_page": 44
     },
     {
       "id": "135-02",
@@ -7470,8 +7497,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "BAR: A Backward Reasoning based Agent for Complex Minecraft Tasks",
-      "pdf_page": 155,
-      "domain_page": 41
+      "pdf_page": 162,
+      "domain_page": 45
     },
     {
       "id": "135-03",
@@ -7499,8 +7526,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "BAR: A Backward Reasoning based Agent for Complex Minecraft Tasks",
-      "pdf_page": 156,
-      "domain_page": 42
+      "pdf_page": 163,
+      "domain_page": 46
     },
     {
       "id": "136-01",
@@ -7526,8 +7553,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Enhancing New-item Fairness in Dynamic Recommender Systems",
-      "pdf_page": 46,
-      "domain_page": 46
+      "pdf_page": 47,
+      "domain_page": 47
     },
     {
       "id": "136-02",
@@ -7553,8 +7580,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Enhancing New-item Fairness in Dynamic Recommender Systems",
-      "pdf_page": 47,
-      "domain_page": 47
+      "pdf_page": 48,
+      "domain_page": 48
     },
     {
       "id": "137-01",
@@ -7582,8 +7609,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Unleash The Power of Pre-Trained Language Models for Irregularly Sampled Time Series",
-      "pdf_page": 37,
-      "domain_page": 37
+      "pdf_page": 38,
+      "domain_page": 38
     },
     {
       "id": "138-01",
@@ -7612,7 +7639,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Multi-Temporal Relationship Inference in Urban Areas",
-      "pdf_page": 87,
+      "pdf_page": 88,
       "domain_page": 21
     },
     {
@@ -7642,7 +7669,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Multi-Temporal Relationship Inference in Urban Areas",
-      "pdf_page": 88,
+      "pdf_page": 89,
       "domain_page": 22
     },
     {
@@ -7672,7 +7699,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Multi-Temporal Relationship Inference in Urban Areas",
-      "pdf_page": 89,
+      "pdf_page": 90,
       "domain_page": 23
     },
     {
@@ -7701,7 +7728,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Irregular Multivariate Time Series Forecasting: A Transformable Patching Graph Neural Networks Approach",
-      "pdf_page": 84,
+      "pdf_page": 85,
       "domain_page": 18
     },
     {
@@ -7728,8 +7755,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "ConsRec: Denoising Sequential Recommendation through User-Consistent Preference Modeling",
-      "pdf_page": 48,
-      "domain_page": 48
+      "pdf_page": 49,
+      "domain_page": 49
     },
     {
       "id": "140-02",
@@ -7755,8 +7782,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "ConsRec: Denoising Sequential Recommendation through User-Consistent Preference Modeling",
-      "pdf_page": 49,
-      "domain_page": 49
+      "pdf_page": 50,
+      "domain_page": 50
     },
     {
       "id": "141-01",
@@ -7784,7 +7811,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Enhancing the Patent Matching Capability of Large Language Models via Memory Graph",
-      "pdf_page": 302,
+      "pdf_page": 315,
       "domain_page": 51
     },
     {
@@ -7813,7 +7840,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Enhancing the Patent Matching Capability of Large Language Models via Memory Graph",
-      "pdf_page": 303,
+      "pdf_page": 316,
       "domain_page": 52
     },
     {
@@ -7843,7 +7870,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Contextual Master-Slave Framework on Urban Region Graph for Urban Village Detection",
-      "pdf_page": 90,
+      "pdf_page": 91,
       "domain_page": 24
     },
     {
@@ -7873,7 +7900,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Contextual Master-Slave Framework on Urban Region Graph for Urban Village Detection",
-      "pdf_page": 91,
+      "pdf_page": 92,
       "domain_page": 25
     },
     {
@@ -7900,8 +7927,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "STAR-Rec: Making Peace with Length Variance and Pattern Diversity in Sequential Recommendation",
-      "pdf_page": 50,
-      "domain_page": 50
+      "pdf_page": 51,
+      "domain_page": 51
     },
     {
       "id": "143-02",
@@ -7927,8 +7954,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "STAR-Rec: Making Peace with Length Variance and Pattern Diversity in Sequential Recommendation",
-      "pdf_page": 51,
-      "domain_page": 51
+      "pdf_page": 52,
+      "domain_page": 52
     },
     {
       "id": "144-01",
@@ -7956,7 +7983,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Self-Critique Guided Iterative Reasoning for Multi-hop Question Answering",
-      "pdf_page": 304,
+      "pdf_page": 317,
       "domain_page": 53
     },
     {
@@ -7985,7 +8012,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Self-Critique Guided Iterative Reasoning for Multi-hop Question Answering",
-      "pdf_page": 305,
+      "pdf_page": 318,
       "domain_page": 54
     },
     {
@@ -8014,7 +8041,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Reverse Preference Optimization for Complex Instruction Following",
-      "pdf_page": 333,
+      "pdf_page": 346,
       "domain_page": 82
     },
     {
@@ -8043,7 +8070,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Reverse Preference Optimization for Complex Instruction Following",
-      "pdf_page": 334,
+      "pdf_page": 347,
       "domain_page": 83
     },
     {
@@ -8072,7 +8099,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Adaptive Detoxification: Safeguarding General Capabilities of LLMs through Toxicity-Aware Knowledge Editing",
-      "pdf_page": 335,
+      "pdf_page": 348,
       "domain_page": 84
     },
     {
@@ -8102,8 +8129,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction",
-      "pdf_page": 112,
-      "domain_page": 18
+      "pdf_page": 115,
+      "domain_page": 20
     },
     {
       "id": "147-02",
@@ -8132,8 +8159,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction",
-      "pdf_page": 113,
-      "domain_page": 19
+      "pdf_page": 116,
+      "domain_page": 21
     },
     {
       "id": "147-04",
@@ -8162,8 +8189,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction",
-      "pdf_page": 114,
-      "domain_page": 20
+      "pdf_page": 117,
+      "domain_page": 22
     },
     {
       "id": "148-01",
@@ -8191,7 +8218,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "ClaimPKG: Enhancing Claim Verification via Pseudo-Subgraph Generation with Lightweight Specialized LLM",
-      "pdf_page": 306,
+      "pdf_page": 319,
       "domain_page": 55
     },
     {
@@ -8220,7 +8247,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "ClaimPKG: Enhancing Claim Verification via Pseudo-Subgraph Generation with Lightweight Specialized LLM",
-      "pdf_page": 307,
+      "pdf_page": 320,
       "domain_page": 56
     },
     {
@@ -8250,7 +8277,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "GraphGPT: Graph Instruction Tuning for Large Language Models",
-      "pdf_page": 83,
+      "pdf_page": 84,
       "domain_page": 17
     },
     {
@@ -8279,7 +8306,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Towards Multi-Agent Reasoning Systems for Collaborative Expertise Delegation: An Exploratory Design Study",
-      "pdf_page": 136,
+      "pdf_page": 139,
       "domain_page": 22
     },
     {
@@ -8308,7 +8335,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Towards Multi-Agent Reasoning Systems for Collaborative Expertise Delegation: An Exploratory Design Study",
-      "pdf_page": 137,
+      "pdf_page": 140,
       "domain_page": 23
     },
     {
@@ -8338,7 +8365,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning",
-      "pdf_page": 126,
+      "pdf_page": 129,
       "domain_page": 12
     },
     {
@@ -8367,7 +8394,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning",
-      "pdf_page": 127,
+      "pdf_page": 130,
       "domain_page": 13
     },
     {
@@ -8396,8 +8423,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation",
-      "pdf_page": 54,
-      "domain_page": 54
+      "pdf_page": 55,
+      "domain_page": 55
     },
     {
       "id": "153-02",
@@ -8425,8 +8452,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation",
-      "pdf_page": 55,
-      "domain_page": 55
+      "pdf_page": 56,
+      "domain_page": 56
     },
     {
       "id": "153-03",
@@ -8454,8 +8481,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation",
-      "pdf_page": 56,
-      "domain_page": 56
+      "pdf_page": 57,
+      "domain_page": 57
     },
     {
       "id": "153-04",
@@ -8483,8 +8510,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation",
-      "pdf_page": 57,
-      "domain_page": 57
+      "pdf_page": 58,
+      "domain_page": 58
     },
     {
       "id": "156-02",
@@ -8512,8 +8539,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Microbiome–metabolome dynamics associated with impaired glucose control and responses to lifestyle changes",
-      "pdf_page": 110,
-      "domain_page": 16
+      "pdf_page": 113,
+      "domain_page": 18
     },
     {
       "id": "157-01",
@@ -8538,8 +8565,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 58,
-      "domain_page": 58
+      "pdf_page": 59,
+      "domain_page": 59
     },
     {
       "id": "157-04",
@@ -8564,8 +8591,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 59,
-      "domain_page": 59
+      "pdf_page": 60,
+      "domain_page": 60
     },
     {
       "id": "157-05",
@@ -8590,8 +8617,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 60,
-      "domain_page": 60
+      "pdf_page": 61,
+      "domain_page": 61
     },
     {
       "id": "157-06",
@@ -8616,8 +8643,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 61,
-      "domain_page": 61
+      "pdf_page": 62,
+      "domain_page": 62
     },
     {
       "id": "157-07",
@@ -8642,8 +8669,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 62,
-      "domain_page": 62
+      "pdf_page": 63,
+      "domain_page": 63
     },
     {
       "id": "157-10",
@@ -8668,8 +8695,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 63,
-      "domain_page": 63
+      "pdf_page": 64,
+      "domain_page": 64
     },
     {
       "id": "157-13",
@@ -8694,8 +8721,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 64,
-      "domain_page": 64
+      "pdf_page": 65,
+      "domain_page": 65
     },
     {
       "id": "157-14",
@@ -8720,8 +8747,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 65,
-      "domain_page": 65
+      "pdf_page": 66,
+      "domain_page": 66
     },
     {
       "id": "157-17",
@@ -8746,8 +8773,8 @@
       "subtopic": "通用参考 · 张量与概率图模型",
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
-      "pdf_page": 66,
-      "domain_page": 66
+      "pdf_page": 67,
+      "domain_page": 67
     },
     {
       "id": "158-01",
@@ -8775,7 +8802,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Towards Explainable Temporal Reasoning in Large Language Models: A Structure-Aware Generative Framework",
-      "pdf_page": 308,
+      "pdf_page": 321,
       "domain_page": 57
     },
     {
@@ -8804,7 +8831,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Towards Explainable Temporal Reasoning in Large Language Models: A Structure-Aware Generative Framework",
-      "pdf_page": 309,
+      "pdf_page": 322,
       "domain_page": 58
     },
     {
@@ -8834,7 +8861,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Towards Explainable Temporal Reasoning in Large Language Models: A Structure-Aware Generative Framework",
-      "pdf_page": 310,
+      "pdf_page": 323,
       "domain_page": 59
     },
     {
@@ -8863,7 +8890,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Graph Meta Network for Multi-Behavior Recommendation",
-      "pdf_page": 93,
+      "pdf_page": 94,
       "domain_page": 27
     },
     {
@@ -8892,7 +8919,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "GCAL: Adapting Graph Models to Evolving Domain Shifts",
-      "pdf_page": 70,
+      "pdf_page": 71,
       "domain_page": 4
     },
     {
@@ -8921,7 +8948,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "GCAL: Adapting Graph Models to Evolving Domain Shifts",
-      "pdf_page": 71,
+      "pdf_page": 72,
       "domain_page": 5
     },
     {
@@ -8951,8 +8978,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CheatAgent: Attacking LLM-Empowered Recommender Systems via LLM Agent",
-      "pdf_page": 162,
-      "domain_page": 48
+      "pdf_page": 170,
+      "domain_page": 53
     },
     {
       "id": "161-02",
@@ -8981,8 +9008,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "CheatAgent: Attacking LLM-Empowered Recommender Systems via LLM Agent",
-      "pdf_page": 163,
-      "domain_page": 49
+      "pdf_page": 171,
+      "domain_page": 54
     },
     {
       "id": "162-01",
@@ -9097,8 +9124,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "pdf_page": 164,
-      "domain_page": 50
+      "pdf_page": 172,
+      "domain_page": 55
     },
     {
       "id": "164-02",
@@ -9126,8 +9153,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "pdf_page": 165,
-      "domain_page": 51
+      "pdf_page": 173,
+      "domain_page": 56
     },
     {
       "id": "164-03",
@@ -9155,8 +9182,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "pdf_page": 166,
-      "domain_page": 52
+      "pdf_page": 174,
+      "domain_page": 57
     },
     {
       "id": "164-05",
@@ -9184,7 +9211,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "pdf_page": 336,
+      "pdf_page": 349,
       "domain_page": 85
     },
     {
@@ -9213,7 +9240,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "pdf_page": 337,
+      "pdf_page": 350,
       "domain_page": 86
     },
     {
@@ -9242,7 +9269,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "pdf_page": 338,
+      "pdf_page": 351,
       "domain_page": 87
     },
     {
@@ -9271,8 +9298,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
-      "pdf_page": 167,
-      "domain_page": 53
+      "pdf_page": 175,
+      "domain_page": 58
     },
     {
       "id": "165-01",
@@ -9301,8 +9328,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MambaMIM: Pre-training Mamba with State Space Token Interpolation and its Application to Medical Image Segmentation",
-      "pdf_page": 249,
-      "domain_page": 62
+      "pdf_page": 259,
+      "domain_page": 64
     },
     {
       "id": "165-02",
@@ -9331,8 +9358,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MambaMIM: Pre-training Mamba with State Space Token Interpolation and its Application to Medical Image Segmentation",
-      "pdf_page": 250,
-      "domain_page": 63
+      "pdf_page": 260,
+      "domain_page": 65
     },
     {
       "id": "165-03",
@@ -9361,8 +9388,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "MambaMIM: Pre-training Mamba with State Space Token Interpolation and its Application to Medical Image Segmentation",
-      "pdf_page": 251,
-      "domain_page": 64
+      "pdf_page": 261,
+      "domain_page": 66
     },
     {
       "id": "166-01",
@@ -9390,7 +9417,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Unsupervised Graph Clustering with Deep Structural Entropy",
-      "pdf_page": 74,
+      "pdf_page": 75,
       "domain_page": 8
     },
     {
@@ -9419,7 +9446,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Unsupervised Graph Clustering with Deep Structural Entropy",
-      "pdf_page": 75,
+      "pdf_page": 76,
       "domain_page": 9
     },
     {
@@ -9449,7 +9476,7 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Automated Spatio-Temporal Graph Contrastive Learning",
-      "pdf_page": 92,
+      "pdf_page": 93,
       "domain_page": 26
     },
     {
@@ -9479,8 +9506,8 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Multi-Modal Self-Supervised Learning for Recommendation",
-      "pdf_page": 52,
-      "domain_page": 52
+      "pdf_page": 53,
+      "domain_page": 53
     },
     {
       "id": "168-01",
@@ -9508,69 +9535,438 @@
       "collected_on": "2026-12-19",
       "batch": "leon-remaining",
       "paper_title": "Neurophysiologically Realistic Environment for Comparing Adaptive Deep Brain Stimulation Algorithms in Parkinson Disease",
-      "pdf_page": 111,
-      "domain_page": 17
+      "pdf_page": 114,
+      "domain_page": 19
+    },
+    {
+      "id": "169-01",
+      "kind": "图文",
+      "topic": "上下双分支、低秩估计与混合专家路由、原型融合",
+      "title": "Dual-E 持续学习中的全局与局部漂移估计",
+      "file": "figures/collections/169-01.png",
+      "sources": [
+        {
+          "note": 169,
+          "url": "https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28",
+          "page": 1,
+          "author": "麦旋风cw5",
+          "profile": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51",
+          "note_title": "🔥顶会顶刊论文模型图，真的太会画了"
+        }
+      ],
+      "domain": "ML",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "迁移、校准与因果干预",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 1364,
+      "height": 584,
+      "pdf_page": 15,
+      "domain_page": 15
+    },
+    {
+      "id": "169-02",
+      "kind": "图文",
+      "topic": "训练与推理分区、跨任务时间轴、局部放大",
+      "title": "增量目标检测的动态任务分组与适配器合并",
+      "file": "figures/collections/169-02.png",
+      "sources": [
+        {
+          "note": 169,
+          "url": "https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28",
+          "page": 2,
+          "author": "麦旋风cw5",
+          "profile": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51",
+          "note_title": "🔥顶会顶刊论文模型图，真的太会画了"
+        }
+      ],
+      "domain": "CV",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "目标检测、分割与增量学习",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 1758,
+      "height": 848,
+      "pdf_page": 262,
+      "domain_page": 67
+    },
+    {
+      "id": "169-04",
+      "kind": "图文",
+      "topic": "两阶段聚合、锚帧对齐、局部放大",
+      "title": "帧内与帧间最优传输的视频词元压缩",
+      "file": "figures/collections/169-04.png",
+      "sources": [
+        {
+          "note": 169,
+          "url": "https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28",
+          "page": 4,
+          "author": "麦旋风cw5",
+          "profile": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51",
+          "note_title": "🔥顶会顶刊论文模型图，真的太会画了"
+        }
+      ],
+      "domain": "CV",
+      "related_domains": [
+        "AI",
+        "ML"
+      ],
+      "subtopic": "视频理解与跨模态检索",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "source_note": "原图左上视频帧处带有“AI识图”浮标。",
+      "width": 1830,
+      "height": 820,
+      "pdf_page": 251,
+      "domain_page": 56
+    },
+    {
+      "id": "169-05",
+      "kind": "图文",
+      "topic": "对称双分支、跨模态交互、上下文检索与融合",
+      "title": "文本引导的 RGB 与热红外双路目标跟踪",
+      "file": "figures/collections/169-05.png",
+      "sources": [
+        {
+          "note": 169,
+          "url": "https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28",
+          "page": 5,
+          "author": "麦旋风cw5",
+          "profile": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51",
+          "note_title": "🔥顶会顶刊论文模型图，真的太会画了"
+        }
+      ],
+      "domain": "CV",
+      "related_domains": [
+        "AI"
+      ],
+      "subtopic": "目标检测、分割与增量学习",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 1832,
+      "height": 814,
+      "pdf_page": 263,
+      "domain_page": 68
+    },
+    {
+      "id": "169-08",
+      "kind": "图文",
+      "topic": "视觉推理、概率重加权、反馈循环、证据池",
+      "title": "视觉问答中的置信度判断与证据累积",
+      "file": "figures/collections/169-08.png",
+      "sources": [
+        {
+          "note": 169,
+          "url": "https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28",
+          "page": 8,
+          "author": "麦旋风cw5",
+          "profile": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51",
+          "note_title": "🔥顶会顶刊论文模型图，真的太会画了"
+        }
+      ],
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "多模态推理与奖励建模",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 1994,
+      "height": 636,
+      "pdf_page": 97,
+      "domain_page": 2
+    },
+    {
+      "id": "169-09",
+      "kind": "图文",
+      "topic": "指令微调与强化学习对照、可验证奖励、多任务应用",
+      "title": "Visual-RFT 视觉强化微调与少样本识别",
+      "file": "figures/collections/169-09.png",
+      "sources": [
+        {
+          "note": 169,
+          "url": "https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28",
+          "page": 9,
+          "author": "麦旋风cw5",
+          "profile": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51",
+          "note_title": "🔥顶会顶刊论文模型图，真的太会画了"
+        }
+      ],
+      "domain": "CV",
+      "related_domains": [
+        "ML",
+        "AI"
+      ],
+      "subtopic": "目标检测、分割与增量学习",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 1354,
+      "height": 846,
+      "pdf_page": 264,
+      "domain_page": 69
+    },
+    {
+      "id": "169-10",
+      "kind": "图文",
+      "topic": "三种机制对照、连续视觉词元与离散文本词元",
+      "title": "CoVT 文本推理、工具调用与视觉思维链对比",
+      "file": "figures/collections/169-10.png",
+      "sources": [
+        {
+          "note": 169,
+          "url": "https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28",
+          "page": 10,
+          "author": "麦旋风cw5",
+          "profile": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51",
+          "note_title": "🔥顶会顶刊论文模型图，真的太会画了"
+        }
+      ],
+      "domain": "AI",
+      "related_domains": [
+        "CV",
+        "NLP"
+      ],
+      "subtopic": "多模态推理与奖励建模",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 1368,
+      "height": 490,
+      "pdf_page": 98,
+      "domain_page": 3
+    },
+    {
+      "id": "169-11",
+      "kind": "图文",
+      "topic": "双系统、候选筛选、相似度打分与重排序",
+      "title": "SCAN 不确定性引导的细粒度视觉识别",
+      "file": "figures/collections/169-11.png",
+      "sources": [
+        {
+          "note": 169,
+          "url": "https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28",
+          "page": 11,
+          "author": "麦旋风cw5",
+          "profile": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51",
+          "note_title": "🔥顶会顶刊论文模型图，真的太会画了"
+        }
+      ],
+      "domain": "CV",
+      "related_domains": [
+        "AI"
+      ],
+      "subtopic": "视觉感知与三维场景",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 1352,
+      "height": 680,
+      "pdf_page": 206,
+      "domain_page": 11
+    },
+    {
+      "id": "170-01",
+      "kind": "图文",
+      "topic": "界面操作、多智能体角色分工、反思记忆、工具调用与反馈循环",
+      "title": "OS-Symphony 桌面操作调度与循环检测",
+      "file": "figures/collections/170-01.png",
+      "sources": [
+        {
+          "note": 170,
+          "url": "https://www.xiaohongshu.com/explore/6b24eed1000000002903d76a",
+          "page": 1,
+          "author": "小林博士ai前沿分享",
+          "profile": "https://www.xiaohongshu.com/user/profile/693e0189000000000300d17b",
+          "note_title": "分享一些agent顶会论文的框架图"
+        }
+      ],
+      "domain": "Agent",
+      "related_domains": [
+        "AI"
+      ],
+      "subtopic": "工具调用、检索与科研工作流",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 2221,
+      "height": 1080,
+      "pdf_page": 154,
+      "domain_page": 37
+    },
+    {
+      "id": "170-02",
+      "kind": "图文",
+      "topic": "多路并行、视频问答、冲突检测、打分筛选与反馈重采样",
+      "title": "A4VL 多智能体视频采样与多轮互评",
+      "file": "figures/collections/170-02.png",
+      "sources": [
+        {
+          "note": 170,
+          "url": "https://www.xiaohongshu.com/explore/6b24eed1000000002903d76a",
+          "page": 2,
+          "author": "小林博士ai前沿分享",
+          "profile": "https://www.xiaohongshu.com/user/profile/693e0189000000000300d17b",
+          "note_title": "分享一些agent顶会论文的框架图"
+        }
+      ],
+      "domain": "Agent",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "多智能体协作与记忆",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 1713,
+      "height": 1080,
+      "pdf_page": 141,
+      "domain_page": 24
+    },
+    {
+      "id": "170-03",
+      "kind": "图文",
+      "topic": "多智能体、三维场景编辑、分阶段布局、约束检查与反馈",
+      "title": "VULCAN 三维场景布局的规划、执行与评估",
+      "file": "figures/collections/170-03.png",
+      "sources": [
+        {
+          "note": 170,
+          "url": "https://www.xiaohongshu.com/explore/6b24eed1000000002903d76a",
+          "page": 3,
+          "author": "小林博士ai前沿分享",
+          "profile": "https://www.xiaohongshu.com/user/profile/693e0189000000000300d17b",
+          "note_title": "分享一些agent顶会论文的框架图"
+        }
+      ],
+      "domain": "Agent",
+      "related_domains": [
+        "CV"
+      ],
+      "subtopic": "具身执行与领域决策",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 1819,
+      "height": 1080,
+      "pdf_page": 164,
+      "domain_page": 47
+    },
+    {
+      "id": "170-04",
+      "kind": "图文",
+      "topic": "双智能体、对称分区、共享记忆与分节写作",
+      "title": "WebWeaver 证据检索、提纲迭代与报告撰写",
+      "file": "figures/collections/170-04.png",
+      "sources": [
+        {
+          "note": 170,
+          "url": "https://www.xiaohongshu.com/explore/6b24eed1000000002903d76a",
+          "page": 4,
+          "author": "小林博士ai前沿分享",
+          "profile": "https://www.xiaohongshu.com/user/profile/693e0189000000000300d17b",
+          "note_title": "分享一些agent顶会论文的框架图"
+        }
+      ],
+      "domain": "Agent",
+      "related_domains": [
+        "NLP"
+      ],
+      "subtopic": "工具调用、检索与科研工作流",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 1943,
+      "height": 1080,
+      "pdf_page": 155,
+      "domain_page": 38
+    },
+    {
+      "id": "170-05",
+      "kind": "图文",
+      "topic": "智能体记忆、正向规划与反向反馈循环、工具测试与自我修正",
+      "title": "Mem2Evolve 经验与工具双记忆的协同演化",
+      "file": "figures/collections/170-05.png",
+      "sources": [
+        {
+          "note": 170,
+          "url": "https://www.xiaohongshu.com/explore/6b24eed1000000002903d76a",
+          "page": 5,
+          "author": "小林博士ai前沿分享",
+          "profile": "https://www.xiaohongshu.com/user/profile/693e0189000000000300d17b",
+          "note_title": "分享一些agent顶会论文的框架图"
+        }
+      ],
+      "domain": "Agent",
+      "related_domains": [
+        "ML"
+      ],
+      "subtopic": "多智能体协作与记忆",
+      "collected_on": "2026-12-22",
+      "batch": "model-and-agent-figures",
+      "width": 2291,
+      "height": 1080,
+      "pdf_page": 142,
+      "domain_page": 25
     }
   ],
   "domains": {
     "ML": {
       "name": "机器学习",
       "description": "模型压缩、时序分析、推荐系统、迁移与蒸馏",
-      "count": 66,
+      "count": 67,
       "pdf": "domains/ML/PaperFigure-ML.pdf",
       "first_page": 1,
-      "last_page": 66
+      "last_page": 67
     },
     "GNN": {
       "name": "图神经网络",
       "description": "节点分类、图聚类、图凝缩、时空图与图语言模型",
       "pdf": "domains/GNN/PaperFigure-GNN.pdf",
       "count": 28,
-      "first_page": 67,
-      "last_page": 94
+      "first_page": 68,
+      "last_page": 95
     },
     "AI": {
       "name": "智能系统与科学应用",
       "description": "多模态推理、智能搜索、科学研究与工程设计",
-      "count": 20,
+      "count": 22,
       "pdf": "domains/AI/PaperFigure-AI.pdf",
-      "first_page": 95,
-      "last_page": 114
+      "first_page": 96,
+      "last_page": 117
     },
     "Agent": {
       "name": "智能体",
       "description": "轨迹蒸馏、多智能体协作、工具调用、具身执行与安全评测",
-      "count": 53,
+      "count": 58,
       "pdf": "domains/Agent/PaperFigure-Agent.pdf",
-      "first_page": 115,
-      "last_page": 167
+      "first_page": 118,
+      "last_page": 175
     },
     "VLA": {
       "name": "视觉语言动作模型",
       "description": "机器人策略、动作生成与相关动作预判",
       "pdf": "domains/VLA/PaperFigure-VLA.pdf",
       "count": 20,
-      "first_page": 168,
-      "last_page": 187
+      "first_page": 176,
+      "last_page": 195
     },
     "CV": {
       "name": "计算机视觉",
       "description": "视频理解、三维场景、目标检测与分割",
-      "count": 64,
+      "count": 69,
       "pdf": "domains/CV/PaperFigure-CV.pdf",
-      "first_page": 188,
-      "last_page": 251
+      "first_page": 196,
+      "last_page": 264
     },
     "NLP": {
       "name": "自然语言处理",
       "description": "检索增强生成、知识推理、语言模型后训练与对齐",
       "count": 87,
       "pdf": "domains/NLP/PaperFigure-NLP.pdf",
-      "first_page": 252,
-      "last_page": 338
+      "first_page": 265,
+      "last_page": 351
     }
   },
-  "updated_on": "2026-12-20",
+  "updated_on": "2026-12-22",
   "profiles": [
     {
       "name": "爱科研的堂堂",
@@ -9587,6 +9983,14 @@
     {
       "name": "xxxxx",
       "url": "https://www.xiaohongshu.com/user/profile/63101f8a000000001200f621"
+    },
+    {
+      "name": "麦旋风cw5",
+      "url": "https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51"
+    },
+    {
+      "name": "小林博士ai前沿分享",
+      "url": "https://www.xiaohongshu.com/user/profile/693e0189000000000300d17b"
     }
   ]
 }

@@ -205,26 +205,64 @@
 
 | 原页 | 图号 | 图名 | 分册 | 分册页 | 总册页 |
 | ---: | --- | --- | --- | ---: | ---: |
-| 1 | 66-01 | [教师介入、轨迹回溯与分歧点优势重估](figures/collections/66-01.png) | [Agent](domains/Agent/README.md) | 1 | 115 |
-| 2 | 66-02 | [MedEVM 逐轮证据下的等待与诊断决策](figures/collections/66-02.png) | [Agent](domains/Agent/README.md) | 35 | 149 |
-| 3 | 66-03 | [长程任务的规划难度与决策步数缩减](figures/collections/66-03.png) | [Agent](domains/Agent/README.md) | 2 | 116 |
-| 4 | 66-04 | [SEED 回顾式技能标注与在线自蒸馏](figures/collections/66-04.png) | [Agent](domains/Agent/README.md) | 3 | 117 |
-| 5 | 66-05 | [真实交互轨迹采集与智能体防护模型训练](figures/collections/66-05.png) | [Agent](domains/Agent/README.md) | 44 | 158 |
-| 6 | 66-06 | [EvoBreak 智能体经验记忆的风险评估框架](figures/collections/66-06.png) | [Agent](domains/Agent/README.md) | 45 | 159 |
-| 7 | 66-07 | [多种教师解题视角与学生分布对齐](figures/collections/66-07.png) | [ML](domains/ML/README.md) | 53 | 53 |
-| 8 | 66-08 | [分子优化智能体的多轮采样与轨迹奖励](figures/collections/66-08.png) | [Agent](domains/Agent/README.md) | 36 | 150 |
-| 9 | 66-09 | [FaGeL 从织物传感到家居控制与反馈](figures/collections/66-09.png) | [Agent](domains/Agent/README.md) | 37 | 151 |
+| 1 | 66-01 | [教师介入、轨迹回溯与分歧点优势重估](figures/collections/66-01.png) | [Agent](domains/Agent/README.md) | 1 | 118 |
+| 2 | 66-02 | [MedEVM 逐轮证据下的等待与诊断决策](figures/collections/66-02.png) | [Agent](domains/Agent/README.md) | 39 | 156 |
+| 3 | 66-03 | [长程任务的规划难度与决策步数缩减](figures/collections/66-03.png) | [Agent](domains/Agent/README.md) | 2 | 119 |
+| 4 | 66-04 | [SEED 回顾式技能标注与在线自蒸馏](figures/collections/66-04.png) | [Agent](domains/Agent/README.md) | 3 | 120 |
+| 5 | 66-05 | [真实交互轨迹采集与智能体防护模型训练](figures/collections/66-05.png) | [Agent](domains/Agent/README.md) | 49 | 166 |
+| 6 | 66-06 | [EvoBreak 智能体经验记忆的风险评估框架](figures/collections/66-06.png) | [Agent](domains/Agent/README.md) | 50 | 167 |
+| 7 | 66-07 | [多种教师解题视角与学生分布对齐](figures/collections/66-07.png) | [ML](domains/ML/README.md) | 54 | 54 |
+| 8 | 66-08 | [分子优化智能体的多轮采样与轨迹奖励](figures/collections/66-08.png) | [Agent](domains/Agent/README.md) | 40 | 157 |
+| 9 | 66-09 | [FaGeL 从织物传感到家居控制与反馈](figures/collections/66-09.png) | [Agent](domains/Agent/README.md) | 41 | 158 |
 
 ### [顶会主图审美积累 2](https://www.xiaohongshu.com/explore/6ae82954000000002701737b)
 
 | 原页 | 图号 | 图名 | 分册 | 分册页 | 总册页 |
 | ---: | --- | --- | --- | ---: | ---: |
-| 1 | 67-01 | [智能体关键步骤分析与选择性自蒸馏](figures/collections/67-01.png) | [Agent](domains/Agent/README.md) | 4 | 118 |
-| 2 | 67-02 | [轨迹错误诊断与逐步强化学习](figures/collections/67-02.png) | [Agent](domains/Agent/README.md) | 5 | 119 |
-| 3 | 67-03 | [智能体安全规则演化与策略联合优化](figures/collections/67-03.png) | [Agent](domains/Agent/README.md) | 46 | 160 |
-| 4 | 67-04 | [多视角教师监督与半马尔可夫分层信用分配](figures/collections/67-04.png) | [Agent](domains/Agent/README.md) | 6 | 120 |
-| 5 | 67-05 | [PCSD 多轮交互中的持续一致性自蒸馏](figures/collections/67-05.png) | [Agent](domains/Agent/README.md) | 7 | 121 |
-| 6 | 67-06 | [GRPO 预热、技能回顾与隐藏状态对齐](figures/collections/67-06.png) | [Agent](domains/Agent/README.md) | 8 | 122 |
-| 7 | 67-07 | [GRSD 轨迹组反思与策略自蒸馏](figures/collections/67-07.png) | [Agent](domains/Agent/README.md) | 9 | 123 |
-| 8 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](figures/collections/67-08.png) | [VLA](domains/VLA/README.md) | 4 | 171 |
-| 9 | 67-09 | [EmbodiRSI 机器人场景仿真、轨迹规划与策略迁移](figures/collections/67-09.png) | [VLA](domains/VLA/README.md) | 5 | 172 |
+| 1 | 67-01 | [智能体关键步骤分析与选择性自蒸馏](figures/collections/67-01.png) | [Agent](domains/Agent/README.md) | 4 | 121 |
+| 2 | 67-02 | [轨迹错误诊断与逐步强化学习](figures/collections/67-02.png) | [Agent](domains/Agent/README.md) | 5 | 122 |
+| 3 | 67-03 | [智能体安全规则演化与策略联合优化](figures/collections/67-03.png) | [Agent](domains/Agent/README.md) | 51 | 168 |
+| 4 | 67-04 | [多视角教师监督与半马尔可夫分层信用分配](figures/collections/67-04.png) | [Agent](domains/Agent/README.md) | 6 | 123 |
+| 5 | 67-05 | [PCSD 多轮交互中的持续一致性自蒸馏](figures/collections/67-05.png) | [Agent](domains/Agent/README.md) | 7 | 124 |
+| 6 | 67-06 | [GRPO 预热、技能回顾与隐藏状态对齐](figures/collections/67-06.png) | [Agent](domains/Agent/README.md) | 8 | 125 |
+| 7 | 67-07 | [GRSD 轨迹组反思与策略自蒸馏](figures/collections/67-07.png) | [Agent](domains/Agent/README.md) | 9 | 126 |
+| 8 | 67-08 | [AdaRSI 机器人失败归因、工具改进与按需训练](figures/collections/67-08.png) | [VLA](domains/VLA/README.md) | 4 | 179 |
+| 9 | 67-09 | [EmbodiRSI 机器人场景仿真、轨迹规划与策略迁移](figures/collections/67-09.png) | [VLA](domains/VLA/README.md) | 5 | 180 |
+
+## 模型图与智能体
+
+2026 年 12 月 22 日核对两篇笔记的 16 页图文。按原帖页码列出全部图片。共新增 13 张，另 3 张沿用原图号和原路径，保留历次来源。总册页脚可按原帖顺序跳转。
+
+### 顶会顶刊论文模型图
+
+笔记 169 · [🔥顶会顶刊论文模型图，真的太会画了](https://www.xiaohongshu.com/explore/6b1911a2000000000f028d28) · [麦旋风cw5](https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51)
+
+第 3、6、7 页分别对应库中的 17-01、16-05、21-02，均采用本次获取的较高分辨率版本。第 4 页左上角的“AI识图”浮标来自原帖。
+
+| 原页 | 图号 | 图名 | 分册 | 分册页 | 总册页 |
+| ---: | --- | --- | --- | ---: | ---: |
+| 1 | 169-01 | [Dual-E 持续学习中的全局与局部漂移估计](figures/collections/169-01.png) | [ML](domains/ML/README.md) | 15 | 15 |
+| 2 | 169-02 | [增量目标检测的动态任务分组与适配器合并](figures/collections/169-02.png) | [CV](domains/CV/README.md) | 67 | 262 |
+| 3 | 17-01 | [遥感地物分类的光谱与空间提示融合及模型微调](figures/training/17-01.png) | [CV](domains/CV/README.md) | 5 | 200 |
+| 4 | 169-04 | [帧内与帧间最优传输的视频词元压缩](figures/collections/169-04.png) | [CV](domains/CV/README.md) | 56 | 251 |
+| 5 | 169-05 | [文本引导的 RGB 与热红外双路目标跟踪](figures/collections/169-05.png) | [CV](domains/CV/README.md) | 68 | 263 |
+| 6 | 16-05 | [RGB 与事件流的图构建、训练数据与编码器](figures/multimodal/16-05.png) | [CV](domains/CV/README.md) | 3 | 198 |
+| 7 | 21-02 | [HiF-VLA 回看与前瞻视觉信号引导的联合动作预测](figures/training/21-02.png) | [VLA](domains/VLA/README.md) | 2 | 177 |
+| 8 | 169-08 | [视觉问答中的置信度判断与证据累积](figures/collections/169-08.png) | [AI](domains/AI/README.md) | 2 | 97 |
+| 9 | 169-09 | [Visual-RFT 视觉强化微调与少样本识别](figures/collections/169-09.png) | [CV](domains/CV/README.md) | 69 | 264 |
+| 10 | 169-10 | [CoVT 文本推理、工具调用与视觉思维链对比](figures/collections/169-10.png) | [AI](domains/AI/README.md) | 3 | 98 |
+| 11 | 169-11 | [SCAN 不确定性引导的细粒度视觉识别](figures/collections/169-11.png) | [CV](domains/CV/README.md) | 11 | 206 |
+
+### Agent 论文框架图
+
+笔记 170 · [分享一些agent顶会论文的框架图](https://www.xiaohongshu.com/explore/6b24eed1000000002903d76a) · [小林博士ai前沿分享](https://www.xiaohongshu.com/user/profile/693e0189000000000300d17b)
+
+5 张图全部归入 [Agent 分册](domains/Agent/README.md)。分册页脚也可在这 5 张图之间跳转。
+
+| 原页 | 图号 | 图名 | 分册 | 分册页 | 总册页 |
+| ---: | --- | --- | --- | ---: | ---: |
+| 1 | 170-01 | [OS-Symphony 桌面操作调度与循环检测](figures/collections/170-01.png) | [Agent](domains/Agent/README.md) | 37 | 154 |
+| 2 | 170-02 | [A4VL 多智能体视频采样与多轮互评](figures/collections/170-02.png) | [Agent](domains/Agent/README.md) | 24 | 141 |
+| 3 | 170-03 | [VULCAN 三维场景布局的规划、执行与评估](figures/collections/170-03.png) | [Agent](domains/Agent/README.md) | 47 | 164 |
+| 4 | 170-04 | [WebWeaver 证据检索、提纲迭代与报告撰写](figures/collections/170-04.png) | [Agent](domains/Agent/README.md) | 38 | 155 |
+| 5 | 170-05 | [Mem2Evolve 经验与工具双记忆的协同演化](figures/collections/170-05.png) | [Agent](domains/Agent/README.md) | 25 | 142 |
