@@ -4,7 +4,7 @@
 
 PaperFigure is a visual reference library for drawing model architectures and method diagrams in research papers. Use it to plan a layout, show how data moves between modules, or check whether a reader can follow a feedback loop.
 
-[Browse the gallery](GALLERY.md) · [Download the full PDF (351 pages)](PaperFigure.pdf?raw=1) · [Find a layout](skills/paper-figure/references/patterns.md)
+[Browse the gallery](GALLERY.md) · [Download the full PDF (351 pages)](PaperFigure.pdf?raw=1) · [Find a layout](skills/paper-figure/references/patterns.md) · [Sources and copyright](#sources-and-copyright)
 
 [![Six example diagrams showing parallel branches, training and inference, and multi-stage pipelines](previews/overview.jpg)](GALLERY.md)
 
@@ -57,4 +57,12 @@ Explain what to borrow from each, then draw my method and check the arrows
 against the equations. Deliver an editable source file and a PDF.
 ```
 
-Use the [source index](SOURCES.md) to trace a figure to its original post and the [video frames](VIDEOS.md) to find timestamps. The [JSON catalog](catalog.json) maps figure IDs to files, topics, pages, and sources. Credit belongs to the original authors.
+## Sources and copyright
+
+The figures and video frames come from Xiaohongshu posts shared by [爱科研的堂堂](https://www.xiaohongshu.com/user/profile/676018670000000018014725), [科研配图不秃头😏](https://www.xiaohongshu.com/user/profile/68805d57000000001e03a394), [莱昂的科研日记](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c), [xxxxx](https://www.xiaohongshu.com/user/profile/63101f8a000000001200f621), [麦旋风cw5](https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51), and [小林博士ai前沿分享](https://www.xiaohongshu.com/user/profile/693e0189000000000300d17b). The person who shared a figure may differ from its creator or copyright holder.
+
+**Trace a figure.** Search the [catalog](catalog.json) for its ID, such as `29-01`. The `sources` field links to each recorded post. Where available, `paper_title` helps you locate the original paper. You can also browse the [source index](SOURCES.md) or [video timestamps](VIDEOS.md).
+
+**Reuse.** Copyright remains with the respective rights holders. PaperFigure provides these materials for visual reference and grants no license to third-party content. Before reproducing, adapting, or redistributing a figure, check the original work’s license, obtain permission where required, and credit the original creators.
+
+**Corrections and removal.** To correct a credit or request removal, [open an issue](https://github.com/ghh1125/PaperFigure/issues/new) with the figure ID or file path, a link to the original work, and the change you’re requesting.

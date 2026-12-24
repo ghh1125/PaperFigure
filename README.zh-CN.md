@@ -4,7 +4,7 @@
 
 PaperFigure 是一个论文绘图参考库，收录模型架构图和方法流程图。画图时，可以用它规划整体布局、梳理模块之间的数据流，或检查读者能否沿着箭头看懂反馈过程。
 
-[浏览图库](GALLERY.md) · [下载总册（351 页）](PaperFigure.pdf?raw=1) · [按画法找参考](skills/paper-figure/references/patterns.md)
+[浏览图库](GALLERY.md) · [下载总册（351 页）](PaperFigure.pdf?raw=1) · [按画法找参考](skills/paper-figure/references/patterns.md) · [图片来源与版权](#图片来源与版权)
 
 [![六张论文插图，展示并行分支、训练与推理、多阶段流程等画法](previews/overview.jpg)](GALLERY.md)
 
@@ -56,4 +56,14 @@ $paper-figure 找两张与我的方法结构相似的参考图，说明各自可
 画出我的方法框架图，对照公式核对箭头，交付可编辑源文件和 PDF。
 ```
 
-通过[来源索引](SOURCES.md)查找原帖，通过[视频截图](VIDEOS.md)定位讲解时间点。[JSON 索引](catalog.json)记录了图号、文件路径、主题、页码和来源。原论文、插图和讲解归各自作者。
+## 图片来源与版权
+
+本库的图片和视频截图来自以下小红书账号分享的笔记与视频。
+
+[爱科研的堂堂](https://www.xiaohongshu.com/user/profile/676018670000000018014725) · [科研配图不秃头😏](https://www.xiaohongshu.com/user/profile/68805d57000000001e03a394) · [莱昂的科研日记](https://www.xiaohongshu.com/user/profile/65d435f2000000000503320c) · [xxxxx](https://www.xiaohongshu.com/user/profile/63101f8a000000001200f621) · [麦旋风cw5](https://www.xiaohongshu.com/user/profile/6134d962000000001f03cd51) · [小林博士ai前沿分享](https://www.xiaohongshu.com/user/profile/693e0189000000000300d17b)
+
+**查找出处。** 分享者、原图作者和版权方可能不同。在 [JSON 索引](catalog.json)中搜索图号（如 `29-01`），查看 `sources` 中的原帖链接。部分条目还提供了 `paper_title`，可据此查找原论文。也可以直接浏览[来源索引](SOURCES.md)或[视频时间点](VIDEOS.md)。
+
+**引用与使用。** 相关作品的版权归各自权利人所有。PaperFigure 收录这些材料供绘图参考，不授予第三方作品的使用许可。复制、改编或转载前，请核对原作的许可条款，按需取得授权，并注明原作者和出处。
+
+**更正署名或申请移除。** 请[提交 Issue](https://github.com/ghh1125/PaperFigure/issues/new)，附上图号或文件路径、原作链接以及希望更正或移除的内容。
