@@ -1,0 +1,166 @@
+{
+  "title": "Closed-loop robot control",
+  "width": 1000,
+  "height": 478,
+  "font": 31,
+  "references": [
+    "21-02",
+    "67-08"
+  ],
+  "nodes": [
+    {
+      "id": "scene",
+      "box": [
+        11,
+        91,
+        191,
+        150
+      ],
+      "label": "Frames",
+      "tone": "blue",
+      "symbol": "image"
+    },
+    {
+      "id": "cmd",
+      "box": [
+        11,
+        312,
+        191,
+        150
+      ],
+      "label": "Instruction",
+      "tone": "teal",
+      "symbol": "prompt"
+    },
+    {
+      "id": "vision",
+      "box": [
+        253,
+        91,
+        165,
+        150
+      ],
+      "label": "Vision",
+      "tone": "blue",
+      "symbol": "layers"
+    },
+    {
+      "id": "lang",
+      "box": [
+        253,
+        312,
+        165,
+        150
+      ],
+      "label": "Text",
+      "tone": "teal",
+      "symbol": "tokens"
+    },
+    {
+      "id": "policy",
+      "box": [
+        474,
+        200,
+        157,
+        150
+      ],
+      "label": "Policy",
+      "tone": "plum",
+      "symbol": "brain"
+    },
+    {
+      "id": "action",
+      "box": [
+        680,
+        200,
+        152,
+        150
+      ],
+      "label": "Actions",
+      "tone": "gold",
+      "symbol": "trajectory"
+    },
+    {
+      "id": "env",
+      "box": [
+        873,
+        200,
+        115,
+        150
+      ],
+      "label": "Robot",
+      "tone": "ink"
+    },
+    {
+      "id": "observe",
+      "box": [
+        300,
+        7,
+        415,
+        46
+      ],
+      "label": "Next observation",
+      "tone": "red",
+      "role": "note"
+    }
+  ],
+  "edges": [
+    {
+      "from": "scene",
+      "to": "vision",
+      "kind": "data"
+    },
+    {
+      "from": "cmd",
+      "to": "lang",
+      "kind": "data"
+    },
+    {
+      "from": "vision",
+      "to": "policy:T",
+      "kind": "data",
+      "via": [
+        [
+          552.5,
+          166
+        ]
+      ]
+    },
+    {
+      "from": "lang",
+      "to": "policy:B",
+      "kind": "data",
+      "via": [
+        [
+          552.5,
+          387
+        ]
+      ]
+    },
+    {
+      "from": "policy",
+      "to": "action",
+      "kind": "data"
+    },
+    {
+      "from": "action",
+      "to": "env",
+      "kind": "data"
+    },
+    {
+      "from": "env:T",
+      "to": "scene:T",
+      "kind": "feedback",
+      "via": [
+        [
+          930.5,
+          65
+        ],
+        [
+          106.5,
+          65
+        ]
+      ]
+    }
+  ]
+}

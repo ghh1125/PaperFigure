@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 402" width="85mm" height="34.17mm">
+<title>Encoder–decoder with a skip connection</title>
+<rect width="1000" height="402" fill="white"/>
+<g id="edge-0"><title>image to enc (data)</title>
+<polyline points="186,88 223,88" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M234 88 L218 96 L218 80 Z" fill="#354962"/></g>
+<g id="edge-1"><title>enc to bottleneck (data)</title>
+<polyline points="423,88 464,88" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M475 88 L459 96 L459 80 Z" fill="#354962"/></g>
+<g id="edge-2"><title>bottleneck to decoder (data)</title>
+<polyline points="671,88 719,88" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M730 88 L714 96 L714 80 Z" fill="#354962"/></g>
+<g id="edge-3"><title>decoder to mask (data)</title>
+<polyline points="836,160 836,229" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M836 240 L828 224 L844 224 Z" fill="#354962"/></g>
+<g id="edge-4"><title>enc to decoder (data)</title>
+<polyline points="328.5,160 328.5,202 783,202 783,171" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M783 160 L791 176 L775 176 Z" fill="#354962"/></g>
+<g id="image">
+<rect x="10" y="16" width="176" height="144" rx="15" fill="#F0F4F8" stroke="#354962" stroke-width="2.6"/>
+<g transform="translate(32 31.675)"><rect x="24" y="5" width="84" height="52" rx="4" fill="white" stroke="#354962" stroke-width="2.8"/><path d="M25 51 L52 24 L72 44 L84 32 L106 53" fill="none" stroke="#354962" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><circle cx="86.00" cy="18.00" r="6" fill="#354962" stroke="#354962" stroke-width="3"/></g>
+<text x="98" y="137.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#354962">Image</text>
+</g>
+<g id="enc">
+<rect x="234" y="16" width="189" height="144" rx="15" fill="#ECF3FF" stroke="#2755A6" stroke-width="2.6"/>
+<g transform="translate(262.5 31.675)"><path d="M16 44 l50 -14 50 14 -50 14 Z" fill="white" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M16 31 l50 -14 50 14 -50 14 Z" fill="white" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M16 18 l50 -14 50 14 -50 14 Z" fill="white" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></g>
+<text x="328.5" y="137.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#2755A6">Encoder</text>
+</g>
+<g id="bottleneck">
+<rect x="475" y="16" width="196" height="144" rx="15" fill="#F6EFFB" stroke="#724190" stroke-width="2.6"/>
+<g transform="translate(507 31.675)"><rect x="18" y="3" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="38" y="3" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="58" y="3" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="78" y="3" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="98" y="3" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="18" y="23" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="38" y="23" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="58" y="23" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="78" y="23" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="98" y="23" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="18" y="43" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="38" y="43" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="58" y="43" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="78" y="43" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="98" y="43" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/></g>
+<text x="573" y="137.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#724190">Features</text>
+</g>
+<g id="decoder">
+<rect x="730" y="16" width="212" height="144" rx="15" fill="#E5F6F2" stroke="#006E69" stroke-width="2.6"/>
+<g transform="translate(770 31.675)"><path d="M16 44 l50 -14 50 14 -50 14 Z" fill="white" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M16 31 l50 -14 50 14 -50 14 Z" fill="white" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M16 18 l50 -14 50 14 -50 14 Z" fill="white" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></g>
+<text x="836" y="137.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#006E69">Decoder</text>
+</g>
+<g id="mask">
+<rect x="730" y="240" width="212" height="144" rx="15" fill="#E5F6F2" stroke="#006E69" stroke-width="2.6"/>
+<g transform="translate(770 255.675)"><rect x="3" y="14" width="21" height="34" rx="4" fill="#006E69" stroke="#006E69" stroke-width="2.8"/><rect x="29" y="14" width="21" height="34" rx="4" fill="white" stroke="#006E69" stroke-width="2.8"/><path d="M32 39 l15 -16" fill="none" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><rect x="55" y="14" width="21" height="34" rx="4" fill="#006E69" stroke="#006E69" stroke-width="2.8"/><rect x="81" y="14" width="21" height="34" rx="4" fill="#006E69" stroke="#006E69" stroke-width="2.8"/><rect x="107" y="14" width="21" height="34" rx="4" fill="white" stroke="#006E69" stroke-width="2.8"/><path d="M110 39 l15 -16" fill="none" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></g>
+<text x="836" y="361.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#006E69">Mask</text>
+</g>
+<g id="skip">
+<text x="531.5" y="248.54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#354962">Skip connection</text>
+</g>
+</svg>

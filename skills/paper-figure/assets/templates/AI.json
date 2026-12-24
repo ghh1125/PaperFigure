@@ -1,0 +1,123 @@
+{
+  "title": "Multimodal question answering",
+  "width": 1000,
+  "height": 396,
+  "font": 31,
+  "references": [
+    "16-05",
+    "169-08"
+  ],
+  "nodes": [
+    {
+      "id": "visual",
+      "box": [
+        12,
+        14,
+        179,
+        150
+      ],
+      "label": "Image",
+      "tone": "blue",
+      "symbol": "image"
+    },
+    {
+      "id": "words",
+      "box": [
+        12,
+        232,
+        179,
+        150
+      ],
+      "label": "Question",
+      "tone": "teal",
+      "symbol": "prompt"
+    },
+    {
+      "id": "vi",
+      "box": [
+        245,
+        14,
+        255,
+        150
+      ],
+      "label": "Vision tokens",
+      "tone": "blue",
+      "symbol": "matrix"
+    },
+    {
+      "id": "txt",
+      "box": [
+        245,
+        232,
+        255,
+        150
+      ],
+      "label": "Text tokens",
+      "tone": "teal",
+      "symbol": "tokens"
+    },
+    {
+      "id": "join",
+      "box": [
+        567,
+        122,
+        171,
+        152
+      ],
+      "label": "Fusion",
+      "tone": "plum",
+      "symbol": "merge"
+    },
+    {
+      "id": "answer",
+      "box": [
+        798,
+        122,
+        190,
+        152
+      ],
+      "label": "Answer",
+      "tone": "gold",
+      "symbol": "prompt"
+    }
+  ],
+  "edges": [
+    {
+      "from": "visual",
+      "to": "vi",
+      "kind": "data"
+    },
+    {
+      "from": "words",
+      "to": "txt",
+      "kind": "data"
+    },
+    {
+      "from": "vi",
+      "to": "join:T",
+      "kind": "data",
+      "via": [
+        [
+          652.5,
+          89
+        ]
+      ]
+    },
+    {
+      "from": "txt",
+      "to": "join:B",
+      "kind": "data",
+      "via": [
+        [
+          652.5,
+          307
+        ]
+      ]
+    },
+    {
+      "from": "join",
+      "to": "answer",
+      "kind": "data"
+    }
+  ]
+}

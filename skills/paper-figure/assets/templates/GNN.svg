@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 365" width="85mm" height="31.025mm">
+<title>Message passing with a self connection</title>
+<rect width="1000" height="365" fill="white"/>
+<g id="edge-0"><title>graph to sample (data)</title>
+<polyline points="210,167 264,167" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M275 167 L259 175 L259 159 Z" fill="#354962"/></g>
+<g id="edge-1"><title>sample to pool (data)</title>
+<polyline points="490,167 544,167" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M555 167 L539 175 L539 159 Z" fill="#354962"/></g>
+<g id="edge-2"><title>pool to state (data)</title>
+<polyline points="768,167 817,167" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M828 167 L812 175 L812 159 Z" fill="#354962"/></g>
+<g id="edge-3"><title>graph to state (data)</title>
+<polyline points="112,89 112,56 907,56 907,78" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M907 89 L899 73 L915 73 Z" fill="#354962"/></g>
+<g id="edge-4"><title>state to sample (feedback)</title>
+<polyline points="907,245 907,297 382.5,297 382.5,256" fill="none" stroke="#A23D37" stroke-width="4" stroke-linejoin="round"/>
+<path d="M382.5 245 L390.5 261 L374.5 261 Z" fill="#A23D37"/></g>
+<g id="graph">
+<rect x="14" y="89" width="196" height="156" rx="15" fill="#F0F4F8" stroke="#354962" stroke-width="2.6"/>
+<g transform="translate(46 110.675)"><path d="M23 13 L66 31" fill="none" stroke="#354962" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M109 13 L66 31" fill="none" stroke="#354962" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M23 49 L66 31" fill="none" stroke="#354962" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M109 49 L66 31" fill="none" stroke="#354962" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M23 49 V13 H109 V49" fill="none" stroke="#354962" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><circle cx="66.00" cy="31.00" r="11" fill="#354962" stroke="#354962" stroke-width="3"/><circle cx="23.00" cy="13.00" r="8" fill="white" stroke="#354962" stroke-width="3"/><circle cx="109.00" cy="13.00" r="8" fill="white" stroke="#354962" stroke-width="3"/><circle cx="23.00" cy="49.00" r="8" fill="white" stroke="#354962" stroke-width="3"/><circle cx="109.00" cy="49.00" r="8" fill="white" stroke="#354962" stroke-width="3"/></g>
+<text x="112" y="216.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#354962">Graph</text>
+</g>
+<g id="sample">
+<rect x="275" y="89" width="215" height="156" rx="15" fill="#ECF3FF" stroke="#2755A6" stroke-width="2.6"/>
+<g transform="translate(316.5 110.675)"><path d="M23 13 L66 31" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M109 13 L66 31" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M23 49 L66 31" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M109 49 L66 31" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><circle cx="66.00" cy="31.00" r="11" fill="#2755A6" stroke="#2755A6" stroke-width="3"/><circle cx="23.00" cy="13.00" r="8" fill="white" stroke="#2755A6" stroke-width="3"/><circle cx="109.00" cy="13.00" r="8" fill="#2755A6" stroke="#2755A6" stroke-width="3"/><circle cx="23.00" cy="49.00" r="8" fill="#2755A6" stroke="#2755A6" stroke-width="3"/><circle cx="109.00" cy="49.00" r="8" fill="white" stroke="#2755A6" stroke-width="3"/></g>
+<text x="382.5" y="216.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#2755A6">Neighbors</text>
+</g>
+<g id="pool">
+<rect x="555" y="89" width="213" height="156" rx="15" fill="#E5F6F2" stroke="#006E69" stroke-width="2.6"/>
+<g transform="translate(595.5 110.675)"><path d="M23 13 L66 31" fill="none" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M109 13 L66 31" fill="none" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M23 49 L66 31" fill="none" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M109 49 L66 31" fill="none" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><circle cx="66.00" cy="31.00" r="11" fill="#006E69" stroke="#006E69" stroke-width="3"/><circle cx="23.00" cy="13.00" r="8" fill="white" stroke="#006E69" stroke-width="3"/><circle cx="109.00" cy="13.00" r="8" fill="white" stroke="#006E69" stroke-width="3"/><circle cx="23.00" cy="49.00" r="8" fill="white" stroke="#006E69" stroke-width="3"/><circle cx="109.00" cy="49.00" r="8" fill="white" stroke="#006E69" stroke-width="3"/><path d="M61 31 h10 M66 26 v10" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></g>
+<text x="661.5" y="216.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#006E69">Aggregate</text>
+</g>
+<g id="state">
+<rect x="828" y="89" width="158" height="156" rx="15" fill="#F6EFFB" stroke="#724190" stroke-width="2.6"/>
+<g transform="translate(841 110.675)"><rect x="18" y="3" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="38" y="3" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="58" y="3" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="78" y="3" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="98" y="3" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="18" y="23" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="38" y="23" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="58" y="23" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="78" y="23" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="98" y="23" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="18" y="43" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="38" y="43" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="58" y="43" width="15" height="15" rx="1" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="78" y="43" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="98" y="43" width="15" height="15" rx="1" fill="white" stroke="#724190" stroke-width="2.8"/></g>
+<text x="907" y="216.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#724190">Update</text>
+</g>
+<g id="self">
+<text x="499" y="37.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#354962">Target features</text>
+</g>
+<g id="hop">
+<text x="627.5" y="341.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#A23D37">Next layer</text>
+</g>
+</svg>

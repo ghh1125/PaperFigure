@@ -19,7 +19,7 @@
 
 ## 查更多候选
 
-在技能目录下运行下列命令，或用脚本的实际路径调用。只需 Python 3。空格分隔多个检索词，优先返回命中更多词的图。图号可直接定位。领域过滤同时考虑主领域和相关领域。
+在技能目录下运行下列命令，或用脚本的实际路径调用。只需 Python 3.10+。完整标注、检索和审图说明见[操作指南](workflow.md)。空格分隔多个检索词，优先返回命中更多词的图。图号可直接定位。领域过滤同时考虑主领域和相关领域。
 
 ```bash
 python3 scripts/find_references.py 22-01 121-07
@@ -29,7 +29,7 @@ python3 scripts/find_references.py --catalog /path/to/PaperFigure/catalog.json �
 python3 scripts/find_references.py --online training inference
 ```
 
-脚本优先使用指定的索引，其次查找技能所在仓库或当前目录上层的 PaperFigure。单独安装技能时，可以指定本地索引，或在允许联网时用 `--online` 读取公开的 [catalog.json](https://github.com/ghh1125/PaperFigure/blob/main/catalog.json)。检索词在本地匹配。
+脚本优先使用指定的索引，其次查找技能所在仓库或当前目录上层的 PaperFigure。单独安装技能时，默认用自带的离线标注与向量。可指定本地索引，或在允许联网时用 `--online` 读取公开的 [catalog.json](https://github.com/ghh1125/PaperFigure/blob/main/catalog.json)。检索词在本地匹配。
 
 脚本输出图号、总册页和 GitHub 链接。本地有原图时，直接用输出的文件路径查看。只有链接时，可用 GitHub 文件工具打开仓库 `ghh1125/PaperFigure` 内对应的 PNG，例如 `figures/multimodal/22-01.png`。将图像交给看图工具，核对实际内容后再采用。
 

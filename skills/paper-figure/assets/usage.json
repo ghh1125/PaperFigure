@@ -1,0 +1,16 @@
+{
+  "columns": ["Compare stages or roles with matched vertical panels.", "多栏分区，适合横向比较阶段或角色。"],
+  "flow": ["Trace operations along a single dominant path.", "单条主路，适合按执行顺序追踪输入到输出。"],
+  "graph": ["Show dependencies through nodes and edges.", "节点连线，适合解释依赖、邻域和层次。"],
+  "grid": ["Hold most elements fixed across a matrix of cases.", "多格对照，适合固定大部分元素后比较变量。"],
+  "hub": ["Keep a shared resource central and separate its readers and writers.", "中心布局，适合多路连接同一核心或共享资源。"],
+  "inset": ["Anchor a mechanism detail to its location in the overview.", "局部放大，适合保留上下文时解释一个关键步骤。"],
+  "loop": ["Route a return path to the state that changes next.", "反馈环路，适合追踪下一轮真正更新的状态。"],
+  "pair": ["Align two views of the same problem side by side.", "左右对照，适合比较方案或对齐整体与细节。"],
+  "parallel": ["Keep simultaneous paths aligned and identify exchanges.", "并行分支，适合比较模态、师生和多路输入。"],
+  "poster": ["Separate a method overview from examples and quantitative results.", "图文拼版，适合同时呈现方法、案例和评测。"],
+  "rows": ["Compare pipelines or variants with common stages aligned.", "按行对齐，适合区分训练与推理或多个变体。"],
+  "stack": ["Layer examples or explanations vertically.", "上下分层，适合分开展示概要和补充证据。"],
+  "timeline": ["Track an object or process through successive steps.", "时间轴，适合表现状态变化与动作顺序。"],
+  "tree": ["Split a hierarchy into families or subtasks.", "树形分解，适合表现分类或子任务依赖。"]
+}

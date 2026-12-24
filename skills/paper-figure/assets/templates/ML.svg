@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 503" width="85mm" height="42.755mm">
+<title>Knowledge distillation with a frozen teacher</title>
+<rect width="1000" height="503" fill="white"/>
+<g id="edge-0"><title>sample to teacher (data)</title>
+<polyline points="180,165.8 215,166 215,89 238,89" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M249 89 L233 97 L233 81 Z" fill="#354962"/></g>
+<g id="edge-1"><title>sample to student (data)</title>
+<polyline points="180,224.2 215,224 215,305 238,305" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M249 305 L233 313 L233 297 Z" fill="#354962"/></g>
+<g id="edge-2"><title>teacher to soft (data)</title>
+<polyline points="472,89 521,89" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M532 89 L516 97 L516 81 Z" fill="#354962"/></g>
+<g id="edge-3"><title>student to logits (data)</title>
+<polyline points="472,305 521,305" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M532 305 L516 313 L516 297 Z" fill="#354962"/></g>
+<g id="edge-4"><title>soft to loss (supervision)</title>
+<polyline points="761,89 893,89 893,111" fill="none" stroke="#995108" stroke-width="4" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M893 122 L885 106 L901 106 Z" fill="#995108"/></g>
+<g id="edge-5"><title>logits to loss (data)</title>
+<polyline points="761,305 893,305 893,279" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M893 268 L901 284 L885 284 Z" fill="#354962"/></g>
+<g id="edge-6"><title>loss to student (update)</title>
+<polyline points="972,195 991,195 991,436 360.5,436 360.5,391" fill="none" stroke="#006E69" stroke-width="4" stroke-linejoin="round" stroke-dasharray="12 6"/>
+<path d="M360.5 380 L368.5 396 L352.5 396 Z" fill="#006E69"/></g>
+<g id="sample">
+<rect x="14" y="122" width="166" height="146" rx="15" fill="#F0F4F8" stroke="#354962" stroke-width="2.6"/>
+<g transform="translate(31 138.675)"><rect x="3" y="14" width="21" height="34" rx="4" fill="#354962" stroke="#354962" stroke-width="2.8"/><rect x="29" y="14" width="21" height="34" rx="4" fill="white" stroke="#354962" stroke-width="2.8"/><rect x="55" y="14" width="21" height="34" rx="4" fill="#354962" stroke="#354962" stroke-width="2.8"/><rect x="81" y="14" width="21" height="34" rx="4" fill="#354962" stroke="#354962" stroke-width="2.8"/><rect x="107" y="14" width="21" height="34" rx="4" fill="white" stroke="#354962" stroke-width="2.8"/></g>
+<text x="97" y="244.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#354962">Batch</text>
+</g>
+<g id="teacher">
+<rect x="249" y="14" width="223" height="150" rx="15" fill="#F6EFFB" stroke="#724190" stroke-width="2.6"/>
+<g transform="translate(294.5 32.675)"><path d="M28 20 L66 10 L104 20" fill="none" stroke="#724190" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 42 L66 10 L104 42" fill="none" stroke="#724190" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 20 L66 31 L104 20" fill="none" stroke="#724190" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 42 L66 31 L104 42" fill="none" stroke="#724190" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 20 L66 52 L104 20" fill="none" stroke="#724190" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 42 L66 52 L104 42" fill="none" stroke="#724190" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><circle cx="28.00" cy="20.00" r="7" fill="white" stroke="#724190" stroke-width="3"/><circle cx="28.00" cy="42.00" r="7" fill="white" stroke="#724190" stroke-width="3"/><circle cx="104.00" cy="20.00" r="7" fill="white" stroke="#724190" stroke-width="3"/><circle cx="104.00" cy="42.00" r="7" fill="white" stroke="#724190" stroke-width="3"/><circle cx="66.00" cy="10.00" r="7" fill="#724190" stroke="#724190" stroke-width="3"/><circle cx="66.00" cy="31.00" r="7" fill="#724190" stroke="#724190" stroke-width="3"/><circle cx="66.00" cy="52.00" r="7" fill="#724190" stroke="#724190" stroke-width="3"/></g>
+<text x="360.5" y="138.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#724190">Teacher</text>
+</g>
+<g id="student">
+<rect x="249" y="230" width="223" height="150" rx="15" fill="#ECF3FF" stroke="#2755A6" stroke-width="2.6"/>
+<g transform="translate(294.5 248.675)"><path d="M28 20 L66 10 L104 20" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 42 L66 10 L104 42" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 20 L66 31 L104 20" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 42 L66 31 L104 42" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 20 L66 52 L104 20" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 42 L66 52 L104 42" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><circle cx="28.00" cy="20.00" r="7" fill="white" stroke="#2755A6" stroke-width="3"/><circle cx="28.00" cy="42.00" r="7" fill="white" stroke="#2755A6" stroke-width="3"/><circle cx="104.00" cy="20.00" r="7" fill="white" stroke="#2755A6" stroke-width="3"/><circle cx="104.00" cy="42.00" r="7" fill="white" stroke="#2755A6" stroke-width="3"/><circle cx="66.00" cy="10.00" r="7" fill="#2755A6" stroke="#2755A6" stroke-width="3"/><circle cx="66.00" cy="31.00" r="7" fill="#2755A6" stroke="#2755A6" stroke-width="3"/><circle cx="66.00" cy="52.00" r="7" fill="#2755A6" stroke="#2755A6" stroke-width="3"/></g>
+<text x="360.5" y="354.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#2755A6">Student</text>
+</g>
+<g id="soft">
+<rect x="532" y="14" width="229" height="150" rx="15" fill="#F6EFFB" stroke="#724190" stroke-width="2.6"/>
+<g transform="translate(580.5 32.675)"><rect x="19" y="5" width="76" height="12" rx="3" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="19" y="25" width="42" height="12" rx="3" fill="white" stroke="#724190" stroke-width="2.8"/><rect x="19" y="45" width="92" height="12" rx="3" fill="#724190" stroke="#724190" stroke-width="2.8"/></g>
+<text x="646.5" y="138.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#724190">Soft targets</text>
+</g>
+<g id="logits">
+<rect x="532" y="230" width="229" height="150" rx="15" fill="#ECF3FF" stroke="#2755A6" stroke-width="2.6"/>
+<g transform="translate(580.5 248.675)"><rect x="19" y="5" width="76" height="12" rx="3" fill="#2755A6" stroke="#2755A6" stroke-width="2.8"/><rect x="19" y="25" width="42" height="12" rx="3" fill="white" stroke="#2755A6" stroke-width="2.8"/><rect x="19" y="45" width="92" height="12" rx="3" fill="#2755A6" stroke="#2755A6" stroke-width="2.8"/></g>
+<text x="646.5" y="354.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#2755A6">Logits</text>
+</g>
+<g id="loss">
+<rect x="814" y="122" width="158" height="146" rx="15" fill="#FFF4DE" stroke="#995108" stroke-width="2.6"/>
+<g transform="translate(827 138.675)"><path d="M10 11 H36 L65 31 H118 M10 51 H36 L65 31" fill="none" stroke="#995108" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><circle cx="65.00" cy="31.00" r="11" fill="white" stroke="#995108" stroke-width="3"/><path d="M60 31 h10 M65 26 v10" fill="none" stroke="#995108" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></g>
+<text x="893" y="244.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#995108">Loss</text>
+</g>
+<g id="update">
+<text x="677" y="482.54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#006E69">Update student only</text>
+</g>
+</svg>

@@ -1,0 +1,351 @@
+{"id": "12-01", "layout": "flow", "concepts": "multi-view teacher distillation feature fusion", "visual_note": "横排教师特征，下接多视角小图与分布"}
+{"id": "16-02", "layout": "grid", "concepts": "block optimization SVD adaptive compression", "visual_note": "上方交替更新，下方并列收敛曲线"}
+{"id": "16-04", "layout": "pair", "concepts": "vision language distillation token interaction", "visual_note": "深浅两组模型对齐，右列拆解注意力矩阵"}
+{"id": "16-03", "layout": "inset", "concepts": "visual token pruning gradient sensitivity scoring", "visual_note": "左侧主干标出视觉词元，右侧展开打分与筛选"}
+{"id": "16-06", "layout": "pair", "concepts": "audio visual encoding staged token selection", "visual_note": "把音轨与胶片对齐，右框分阶段显示保留位置"}
+{"id": "20-01", "layout": "columns", "concepts": "global modulation local gating dual threshold", "visual_note": "按层级、门控、阈值曲线三段展开"}
+{"id": "17-02", "layout": "flow", "concepts": "test time adaptation calibration", "visual_note": "用小分布图追踪校准前后"}
+{"id": "18-03", "layout": "rows", "concepts": "prototype memory retrieval calibration", "visual_note": "上下两行区分训练和噪声测试，矩阵表示记忆库"}
+{"id": "14-01", "layout": "rows", "concepts": "causal intervention bias correction", "visual_note": "上排因果图与下排干预模块按颜色对应"}
+{"id": "106-01", "layout": "columns", "concepts": "text clustering domain adaptation", "visual_note": "左边圆弧更新原型，居中编码，右侧展示分组"}
+{"id": "106-02", "layout": "pair", "concepts": "continuous discrete semantic matching", "visual_note": "左右对照，两种形状配虚线圈定语义簇"}
+{"id": "162-01", "layout": "rows", "concepts": "domain incremental prompt alignment", "visual_note": "两个长条流程逐层比较提示与映射"}
+{"id": "162-02", "layout": "rows", "concepts": "incremental prompt learning inference fusion", "visual_note": "上半比较训练任务，下半并列推理结果"}
+{"id": "162-03", "layout": "rows", "concepts": "prompt misalignment shuffle evaluation", "visual_note": "上方隔开两个域，下方用色块追踪重排"}
+{"id": "169-01", "layout": "parallel", "concepts": "continual learning drift estimation mixture of experts", "visual_note": "上下分路估计漂移，最右合并原型"}
+{"id": "09-02", "layout": "columns", "concepts": "graph alignment cross-layer regularization", "visual_note": "中列堆叠图层，右框拆分三类约束"}
+{"id": "09-03", "layout": "grid", "concepts": "cross-task image text bias heatmap", "visual_note": "三列任务对齐上层连线与下层热图"}
+{"id": "07-03", "layout": "flow", "concepts": "diffusion denoising transformer conditioning", "visual_note": "水平串联残差块，条件从下方接入"}
+{"id": "08-02", "layout": "columns", "concepts": "diffusion knowledge factorization model initialization", "visual_note": "两阶段虚线框分组，小模型和大模型分列"}
+{"id": "08-03", "layout": "rows", "concepts": "model zoo finetuning knowledge decomposition", "visual_note": "同一形状随路径变化，对比直接微调与分解"}
+{"id": "15-01", "layout": "graph", "concepts": "hierarchical graph aggregation multiscale", "visual_note": "层次金字塔与多尺度节点分组并列"}
+{"id": "15-02", "layout": "grid", "concepts": "flexible linked axes multidimensional data", "visual_note": "六个小图比较轴线布置"}
+{"id": "15-05", "layout": "pair", "concepts": "bridge map graph abstraction", "visual_note": "左地图右节点图，保留拓扑关系"}
+{"id": "15-06", "layout": "grid", "concepts": "node attribute encoding color position", "visual_note": "用矩阵和节点图对照编码方式"}
+{"id": "15-07", "layout": "graph", "concepts": "hierarchical edge bundling", "visual_note": "从树到圆形布局，底排比较捆绑强度"}
+{"id": "15-08", "layout": "graph", "concepts": "radial chord diagram edge bundling strength", "visual_note": "环外标签与环内弦线分离"}
+{"id": "15-09", "layout": "columns", "concepts": "node link adjacency matrix implicit representation", "visual_note": "同一对象并排切换三种表示"}
+{"id": "30-01", "layout": "stack", "concepts": "time series anomaly detection cross scale reconstruction", "visual_note": "顶部放模型，底部按时间轴对齐曲线"}
+{"id": "33-01", "layout": "poster", "concepts": "few-shot learning synthetic image text prompts", "visual_note": "上下分层展示样本与方法，斜线引出局部"}
+{"id": "42-01", "layout": "poster", "concepts": "active domain adaptation sample selection", "visual_note": "顶部域偏移散点，下方框选采样过程"}
+{"id": "54-01", "layout": "poster", "concepts": "latent retrieval memory consolidation", "visual_note": "两块彩色流程分层，中心细线串起检索与巩固"}
+{"id": "88-01", "layout": "poster", "concepts": "time series forecast expert selection fusion", "visual_note": "上部路由框，下方按列排列预测曲线"}
+{"id": "92-01", "layout": "rows", "concepts": "irregular time series adaptive patching prediction", "visual_note": "左列串联预处理，右侧分行对齐分块与预测"}
+{"id": "93-01", "layout": "grid", "concepts": "time series pretraining corpus balancing", "visual_note": "左侧数据流程配右侧分布小图矩阵"}
+{"id": "96-01", "layout": "rows", "concepts": "spatiotemporal diffusion causal disentanglement imputation", "visual_note": "两层横向流程，彩色张量与掩码交替"}
+{"id": "111-02", "layout": "pair", "concepts": "time series retrieval pretraining alignment", "visual_note": "左侧时间线分成两段，右侧显示下游分流"}
+{"id": "111-03", "layout": "flow", "concepts": "attention temporal retrieval encoder", "visual_note": "底部两端输入，中间交叉注意力，右方文字例子"}
+{"id": "137-01", "layout": "columns", "concepts": "irregular sampling pretrained language model comparison", "visual_note": "三列同轴比较冻结和可训练层"}
+{"id": "31-01", "layout": "poster", "concepts": "collaborative finetuning sequential recommendation", "visual_note": "上半编码与预测，下半散点及柱图验证"}
+{"id": "41-01", "layout": "poster", "concepts": "cross scenario user interest reasoning", "visual_note": "流程图分层，下配面积图和环形图"}
+{"id": "48-01", "layout": "poster", "concepts": "context modeling recommendation debiasing", "visual_note": "中部多组折线与节点图并列"}
+{"id": "50-01", "layout": "poster", "concepts": "multi interest encoding language model recommendation", "visual_note": "顶部共享主干，下部用色条跟踪序列"}
+{"id": "51-01", "layout": "poster", "concepts": "preference decay discrete diffusion recommendation", "visual_note": "分行排时间曲线，热图强调扩散过程"}
+{"id": "68-01", "layout": "grid", "concepts": "federated recommendation personalized model merging", "visual_note": "上排并列模型矩阵，下排嵌入分布"}
+{"id": "99-01", "layout": "flow", "concepts": "topology aware multimodal recommendation", "visual_note": "卡片分开图文输入、拓扑变换和输出"}
+{"id": "117-02", "layout": "columns", "concepts": "optimal transport sample selection recommendation", "visual_note": "三大虚线区，中间上下对照两种训练"}
+{"id": "136-01", "layout": "loop", "concepts": "dynamic recommendation fairness policy optimization", "visual_note": "红色更新线沿底部返回，用户反馈从上方进入"}
+{"id": "136-02", "layout": "loop", "concepts": "feedback loop recurrent cross-round user state update", "visual_note": "顶部反馈避开主路，上下比较更新前后的网络"}
+{"id": "140-01", "layout": "stack", "concepts": "user preference behavior denoising", "visual_note": "上方说明偏好，下方两行历史行为作对照"}
+{"id": "140-02", "layout": "pair", "concepts": "sequential recommendation preference filtering", "visual_note": "左右栏用相同物品图标显示筛选前后"}
+{"id": "143-01", "layout": "parallel", "concepts": "state space attention two stream fusion", "visual_note": "上状态空间下注意力，分支末端相加"}
+{"id": "143-02", "layout": "flow", "concepts": "variable length sequence diversity modeling", "visual_note": "从底部序列分流向上，虚线框展开前馈层"}
+{"id": "167-02", "layout": "rows", "concepts": "multimodal recommendation self supervised augmentation", "visual_note": "图文样本到增强算子，两行共享视觉符号"}
+{"id": "66-07", "layout": "stack", "concepts": "multi teacher reasoning distillation alignment", "visual_note": "上半教师路径汇入输出，下方展开分布"}
+{"id": "153-01", "layout": "columns", "concepts": "chain of thought distillation augmentation filtering mixing", "visual_note": "师生两侧，中间三列操作，评测横跨底部"}
+{"id": "153-02", "layout": "grid", "concepts": "reasoning reverse generation data augmentation", "visual_note": "四格变换居中，两侧标出起始和目标数据"}
+{"id": "153-03", "layout": "grid", "concepts": "forward backward reasoning consistency filtering", "visual_note": "上下分区放正反推理，右列做一致性判断"}
+{"id": "153-04", "layout": "rows", "concepts": "teacher verification student errors judge score filtering", "visual_note": "三条筛选路径共用左右问答卡片"}
+{"id": "157-01", "layout": "pair", "concepts": "tensor decomposition probabilistic graphical models", "visual_note": "对照三阶和四阶图，用嵌套框标示共享变量"}
+{"id": "157-04", "layout": "grid", "concepts": "matrix vector operations", "visual_note": "两行算式，颜色追踪矩阵与列向量"}
+{"id": "157-05", "layout": "graph", "concepts": "Bayesian CP tensor factorization", "visual_note": "左侧文字说明，右侧纵排概率节点嵌框"}
+{"id": "157-06", "layout": "graph", "concepts": "Bayesian augmented tensor decomposition", "visual_note": "一侧文字配另一侧分组节点与箭头"}
+{"id": "157-07", "layout": "graph", "concepts": "Bayesian temporal matrix factorization", "visual_note": "用两层概率图分开时间依赖与观测"}
+{"id": "157-10", "layout": "flow", "concepts": "global local trends time series", "visual_note": "上方色点序列分流，右侧矩阵与下方局部弧线对应"}
+{"id": "157-13", "layout": "rows", "concepts": "rolling time series forecasting", "visual_note": "右侧连续三行移动矩阵窗口和预测柱"}
+{"id": "157-14", "layout": "columns", "concepts": "low rank tensor completion", "visual_note": "张量输入、算法和补全结果横排对齐"}
+{"id": "157-17", "layout": "flow", "concepts": "tensor factor matrix vector decomposition", "visual_note": "立方体与彩色窄条向量写成等式"}
+{"id": "102-01", "layout": "poster", "concepts": "graph neural network topology mixture of experts", "visual_note": "左列节点示例，中列专家分流，右列分布对照"}
+{"id": "112-02", "layout": "graph", "concepts": "federated graph learning heterophily community partition", "visual_note": "顶排对照分区，下方客户端围绕服务器"}
+{"id": "112-03", "layout": "parallel", "concepts": "federated node classification homophily heterophily", "visual_note": "三条客户端路径共享中央聚合列"}
+{"id": "160-01", "layout": "columns", "concepts": "evolving graph adaptive memory domain transfer", "visual_note": "左右分开记忆构建与更新，图快照沿底部排列"}
+{"id": "160-02", "layout": "pair", "concepts": "continual graph adaptation domain shift", "visual_note": "左边按时间演变的图网络，右边误差带曲线"}
+{"id": "72-01", "layout": "poster", "concepts": "graph pruning subnetwork selection", "visual_note": "同形节点图成对比较剪枝，底部附热图"}
+{"id": "100-01", "layout": "flow", "concepts": "graph robustness multi target injection", "visual_note": "输入与修改后图并列，中央堆叠攻击模块"}
+{"id": "166-01", "layout": "inset", "concepts": "graph clustering structural entropy unsupervised", "visual_note": "顶排主干配树形展开，下方分色解释邻接与嵌入"}
+{"id": "166-05", "layout": "rows", "concepts": "graph clustering node embedding optimization", "visual_note": "三行复用编码器，虚线强调优化目标的区别"}
+{"id": "103-01", "layout": "rows", "concepts": "graph condensation multiscale training comparison", "visual_note": "左侧三条压缩路径，右侧曲线小图对齐"}
+{"id": "103-02", "layout": "columns", "concepts": "bidirectional graph condensation coarse fine", "visual_note": "左侧原图与分辨率，右侧三行显示缩放方向"}
+{"id": "103-03", "layout": "flow", "concepts": "graph reconstruction information bottleneck eigenvectors", "visual_note": "从左右图样贯穿多列矩阵和特征匹配"}
+{"id": "27-01", "layout": "rows", "concepts": "multimodal graph prompting routing", "visual_note": "上方多路输入经路由汇合，下方展开节点与提示"}
+{"id": "132-01", "layout": "grid", "concepts": "attributed graph language model structure optimization", "visual_note": "多栏图结构对齐文本，箭头串联树与节点簇"}
+{"id": "132-02", "layout": "columns", "concepts": "hierarchical encoding tree context construction", "visual_note": "蓝色栏头区分建树、优化和评估"}
+{"id": "132-04", "layout": "flow", "concepts": "community clustering text node assignment", "visual_note": "从社区树到概率矩阵，末端回到树"}
+{"id": "150-01", "layout": "columns", "concepts": "graph token alignment instruction tuning", "visual_note": "左侧图文配对，中右两栏提示与训练样例"}
+{"id": "139-01", "layout": "inset", "concepts": "irregular multivariate forecasting graph variable patching", "visual_note": "左列自下而上编码，右侧分两层展开处理"}
+{"id": "76-01", "layout": "poster", "concepts": "temporal graph filtering patch prediction", "visual_note": "上下排列图簇、邻接矩阵与筛选细节"}
+{"id": "122-01", "layout": "rows", "concepts": "temporal community search subgraph pretraining", "visual_note": "顶排查询链连接下方虚线预训练区"}
+{"id": "138-01", "layout": "columns", "concepts": "urban multiscale temporal encoding location prediction", "visual_note": "左侧图例，中部层级编码，右列对照快慢变化"}
+{"id": "138-02", "layout": "timeline", "concepts": "cross time neighbor sampling spatial propagation", "visual_note": "晨午夜三个面板汇到同一传播图"}
+{"id": "138-04", "layout": "pair", "concepts": "competition complementary relations dynamic graph", "visual_note": "左侧地图关系，右侧按时间对照有向边"}
+{"id": "142-01", "layout": "flow", "concepts": "urban graph context fusion gated prediction", "visual_note": "虚线分栏展示聚合，底部另列门控路径"}
+{"id": "142-02", "layout": "grid", "concepts": "regional graph road connectivity spatial proximity", "visual_note": "多张底图对照边定义，右下柱图配图例"}
+{"id": "167-01", "layout": "flow", "concepts": "heterogeneous graph automated spatiotemporal contrastive learning", "visual_note": "多源数据在中间展开构图，右侧并列应用"}
+{"id": "159-01", "layout": "columns", "concepts": "multi behavior recommendation meta transfer graph", "visual_note": "行为图到矩阵再到元网络，竖虚线分区"}
+{"id": "109-01", "layout": "columns", "concepts": "medical graph city prescription modeling", "visual_note": "左侧图结构，中间方法，右栏集中展示结果"}
+{"id": "16-08", "layout": "parallel", "concepts": "visual reasoning reward advantage estimation", "visual_note": "上下路径以颜色区分奖励，底部嵌入曲线"}
+{"id": "169-08", "layout": "loop", "concepts": "visual question answering confidence evidence accumulation", "visual_note": "左侧样例，中间判断和回传，右侧证据池"}
+{"id": "169-10", "layout": "rows", "concepts": "chain of visual thought tool use comparison", "visual_note": "上排两种基线，下排用彩色词元展示联合推理"}
+{"id": "07-02", "layout": "rows", "concepts": "training inference missing modality pathology genomics", "visual_note": "按列对齐编码路径，下排弱化缺失模态"}
+{"id": "18-05", "layout": "flow", "concepts": "fMRI text token alignment multi task", "visual_note": "左侧信号进入上下模型，右侧输出多任务"}
+{"id": "16-09", "layout": "parallel", "concepts": "enzyme adapter protein language model mixture of experts", "visual_note": "两条主干横向并列，下路拆分专家"}
+{"id": "28-02", "layout": "stack", "concepts": "conditional diffusion metasurface topology", "visual_note": "上层三维分解，下层色块序列演示生成"}
+{"id": "28-03", "layout": "inset", "concepts": "diffusion transformer topology generation", "visual_note": "左边竖向主干，右侧放大单个模块"}
+{"id": "49-01", "layout": "poster", "concepts": "knowledge graph conversational recommendation", "visual_note": "上下流程串联图谱和对话，右下放柱图"}
+{"id": "59-01", "layout": "poster", "concepts": "ecommerce search gated multimodal fusion", "visual_note": "输入横排，下部三栏分色展开门控"}
+{"id": "40-01", "layout": "poster", "concepts": "medical entity prompting brain CT report generation", "visual_note": "左侧图像序列接中央文本生成，底排评测"}
+{"id": "65-01", "layout": "poster", "concepts": "hierarchical EEG encoding visual decoding", "visual_note": "深色横条分隔层级，右下曲线小图对比"}
+{"id": "69-01", "layout": "rows", "concepts": "AI research scientific workflow", "visual_note": "多条横向示例按任务配色，图标区分环节"}
+{"id": "70-01", "layout": "grid", "concepts": "patient record representation cohort discovery", "visual_note": "圆角小面板按分析任务分组，底排矩阵"}
+{"id": "71-01", "layout": "stack", "concepts": "cohort matching prediction explanation", "visual_note": "自上而下排流程与结果，下接解释区域"}
+{"id": "129-01", "layout": "grid", "concepts": "protein language model representation prediction generation", "visual_note": "左右分组复用蛋白和网络图标，底部横跨评测"}
+{"id": "129-02", "layout": "grid", "concepts": "protein structure function sequence translation", "visual_note": "四格同向排布，比较不同输入和输出"}
+{"id": "156-02", "layout": "columns", "concepts": "cohort sampling integration analysis", "visual_note": "左列人群图标和样本，右列纵向统计图"}
+{"id": "168-01", "layout": "grid", "concepts": "adaptive deep brain stimulation evaluation", "visual_note": "脑图和环图分置上方，下方对齐信号与点阵"}
+{"id": "147-01", "layout": "loop", "concepts": "CAD program review feedback correction", "visual_note": "中央代码对照，两侧零件图示反馈前后"}
+{"id": "147-02", "layout": "grid", "concepts": "CAD review data collection error feedback annotation", "visual_note": "四格分开采集、错误修改、标注与评测"}
+{"id": "147-04", "layout": "columns", "concepts": "CAD encoder review training stages", "visual_note": "三段重复视觉编码器，用连线标明监督来源"}
+{"id": "66-01", "layout": "columns", "concepts": "agent teacher intervention rollout advantage estimation", "visual_note": "左列分叉轨迹，中部公式映射，右列蒸馏"}
+{"id": "66-03", "layout": "grid", "concepts": "long horizon planning decision compression", "visual_note": "多栏上下比较决策粒度和性能曲线"}
+{"id": "66-04", "layout": "rows", "concepts": "agent skill annotation online self distillation", "visual_note": "上面预热，下面教师与学生之间画回路"}
+{"id": "67-01", "layout": "inset", "concepts": "key step selection self distillation trajectory", "visual_note": "左侧轨迹图例，右侧按阶段放大筛选过程"}
+{"id": "67-02", "layout": "rows", "concepts": "trajectory diagnosis stepwise reinforcement learning", "visual_note": "顶排冷启动，底排诊断与更新相连"}
+{"id": "67-04", "layout": "grid", "concepts": "multi perspective teacher credit assignment", "visual_note": "教师汇合后分栏对照信用与曲线"}
+{"id": "67-05", "layout": "columns", "concepts": "agent loop persistent consistency self distillation", "visual_note": "左侧交互回路，中层三行，右侧奖励汇总"}
+{"id": "67-06", "layout": "columns", "concepts": "GRPO warm start hindsight hidden state alignment", "visual_note": "三栏用相同边框划分预热、联合训练和对齐"}
+{"id": "67-07", "layout": "grid", "concepts": "group reflection policy self distillation", "visual_note": "左边轨迹分组，右边上下两段对照训练"}
+{"id": "134-01", "layout": "grid", "concepts": "agent action reflection policy update", "visual_note": "左列状态图对应右列文本案例，底排策略循环"}
+{"id": "134-02", "layout": "loop", "concepts": "environment belief policy update", "visual_note": "顶层环境和信念框互联，底部按行解释反思"}
+{"id": "152-01", "layout": "inset", "concepts": "hierarchical policy actor critic offline reinforcement learning", "visual_note": "主框上下拆分高低层，右上展示环境回路"}
+{"id": "152-02", "layout": "timeline", "concepts": "high level planner low level executor task decomposition", "visual_note": "纵向子任务对齐右侧编号指令，表情显示结果"}
+{"id": "36-01", "layout": "poster", "concepts": "hierarchical memory retrieval augmented generation", "visual_note": "上方分色记忆块，下方环形检索与更新"}
+{"id": "47-01", "layout": "poster", "concepts": "agent specialization collaborative initialization", "visual_note": "上半角色与分工示意，底部并列表格"}
+{"id": "53-01", "layout": "poster", "concepts": "automatic multi-agent system construction configuration", "visual_note": "顶部彩色阶段串联，下方树状团队与候选区"}
+{"id": "78-01", "layout": "poster", "concepts": "multi agent misinformation detection correction", "visual_note": "角色网络居中，两侧分区标示错误和纠正"}
+{"id": "79-01", "layout": "rows", "concepts": "vision language agents localization social graph", "visual_note": "上下两组网络快照配左右解释"}
+{"id": "80-01", "layout": "poster", "concepts": "multi agent hierarchical memory trajectory retrieval", "visual_note": "不同颜色的记忆层由竖向连接贯通"}
+{"id": "81-01", "layout": "columns", "concepts": "multi agent experience reuse task comparison", "visual_note": "三栏重复任务、团队和经验槽"}
+{"id": "83-01", "layout": "poster", "concepts": "trajectory analysis multi agent location prediction", "visual_note": "地图轨迹与预测案例分列，底部文字说明"}
+{"id": "151-01", "layout": "columns", "concepts": "expert agent task delegation", "visual_note": "顶部问题分派至四栏专家，用同色头像分组"}
+{"id": "151-02", "layout": "columns", "concepts": "expert alignment collaboration team scaling", "visual_note": "角色清单、协作关系与规模柱图并列"}
+{"id": "170-02", "layout": "loop", "concepts": "multi-agent video sampling mutual scoring peer review", "visual_note": "上排并行抽帧，下排交叉评分，淘汰后回到采样"}
+{"id": "170-05", "layout": "loop", "concepts": "dual memory tool creation experience evolution", "visual_note": "三条横带，正向执行与反向更新夹住两类记忆"}
+{"id": "29-01", "layout": "poster", "concepts": "multimodal graph retrieval agent dynamic memory", "visual_note": "右上双图网络映射，多组柱图放底部"}
+{"id": "61-01", "layout": "stack", "concepts": "survey writing dynamic planning retrieval", "visual_note": "提纲树配动态搜索轨迹，下方并列证据卡"}
+{"id": "120-01", "layout": "grid", "concepts": "retrieval augmented agent search pretraining", "visual_note": "上排遮挡预测，左下分阶段训练，右侧搜索案例"}
+{"id": "124-01", "layout": "grid", "concepts": "agent methodology benchmark application taxonomy", "visual_note": "四块分色目录，用图标压缩方法分类"}
+{"id": "124-02", "layout": "rows", "concepts": "agent security privacy social impact", "visual_note": "三条分类带，图标居中短标签在下"}
+{"id": "124-03", "layout": "columns", "concepts": "agent evaluation benchmark dataset tool taxonomy", "visual_note": "基准与工具左右分列，类别按行对应"}
+{"id": "125-01", "layout": "loop", "concepts": "web agent perception planning reasoning execution icons", "visual_note": "上下比较人工与代理操作，图标拆开感知到执行"}
+{"id": "125-02", "layout": "grid", "concepts": "webpage understanding perception reasoning action", "visual_note": "查询横跨顶部，网页解析和执行步骤分块"}
+{"id": "125-03", "layout": "columns", "concepts": "web agent data preparation staged training", "visual_note": "按列拆开预训练与微调，竖排状态箭头"}
+{"id": "130-01", "layout": "hub", "concepts": "scientific discovery human feedback experiments", "visual_note": "多个专家围绕调度核心，下排展开实验"}
+{"id": "130-02", "layout": "rows", "concepts": "scientific agent task roles application", "visual_note": "横向标题条分隔案例，中央排列角色清单"}
+{"id": "170-01", "layout": "loop", "concepts": "desktop GUI tool use loop detection reflection", "visual_note": "左工具组右反思模块，共用上方调度器，右栏列环境"}
+{"id": "170-04", "layout": "hub", "concepts": "shared memory evidence retrieval outline planning report writing", "visual_note": "共享记忆库居中，左右各有规划与写作回路"}
+{"id": "66-02", "layout": "columns", "concepts": "clinical evidence sequential diagnosis deferral", "visual_note": "三列对齐证据、推理过程和决策"}
+{"id": "66-08", "layout": "loop", "concepts": "molecular optimization agent multi turn rollout reward", "visual_note": "彩色轨迹横穿中心，策略更新箭头从下返回"}
+{"id": "66-09", "layout": "hub", "concepts": "fabric sensing smart home control human feedback", "visual_note": "房间图居中，周围分色框解释感知与控制"}
+{"id": "104-01", "layout": "pair", "concepts": "room expert training image goal navigation", "visual_note": "左右分开专家训练和导航，图像列接特征块"}
+{"id": "104-02", "layout": "inset", "concepts": "image goal room matching navigation", "visual_note": "大场景叠加位置标记，左侧候选图用虚线指向房间"}
+{"id": "135-01", "layout": "rows", "concepts": "forward backward task planning reasoning comparison", "visual_note": "正反两排以相反顺序展示合成步骤"}
+{"id": "135-02", "layout": "grid", "concepts": "subgoal decomposition planning feedback revision", "visual_note": "上方树状分解，下方横向比较修订前后"}
+{"id": "135-03", "layout": "tree", "concepts": "hierarchical resource dependency crafting route", "visual_note": "左侧彩色树干连至各行资源配方"}
+{"id": "170-03", "layout": "timeline", "concepts": "3D scene arrangement planning execution evaluation", "visual_note": "上方场景序列，下方分成规划、求解与校验"}
+{"id": "44-01", "layout": "poster", "concepts": "agent workflow graph generation evaluation", "visual_note": "多种团队拓扑并排，评测置于右下"}
+{"id": "66-05", "layout": "rows", "concepts": "agent interaction trajectory defense training", "visual_note": "采集循环置顶，下方两阶段训练用奖励色块串联"}
+{"id": "66-06", "layout": "pair", "concepts": "agent memory risk assessment safety", "visual_note": "左半记忆读写，右半上下对照优化阶段"}
+{"id": "67-03", "layout": "columns", "concepts": "agent safety rule evolution policy optimization", "visual_note": "中间演化规则，左右放环境与策略学习"}
+{"id": "77-01", "layout": "poster", "concepts": "agent safety evaluation feature identification", "visual_note": "上部按风险分层，下部头像网络与评估柱图对照"}
+{"id": "161-01", "layout": "pair", "concepts": "recommendation normal anomalous dialogue comparison", "visual_note": "左右两列聊天气泡，以颜色标记变化词"}
+{"id": "161-02", "layout": "flow", "concepts": "recommender robustness evaluation", "visual_note": "顶部统一提问，中间横向步骤，底边配图例"}
+{"id": "164-01", "layout": "tree", "concepts": "language model deployment safety taxonomy", "visual_note": "底部单一根节点展开彩色路径，顶部横列分类"}
+{"id": "164-02", "layout": "grid", "concepts": "agent tool memory interaction safety", "visual_note": "左侧角色图标纵排，右侧按组件分组"}
+{"id": "164-03", "layout": "hub", "concepts": "agent architecture memory tool evaluation", "visual_note": "中央组件嵌套框，外侧放评测与环境"}
+{"id": "164-08", "layout": "columns", "concepts": "environment interaction risk mitigation", "visual_note": "左列环境图标，中间动作分叉，右侧分色风险卡"}
+{"id": "21-01", "layout": "pair", "concepts": "vision language action robot subgoal prediction", "visual_note": "左侧重复时间块比较方法，右侧展示实际推理"}
+{"id": "21-02", "layout": "loop", "concepts": "VLA robot action generation hindsight foresight", "visual_note": "上历史帧下动作预测，右边放大联合专家"}
+{"id": "18-02", "layout": "parallel", "concepts": "latent student reward action prediction distillation", "visual_note": "上下对齐师生词元，右侧展开动作头"}
+{"id": "67-08", "layout": "grid", "concepts": "robot failure attribution tool improvement", "visual_note": "多块反馈环路居中，底部连续机器人帧"}
+{"id": "67-09", "layout": "grid", "concepts": "robot simulator trajectory policy training", "visual_note": "左列场景构建，右侧四块流程，底部应用条"}
+{"id": "23-01", "layout": "parallel", "concepts": "action anticipation two-stream interaction verb noun", "visual_note": "动词与名词路径上下对齐，交互点单独跨接"}
+{"id": "23-02", "layout": "rows", "concepts": "visual prompt verb noun prototypes", "visual_note": "上排图文编码，下排聚类和原型生成"}
+{"id": "V01-123", "layout": "inset", "concepts": "PAR-VLA architecture palette", "visual_note": "整图居中，配色样本和色值置于下方"}
+{"id": "V01-008", "layout": "inset", "concepts": "cross attention two decoders", "visual_note": "左侧局部框选跨支路注意力，右侧引文强调"}
+{"id": "V01-017", "layout": "inset", "concepts": "visual feature encoder frame history", "visual_note": "左端突出视频帧输入，旁边保留邻接编码块"}
+{"id": "V01-022", "layout": "inset", "concepts": "verb decoder attention", "visual_note": "放大动词通路并弱化其他模块，右配短引文"}
+{"id": "V01-027", "layout": "inset", "concepts": "joint prediction head noun verb", "visual_note": "上下对齐两个预测头，右侧并列输出说明"}
+{"id": "V01-060", "layout": "inset", "concepts": "prototype encoder verb noun", "visual_note": "缩略全图标出双路编码位置，关键短语高亮"}
+{"id": "V01-063", "layout": "pair", "concepts": "visual tokens text prompt alignment", "visual_note": "左边原图局部，右边单独列图文对齐机制"}
+{"id": "V01-069", "layout": "pair", "concepts": "grouped class prototypes clustering", "visual_note": "左侧全图定位，右侧两行平行聚类"}
+{"id": "V01-079", "layout": "inset", "concepts": "observed feature prototype selection", "visual_note": "突出从观测帧到原型的局部箭头"}
+{"id": "V01-085", "layout": "inset", "concepts": "temporal positional encoding multi head attention", "visual_note": "时间编码张量与注意力层同框，引文置右"}
+{"id": "V01-091", "layout": "inset", "concepts": "noun decoder feature sequence", "visual_note": "左侧框选名词通路，右侧文字解释特征"}
+{"id": "V01-093", "layout": "inset", "concepts": "branch merge matrix addition", "visual_note": "加号放在支路交点，旁边对照论文段落"}
+{"id": "V01-099", "layout": "inset", "concepts": "noun features verb decoder cross attention", "visual_note": "沿彩色路径追踪名词线索到动词头"}
+{"id": "11-01", "layout": "parallel", "concepts": "RGB thermal infrared temporal fusion dynamic query", "visual_note": "上排双路融合，下排分色放大两个模块"}
+{"id": "12-03", "layout": "rows", "concepts": "cooperative vehicle selection map feature fusion", "visual_note": "上方选择车辆，下方多路特征经交叉注意力汇合"}
+{"id": "16-05", "layout": "columns", "concepts": "RGB event graph multimodal dataset encoder", "visual_note": "左侧构图、中间问答卡、右侧双编码器"}
+{"id": "16-07", "layout": "flow", "concepts": "multiview 3D point cloud spatial clustering", "visual_note": "竖排多视图依次变成格点、点云与语言输入"}
+{"id": "17-01", "layout": "columns", "concepts": "remote sensing spectral spatial prompt fusion classification", "visual_note": "多源输入并排进入提示矩阵，右框细分微调"}
+{"id": "74-01", "layout": "poster", "concepts": "3D gaussian context compression", "visual_note": "分层说明高斯参数和编码器，彩色球体对应码流"}
+{"id": "84-01", "layout": "poster", "concepts": "image point cloud registration adaptive matching", "visual_note": "上下两级分色背景对齐图像与点云特征"}
+{"id": "87-02", "layout": "poster", "concepts": "point cloud self supervised structural encoding", "visual_note": "按行分开点云样本、编码与内部算子"}
+{"id": "97-01", "layout": "poster", "concepts": "dynamic 3D gaussian motion trajectory spline", "visual_note": "中央轨迹曲线与两侧输入和输出帧对应"}
+{"id": "98-01", "layout": "poster", "concepts": "global local motion decomposition dynamic gaussian", "visual_note": "主流程以浅色框分组，下方展示多帧差异"}
+{"id": "169-11", "layout": "columns", "concepts": "fine grained visual recognition uncertainty reranking", "visual_note": "左右两个系统之间用分数柱和不确定性连接"}
+{"id": "26-01", "layout": "inset", "concepts": "compressed sensing repeated multistage reconstruction backbone", "visual_note": "顶部重复块与下方细节按色匹配"}
+{"id": "12-02", "layout": "pair", "concepts": "retrieval dataset distillation unified denoising", "visual_note": "左右分开蒸馏与去噪，模型下方附分布图"}
+{"id": "05-02", "layout": "columns", "concepts": "video inpainting diffusion transformer expert sampling", "visual_note": "原图与遮罩跨列复用，训练和采样分区"}
+{"id": "18-01", "layout": "rows", "concepts": "video diffusion motion token selection", "visual_note": "上层帧带，中间选择器，底部斜纹指示剔除"}
+{"id": "24-01", "layout": "rows", "concepts": "latent query grounding segmentation alignment", "visual_note": "对齐多种查询路径，右侧逐行并列分割效果"}
+{"id": "24-02", "layout": "rows", "concepts": "interpretable reasoning segmentation mask", "visual_note": "上排推理到分割，下排放大词元映射和解码"}
+{"id": "24-03", "layout": "flow", "concepts": "codebook concept tokens mask head", "visual_note": "色块逐级通过算子，末端分成两路预测"}
+{"id": "25-01", "layout": "columns", "concepts": "scene graph feature decoupling iterative refinement", "visual_note": "图文输入到两路特征，中部交互，右栏迭代"}
+{"id": "25-02", "layout": "rows", "concepts": "open vocabulary scene graph baseline comparison", "visual_note": "上下基线对照，末端节点用叉勾标注关系"}
+{"id": "06-02", "layout": "parallel", "concepts": "video retrieval frame clip attention inset branch", "visual_note": "帧、片段、文本横向对齐，右列分解采样与注意力"}
+{"id": "06-03", "layout": "columns", "concepts": "text video retrieval failure example comparison", "visual_note": "左列用红绿框比较检索帧，右侧两种学习方案"}
+{"id": "V04-096", "layout": "inset", "concepts": "video retrieval architecture palette", "visual_note": "全图下放六个带色值的色点"}
+{"id": "V04-007", "layout": "inset", "concepts": "retrieval text query input", "visual_note": "局部保留文本输入列，其余淡化"}
+{"id": "V04-011", "layout": "inset", "concepts": "video input frame branch features", "visual_note": "左侧高亮视频与帧级特征，右侧解释"}
+{"id": "V04-025", "layout": "pair", "concepts": "local similarity retrieval failure", "visual_note": "左图展示模型位置，右图并排放检索反例"}
+{"id": "V04-035", "layout": "pair", "concepts": "multiple instance learning matching", "visual_note": "主图配独立漏斗式匹配小图"}
+{"id": "V04-048", "layout": "pair", "concepts": "global modeling before matching", "visual_note": "淡化主图并强调右侧全局匹配模块"}
+{"id": "V04-055", "layout": "pair", "concepts": "global semantic registers generation", "visual_note": "左侧色条定位嵌入，右侧缩略图保留上下文"}
+{"id": "V04-057", "layout": "pair", "concepts": "initial register sampling", "visual_note": "左侧选中竖列，右侧复现完整采样链"}
+{"id": "V04-060", "layout": "pair", "concepts": "truncated diffusion module", "visual_note": "用淡青底强调扩散步骤，保留全局定位"}
+{"id": "V04-063", "layout": "pair", "concepts": "optimal global registers", "visual_note": "全局寄存器置顶，与初始行纵向对照"}
+{"id": "V04-067", "layout": "graph", "concepts": "text semantic structure learning", "visual_note": "局部放大词节点间的虚实连接"}
+{"id": "V04-071", "layout": "inset", "concepts": "textual perturbation sampler", "visual_note": "并排展示采样模块与扰动后的语义图"}
+{"id": "V04-077", "layout": "inset", "concepts": "asymmetric attention mask", "visual_note": "右侧分块矩阵放大可见区域，左侧定位模块"}
+{"id": "V04-081", "layout": "pair", "concepts": "query embeddings dual similarity", "visual_note": "两条输入在乘积点汇合，配右侧公式"}
+{"id": "38-01", "layout": "poster", "concepts": "lifelong person reidentification prototype alignment", "visual_note": "分层画出行人样本与原型，底部圆图对比"}
+{"id": "43-01", "layout": "poster", "concepts": "backward compatible reidentification retrieval", "visual_note": "多条行人特征流程上下对齐，锁标志标示冻结"}
+{"id": "57-01", "layout": "poster", "concepts": "representative image text token prompt mining", "visual_note": "左侧编码，中央词元提取，右下嵌入云图"}
+{"id": "60-01", "layout": "poster", "concepts": "long tail vision language dynamic prompt routing", "visual_note": "多行路由链下接分布与柱图"}
+{"id": "62-01", "layout": "poster", "concepts": "CLIP sample separation defense", "visual_note": "上部并行路径，下方分面展示散点和曲线"}
+{"id": "75-01", "layout": "poster", "concepts": "semi supervised person reidentification prototype evolution", "visual_note": "上层行人框架，下层多时期原型分布"}
+{"id": "94-01", "layout": "grid", "concepts": "multimodal forgery image detection benchmark", "visual_note": "环形分类图、样本拼图和雷达图并排"}
+{"id": "63-01", "layout": "poster", "concepts": "referring expression segmentation disentanglement", "visual_note": "竖向分开编码和解码，底部颜色对应模块"}
+{"id": "64-01", "layout": "rows", "concepts": "unpaired image dehazing frequency diffusion", "visual_note": "输入输出图对齐，不同频段沿横向展示"}
+{"id": "46-01", "layout": "poster", "concepts": "story character customization visual consistency", "visual_note": "上面按行对照连续场景，下面放生成细节"}
+{"id": "58-01", "layout": "poster", "concepts": "multiple choice visual option generation semantic consistency", "visual_note": "按列分色步骤，复用题目卡片与小图"}
+{"id": "73-01", "layout": "poster", "concepts": "streaming video understanding realtime", "visual_note": "顶端胶片带对齐下方时序和注意力热图"}
+{"id": "90-01", "layout": "flow", "concepts": "video language alignment spatiotemporal graph transformer", "visual_note": "左端堆叠帧，中间时空块，右端两级图对齐"}
+{"id": "91-01", "layout": "grid", "concepts": "partial video retrieval text suppression", "visual_note": "四格比较检索策略，用虚线突出关键片段"}
+{"id": "101-01", "layout": "flow", "concepts": "spatiotemporal experts zero shot action recognition", "visual_note": "从帧块分解到多条专家路径，底部补局部图"}
+{"id": "128-01", "layout": "columns", "concepts": "video anomaly reasoning perception cognition", "visual_note": "两阶段并排，底部用颜色链说明推理步骤"}
+{"id": "128-02", "layout": "grid", "concepts": "video anomaly taxonomy chain of thought training", "visual_note": "圆形分类树、推理气泡和雷达图拼排"}
+{"id": "128-03", "layout": "columns", "concepts": "reasoning instruction tuning weakly supervised reinforcement learning", "visual_note": "左列样例，右侧按环节拆开奖励和损失"}
+{"id": "128-04", "layout": "grid", "concepts": "frame caption global local perception video reasoning", "visual_note": "六格以编号和浅色区分感知与推理"}
+{"id": "169-04", "layout": "inset", "concepts": "video token compression optimal transport", "visual_note": "两层帧内帧间聚合，右侧用代价矩阵解释匹配"}
+{"id": "82-01", "layout": "poster", "concepts": "visual prompt object detection transformation", "visual_note": "两列变换配不同底色，下方并排样本阵列"}
+{"id": "85-01", "layout": "poster", "concepts": "exemplar free incremental detection task arithmetic", "visual_note": "顶底两排检测结果夹住模型和向量图"}
+{"id": "86-01", "layout": "poster", "concepts": "source free occlusion aware segmentation", "visual_note": "流程下方按行对照可见区域与掩码"}
+{"id": "95-01", "layout": "parallel", "concepts": "infrared visible detection decoupled transformer", "visual_note": "左侧冷暖两组分层特征并入右端长序列"}
+{"id": "123-01", "layout": "flow", "concepts": "remote sensing continual multimodal perception", "visual_note": "多时期图像入双路编码器，右边分出三个任务"}
+{"id": "123-02", "layout": "columns", "concepts": "incremental classification segmentation captioning", "visual_note": "上方三列任务对照，下方展示增量样例"}
+{"id": "123-03", "layout": "flow", "concepts": "remote sensing pixel fusion text constraint", "visual_note": "上下预测合并成条形向量，右侧叠加文字约束"}
+{"id": "165-01", "layout": "inset", "concepts": "medical imaging masked pretraining state space", "visual_note": "上排体素由大变小再恢复，下排解剖状态空间"}
+{"id": "165-02", "layout": "columns", "concepts": "mask tokens selective state space interpolation", "visual_note": "三列共用编码器解码器轮廓，比较词元补插"}
+{"id": "165-03", "layout": "timeline", "concepts": "hybrid encoder 3D consistency", "visual_note": "四幅等距层片依序展示错误路径和修正"}
+{"id": "169-02", "layout": "columns", "concepts": "incremental object detection task grouping adapter consolidation", "visual_note": "任务箭头跨过顶行，底部放大组内合并，推理单列"}
+{"id": "169-05", "layout": "parallel", "concepts": "RGB thermal infrared tracking text guided cross attention", "visual_note": "上下双路共享中央文本，右端汇合预测"}
+{"id": "169-09", "layout": "rows", "concepts": "visual reinforcement finetuning few shot recognition", "visual_note": "横条比较两种微调，第三行分列下游应用"}
+{"id": "10-01", "layout": "flow", "concepts": "global local semantic bidirectional verification", "visual_note": "图文特征平行输入，中间双向交叉，末端多头"}
+{"id": "10-02", "layout": "stack", "concepts": "image caption manipulation detection global local fusion", "visual_note": "顶部篡改示例，中间两行对照，底部展开局部"}
+{"id": "10-03", "layout": "parallel", "concepts": "multi label shallow deep fusion cross attention", "visual_note": "上蓝下黄两路在中央交叉，右侧按层输出"}
+{"id": "V02-099", "layout": "inset", "concepts": "multimodal forgery localization palette", "visual_note": "框架全貌居中，下方圆点展示配色"}
+{"id": "V02-008", "layout": "inset", "concepts": "image caption encoding", "visual_note": "左侧突出文字和图像双路入口，右侧短引文"}
+{"id": "V02-045", "layout": "inset", "concepts": "local semantic parsing binary mask", "visual_note": "语义色块映射二值矩阵，原文关键词高亮"}
+{"id": "V02-049", "layout": "inset", "concepts": "mask label alignment", "visual_note": "色块上下配对，右侧给出原文定位"}
+{"id": "V02-059", "layout": "inset", "concepts": "text query cross modal verification", "visual_note": "按列对齐词元，突出文字发起的验证"}
+{"id": "V02-063", "layout": "inset", "concepts": "image query cross modal verification", "visual_note": "左侧复用完整验证链，右侧高亮图像查询"}
+{"id": "V02-069", "layout": "pair", "concepts": "shallow deep multi label fusion", "visual_note": "同图定位浅层与深层融合，右边引文对照"}
+{"id": "V02-075", "layout": "inset", "concepts": "hierarchical aggregation binary classification", "visual_note": "连接聚合向量与二分类框，旁支淡化"}
+{"id": "V02-077", "layout": "inset", "concepts": "multi class prediction output", "visual_note": "保留多路输出头，着重标出分类支路"}
+{"id": "V02-087", "layout": "pair", "concepts": "token tampering detection head", "visual_note": "检测分支局部框选，右侧与结果表并列"}
+{"id": "22-01", "layout": "columns", "concepts": "object direction extraction multimodal intervention", "visual_note": "宽栏提取方向，右栏在推理路径标出干预位置"}
+{"id": "22-02", "layout": "inset", "concepts": "vision language decoding prefill intervention", "visual_note": "左边解码器竖排，右边用两条放大线对比缓存"}
+{"id": "V03-108", "layout": "inset", "concepts": "intervention framework palette", "visual_note": "两阶段全图下方配四枚色样"}
+{"id": "V03-011", "layout": "inset", "concepts": "baseline downstream decoding", "visual_note": "突出下游解码方框，旁注对应原文"}
+{"id": "V03-017", "layout": "pair", "concepts": "decoding time intervention generation", "visual_note": "左列定位整图，右列展示生成时词元修改"}
+{"id": "V03-043", "layout": "inset", "concepts": "multimodal key value cache intervention", "visual_note": "框选缓存格点和替换路径，配文字高亮"}
+{"id": "V03-050", "layout": "inset", "concepts": "visual contrast prompt object background", "visual_note": "正负图像对照并列输入，后接解码层"}
+{"id": "V03-053", "layout": "inset", "concepts": "textual contrast prompt context", "visual_note": "用两张提示卡区分正例与上下文"}
+{"id": "V03-059", "layout": "inset", "concepts": "visual text direction extraction", "visual_note": "双层方向向量对齐，以引文解释差分"}
+{"id": "V03-063", "layout": "inset", "concepts": "multimodal prefill input", "visual_note": "图像和问题合框，突出进入模型的位置"}
+{"id": "V03-069", "layout": "pair", "concepts": "visual key cache intervention", "visual_note": "缓存模块旁附注意力分布柱图"}
+{"id": "V03-073", "layout": "pair", "concepts": "visual value cache intervention", "visual_note": "左侧键值区域配右侧正负柱图"}
+{"id": "V03-079", "layout": "inset", "concepts": "enhanced cache decoding output", "visual_note": "突出最终缓存与输出框，文字解释下游作用"}
+{"id": "32-01", "layout": "poster", "concepts": "semantic retrieval multimodal relation extraction", "visual_note": "顶部矩阵与样本，底部两列例子和柱图"}
+{"id": "35-01", "layout": "poster", "concepts": "mixture of experts multimodal entity linking", "visual_note": "专家分块与数据表上下排布，下方散点成组"}
+{"id": "37-01", "layout": "poster", "concepts": "missing visual modality entity alignment", "visual_note": "图文编码分路，上下排列消融和散点"}
+{"id": "52-01", "layout": "poster", "concepts": "zero shot cross lingual named entity recognition", "visual_note": "上层实体对齐，底部两列文本案例并读"}
+{"id": "55-01", "layout": "poster", "concepts": "structure alignment knowledge graph completion", "visual_note": "左右多层分组，结构示例与文本指令对应"}
+{"id": "34-01", "layout": "poster", "concepts": "autoregressive reward representation editing", "visual_note": "两栏流程对应两幅趋势曲线，斜线提示重点"}
+{"id": "39-01", "layout": "poster", "concepts": "generative retrieval semantic identifiers", "visual_note": "横向构建编码，底部配分解柱图"}
+{"id": "45-01", "layout": "poster", "concepts": "missing modality self distillation cross attention sentiment", "visual_note": "顶排输入与注意力，底部按列拆分自蒸馏"}
+{"id": "56-01", "layout": "poster", "concepts": "personalized multi hop reasoning explicit implicit memory", "visual_note": "上半用户案例，下半多列记忆结构与连线"}
+{"id": "89-01", "layout": "columns", "concepts": "retrieval augmented generation noise synthesis", "visual_note": "三个步骤各自成框，样本卡沿箭头串联"}
+{"id": "105-01", "layout": "rows", "concepts": "multi hop QA knowledge editing fact conflict", "visual_note": "同一问题下分行比较记忆与答案，勾叉区分结果"}
+{"id": "105-02", "layout": "columns", "concepts": "dynamic knowledge graph editing multi hop QA", "visual_note": "左栏编辑事实，中间小图连接右侧问题链"}
+{"id": "110-01", "layout": "parallel", "concepts": "multimodal RAG watermark authorization", "visual_note": "共享知识库居中，绿红两路分开授权与检测"}
+{"id": "110-02", "layout": "columns", "concepts": "text multimodal retrieval watermark propagation", "visual_note": "分三栏展示传播、分布变化与验证路径"}
+{"id": "110-03", "layout": "grid", "concepts": "watermark injection verification multimodal knowledge", "visual_note": "两列注入与验证，两行比较不同水印"}
+{"id": "113-01", "layout": "rows", "concepts": "language model dense retriever training", "visual_note": "上排训练总览，底部两组例子逐步解释"}
+{"id": "114-01", "layout": "poster", "concepts": "reasoning chain ranking evidence retrieval", "visual_note": "多段推理文本配箭头标记，底部补小流程"}
+{"id": "115-01", "layout": "rows", "concepts": "multimodal RAG privacy evaluation", "visual_note": "上方图像扰动和推理，下方反事实遮罩选择"}
+{"id": "116-02", "layout": "grid", "concepts": "standard retrieval vs graph retrieval association", "visual_note": "两列对照检索路径，按行对齐证据和实体"}
+{"id": "116-03", "layout": "columns", "concepts": "graph RAG benchmark task complexity evaluation", "visual_note": "左边六步构造，右侧色块任务与图标评估"}
+{"id": "119-01", "layout": "stack", "concepts": "clue anchoring evidence relevance reasoning", "visual_note": "在问题卡下方逐层插入证据对比和答案"}
+{"id": "119-02", "layout": "grid", "concepts": "knowledge reasoning exploration optimization", "visual_note": "上下两区各含双列路径，统一图标表示实体"}
+{"id": "127-01", "layout": "rows", "concepts": "dense retrieval vs reasoning before retrieval", "visual_note": "同一问题下堆叠失败与成功例子，勾叉区分"}
+{"id": "127-02", "layout": "pair", "concepts": "query construction dense retriever training", "visual_note": "左列说明检索任务，右侧正负样本和分布对应"}
+{"id": "141-01", "layout": "rows", "concepts": "patent matching memory graph comparison", "visual_note": "上层直接匹配，下层图搜索，右侧柱图对照"}
+{"id": "141-02", "layout": "grid", "concepts": "patent memory graph construction retrieval matching", "visual_note": "上排两张图展示检索和匹配，下排接案例"}
+{"id": "144-01", "layout": "columns", "concepts": "multi hop QA critique generation iterative reasoning", "visual_note": "三栏依序拆开训练、生成、迭代，各附实例"}
+{"id": "144-02", "layout": "pair", "concepts": "iterative retrieval self critique guided question decomposition", "visual_note": "左边纵向检索，右边用扇形引线展开搜索节点"}
+{"id": "148-01", "layout": "rows", "concepts": "text knowledge graph fact verification", "visual_note": "三条路径固定问题和判定位置，中间替换模块"}
+{"id": "148-02", "layout": "grid", "concepts": "pseudo graph evidence retrieval fact checking", "visual_note": "上方生成描述，下方并列子图检索和结论"}
+{"id": "158-01", "layout": "pair", "concepts": "temporal reasoning structured explanation", "visual_note": "左侧问题卡，右侧上下对照有无解释"}
+{"id": "158-02", "layout": "grid", "concepts": "temporal knowledge graph reasoning dataset generation", "visual_note": "编号栏贯穿生成、解释、质控和负例构建"}
+{"id": "158-03", "layout": "flow", "concepts": "temporal graph encoder adapter language model", "visual_note": "下方图谱编码，上方适配器接入语言模型"}
+{"id": "107-02", "layout": "columns", "concepts": "risk perception reasoning evaluation", "visual_note": "左边长文本样本，右侧分栏标出审查与判断"}
+{"id": "108-01", "layout": "poster", "concepts": "reasoning code task synthesis complexity", "visual_note": "上下分块样例，右侧漏斗展示数据筛选"}
+{"id": "118-01", "layout": "columns", "concepts": "multimodal reasoning dataset quality evaluation", "visual_note": "三阶段竖栏分开构造、评估和总结"}
+{"id": "118-03", "layout": "columns", "concepts": "multidisciplinary tasks input taxonomy", "visual_note": "四类任务并排，同一行图标标注输入形式"}
+{"id": "118-04", "layout": "columns", "concepts": "multimodal reasoning evaluation model comparison", "visual_note": "任务图标、判断流程和散点图横排"}
+{"id": "118-07", "layout": "pair", "concepts": "spatial reasoning localization bias error", "visual_note": "左侧问题与推理文本高亮，右列列举错误位置"}
+{"id": "131-01", "layout": "pair", "concepts": "reasoning models training comparison", "visual_note": "两列左右对称，中央依次列出比较维度"}
+{"id": "131-02", "layout": "hub", "concepts": "slow thinking reinforcement learning reward self improvement", "visual_note": "推理模型居中，五种策略沿圆周排列"}
+{"id": "131-03", "layout": "columns", "concepts": "reasoning task technique paradigm", "visual_note": "任务饼图、方案色带和推理步骤横向对应"}
+{"id": "133-01", "layout": "rows", "concepts": "error exposure supervised finetuning", "visual_note": "上排构造错误，下排教师纠正，文字与角色并列"}
+{"id": "133-02", "layout": "stack", "concepts": "error induced reasoning correction", "visual_note": "竖排题目与反馈示例，配两组正误柱图"}
+{"id": "121-01", "layout": "rows", "concepts": "rule reward cold start reinforcement learning", "visual_note": "三行对照训练路线，相同模型复用图标"}
+{"id": "121-02", "layout": "grid", "concepts": "language model post training data applications", "visual_note": "上排技术和数据分栏，下排应用图标成组"}
+{"id": "121-03", "layout": "timeline", "concepts": "supervised fine tuning reinforcement reasoning stages", "visual_note": "水平虚线贯穿四个里程碑，方法列在上下"}
+{"id": "121-05", "layout": "flow", "concepts": "pretrained language model adaptation fine tuning", "visual_note": "双输入路径在微调处汇合，彩线指向任务"}
+{"id": "121-06", "layout": "timeline", "concepts": "instruction dataset construction tuning", "visual_note": "顶边两阶段标尺，底下样本和模型图标串联"}
+{"id": "121-07", "layout": "pair", "concepts": "prefix tuning prompt tuning comparison", "visual_note": "左右对照两个虚线框，强调前缀插入位置"}
+{"id": "121-08", "layout": "rows", "concepts": "supervised vs reinforcement finetuning training", "visual_note": "上下两行用采样和反馈路径区分训练"}
+{"id": "121-09", "layout": "rows", "concepts": "online offline learning data update", "visual_note": "虚线分隔两行，在线路径从预测返回更新"}
+{"id": "121-10", "layout": "parallel", "concepts": "human vs AI feedback reinforcement learning", "visual_note": "共用输入输出后分岔，头像区分反馈来源"}
+{"id": "121-11", "layout": "rows", "concepts": "reward modeling policy optimization human feedback", "visual_note": "两排共享模型图标，右侧公式分别描述目标"}
+{"id": "126-01", "layout": "grid", "concepts": "efficient language model training assessment", "visual_note": "按技术、数据、模型和评估分区，图标附短标签"}
+{"id": "145-01", "layout": "stack", "concepts": "instruction preference pair constraint scoring", "visual_note": "上下对齐输入、两种回答及逐项偏好解释"}
+{"id": "145-02", "layout": "grid", "concepts": "dialogue generation preference evaluation negative sampling", "visual_note": "上排对话构造，下排左右表格对照正反选择"}
+{"id": "146-01", "layout": "inset", "concepts": "toxicity detection knowledge editing", "visual_note": "上层主流程分叉，下层放大检测和编辑子层"}
+{"id": "164-05", "layout": "hub", "concepts": "deployment evaluation robustness fairness privacy", "visual_note": "中心评测矩阵，外缘气泡列举场景"}
+{"id": "164-06", "layout": "stack", "concepts": "pretraining finetuning alignment model risk", "visual_note": "按阶段竖排模型与风险，最下方示例对照"}
+{"id": "164-07", "layout": "pair", "concepts": "language model unlearning parameter editing intervention", "visual_note": "双栏对照参数与外部干预，底部横排风险主题"}

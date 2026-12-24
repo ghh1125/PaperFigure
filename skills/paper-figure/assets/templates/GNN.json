@@ -1,0 +1,131 @@
+{
+  "title": "Message passing with a self connection",
+  "width": 1000,
+  "height": 365,
+  "font": 31,
+  "references": [
+    "138-02",
+    "166-05"
+  ],
+  "nodes": [
+    {
+      "id": "graph",
+      "box": [
+        14,
+        89,
+        196,
+        156
+      ],
+      "label": "Graph",
+      "tone": "ink",
+      "symbol": "graph"
+    },
+    {
+      "id": "sample",
+      "box": [
+        275,
+        89,
+        215,
+        156
+      ],
+      "label": "Neighbors",
+      "tone": "blue",
+      "symbol": "neighbors"
+    },
+    {
+      "id": "pool",
+      "box": [
+        555,
+        89,
+        213,
+        156
+      ],
+      "label": "Aggregate",
+      "tone": "teal",
+      "symbol": "aggregate"
+    },
+    {
+      "id": "state",
+      "box": [
+        828,
+        89,
+        158,
+        156
+      ],
+      "label": "Update",
+      "tone": "plum",
+      "symbol": "matrix"
+    },
+    {
+      "id": "self",
+      "box": [
+        315,
+        7,
+        368,
+        39
+      ],
+      "label": "Target features",
+      "tone": "ink",
+      "role": "note"
+    },
+    {
+      "id": "hop",
+      "box": [
+        500,
+        306,
+        255,
+        49
+      ],
+      "label": "Next layer",
+      "tone": "red",
+      "role": "note"
+    }
+  ],
+  "edges": [
+    {
+      "from": "graph",
+      "to": "sample",
+      "kind": "data"
+    },
+    {
+      "from": "sample",
+      "to": "pool",
+      "kind": "data"
+    },
+    {
+      "from": "pool",
+      "to": "state",
+      "kind": "data"
+    },
+    {
+      "from": "graph:T",
+      "to": "state:T",
+      "kind": "data",
+      "via": [
+        [
+          112,
+          56
+        ],
+        [
+          907,
+          56
+        ]
+      ]
+    },
+    {
+      "from": "state:B",
+      "to": "sample:B",
+      "kind": "feedback",
+      "via": [
+        [
+          907,
+          297
+        ],
+        [
+          382.5,
+          297
+        ]
+      ]
+    }
+  ]
+}

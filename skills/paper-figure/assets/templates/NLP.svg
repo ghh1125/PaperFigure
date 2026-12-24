@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="85mm" height="39.95mm">
+<title>Retrieval-augmented generation with reranking</title>
+<rect width="1000" height="470" fill="white"/>
+<g id="edge-0"><title>query to retrieve (data)</title>
+<polyline points="167,296.5 188,296.5 188,323 199,323" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M210 323 L194 331 L194 315 Z" fill="#354962"/></g>
+<g id="edge-1"><title>corpus to retrieve (data)</title>
+<polyline points="306,186 306,240" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M306 251 L298 235 L314 235 Z" fill="#354962"/></g>
+<g id="edge-2"><title>retrieve to rank (data)</title>
+<polyline points="402,323 446,323" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M457 323 L441 331 L441 315 Z" fill="#354962"/></g>
+<g id="edge-3"><title>rank to llm (data)</title>
+<polyline points="649,323 684,323 684,296.5 705,296.5" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M716 296.5 L700 304.5 L700 288.5 Z" fill="#354962"/></g>
+<g id="edge-4"><title>llm to answer (data)</title>
+<polyline points="829,334 829,382" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M829 393 L821 377 L837 377 Z" fill="#354962"/></g>
+<g id="edge-5"><title>query to llm (data)</title>
+<polyline points="88.5,187 88.5,27 829,27 829,173" fill="none" stroke="#354962" stroke-width="4" stroke-linejoin="round"/>
+<path d="M829 184 L821 168 L837 168 Z" fill="#354962"/></g>
+<g id="query">
+<rect x="10" y="187" width="157" height="146" rx="15" fill="#F0F4F8" stroke="#354962" stroke-width="2.6"/>
+<g transform="translate(22.5 203.675)"><path d="M19 5 H113 V42 H56 L36 57 V42 H19 Z" fill="white" stroke="#354962" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M35 18 h60 M35 29 h42" fill="none" stroke="#354962" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></g>
+<text x="88.5" y="309.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#354962">Query</text>
+</g>
+<g id="corpus">
+<rect x="210" y="54" width="192" height="132" rx="15" fill="#E5F6F2" stroke="#006E69" stroke-width="2.6"/>
+<g transform="translate(240 63.675)"><rect x="34" y="3" width="43" height="46" rx="4" fill="white" stroke="#006E69" stroke-width="2.8"/><path d="M44 16 h22 m-22 10 h22 m-22 10 h13" fill="none" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><rect x="44" y="8" width="43" height="46" rx="4" fill="white" stroke="#006E69" stroke-width="2.8"/><path d="M54 21 h22 m-22 10 h22 m-22 10 h13" fill="none" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><rect x="54" y="13" width="43" height="46" rx="4" fill="white" stroke="#006E69" stroke-width="2.8"/><path d="M64 26 h22 m-22 10 h22 m-22 10 h13" fill="none" stroke="#006E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></g>
+<text x="306" y="169.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#006E69">Corpus</text>
+</g>
+<g id="retrieve">
+<rect x="210" y="251" width="192" height="144" rx="15" fill="#ECF3FF" stroke="#2755A6" stroke-width="2.6"/>
+<g transform="translate(240 266.675)"><circle cx="57.00" cy="25.00" r="20" fill="white" stroke="#2755A6" stroke-width="3"/><path d="M72 40 L92 57" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/><path d="M48 22 h18 M48 30 h11" fill="none" stroke="#2755A6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></g>
+<text x="306" y="372.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#2755A6">Retrieve</text>
+</g>
+<g id="rank">
+<rect x="457" y="251" width="192" height="144" rx="15" fill="#F6EFFB" stroke="#724190" stroke-width="2.6"/>
+<g transform="translate(487 266.675)"><rect x="19" y="5" width="92" height="12" rx="3" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="19" y="25" width="76" height="12" rx="3" fill="#724190" stroke="#724190" stroke-width="2.8"/><rect x="19" y="45" width="42" height="12" rx="3" fill="white" stroke="#724190" stroke-width="2.8"/></g>
+<text x="553" y="372.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#724190">Rerank</text>
+</g>
+<g id="llm">
+<rect x="716" y="184" width="226" height="150" rx="15" fill="#FFF4DE" stroke="#995108" stroke-width="2.6"/>
+<g transform="translate(763 202.675)"><path d="M28 20 L66 10 L104 20" fill="none" stroke="#995108" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 42 L66 10 L104 42" fill="none" stroke="#995108" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 20 L66 31 L104 20" fill="none" stroke="#995108" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 42 L66 31 L104 42" fill="none" stroke="#995108" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 20 L66 52 L104 20" fill="none" stroke="#995108" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M28 42 L66 52 L104 42" fill="none" stroke="#995108" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><circle cx="28.00" cy="20.00" r="7" fill="white" stroke="#995108" stroke-width="3"/><circle cx="28.00" cy="42.00" r="7" fill="white" stroke="#995108" stroke-width="3"/><circle cx="104.00" cy="20.00" r="7" fill="white" stroke="#995108" stroke-width="3"/><circle cx="104.00" cy="42.00" r="7" fill="white" stroke="#995108" stroke-width="3"/><circle cx="66.00" cy="10.00" r="7" fill="#995108" stroke="#995108" stroke-width="3"/><circle cx="66.00" cy="31.00" r="7" fill="#995108" stroke="#995108" stroke-width="3"/><circle cx="66.00" cy="52.00" r="7" fill="#995108" stroke="#995108" stroke-width="3"/></g>
+<text x="829" y="308.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#995108">Generate</text>
+</g>
+<g id="answer">
+<rect x="716" y="393" width="226" height="61" rx="15" fill="#FFF4DE" stroke="#995108" stroke-width="2.6"/>
+<text x="829" y="434.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#995108">Answer</text>
+</g>
+<g id="passage">
+<text x="614" y="98.04" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="31" fill="#354962">Question context</text>
+</g>
+</svg>

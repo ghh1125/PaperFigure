@@ -1,0 +1,121 @@
+{
+  "title": "Encoder–decoder with a skip connection",
+  "width": 1000,
+  "height": 402,
+  "font": 31,
+  "references": [
+    "26-01",
+    "24-01"
+  ],
+  "nodes": [
+    {
+      "id": "image",
+      "box": [
+        10,
+        16,
+        176,
+        144
+      ],
+      "label": "Image",
+      "tone": "ink",
+      "symbol": "image"
+    },
+    {
+      "id": "enc",
+      "box": [
+        234,
+        16,
+        189,
+        144
+      ],
+      "label": "Encoder",
+      "tone": "blue",
+      "symbol": "layers"
+    },
+    {
+      "id": "bottleneck",
+      "box": [
+        475,
+        16,
+        196,
+        144
+      ],
+      "label": "Features",
+      "tone": "plum",
+      "symbol": "matrix"
+    },
+    {
+      "id": "decoder",
+      "box": [
+        730,
+        16,
+        212,
+        144
+      ],
+      "label": "Decoder",
+      "tone": "teal",
+      "symbol": "layers"
+    },
+    {
+      "id": "mask",
+      "box": [
+        730,
+        240,
+        212,
+        144
+      ],
+      "label": "Mask",
+      "tone": "teal",
+      "symbol": "mask"
+    },
+    {
+      "id": "skip",
+      "box": [
+        368,
+        216,
+        327,
+        44
+      ],
+      "label": "Skip connection",
+      "tone": "ink",
+      "role": "note"
+    }
+  ],
+  "edges": [
+    {
+      "from": "image",
+      "to": "enc",
+      "kind": "data"
+    },
+    {
+      "from": "enc",
+      "to": "bottleneck",
+      "kind": "data"
+    },
+    {
+      "from": "bottleneck",
+      "to": "decoder",
+      "kind": "data"
+    },
+    {
+      "from": "decoder:B",
+      "to": "mask:T",
+      "kind": "data"
+    },
+    {
+      "from": "enc:B",
+      "to": "decoder:B25",
+      "kind": "data",
+      "via": [
+        [
+          328.5,
+          202
+        ],
+        [
+          783,
+          202
+        ]
+      ]
+    }
+  ]
+}
