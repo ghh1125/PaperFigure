@@ -16,23 +16,17 @@ python3 scripts/find_references.py --similar 170-04 --kind figure --limit 3 --js
 - `visual_note` 记录逐图观察，`concepts` 记录英文语义，`use_when` 与 `use_when_zh` 提供该类布局的选用建议。配色是缩略图中的代表性色样，可能来自样本照片或视频字幕。ink_fraction 是深色或高色差像素的占比，不能单独作为排版优劣指标。
 - The skill ships a metadata snapshot. A local repository supplies full PNG paths. Otherwise open the returned GitHub links with an available image viewer. Use `--online` only to refresh catalog metadata. This sends no search text. A newly added figure needs a reviewed annotation and index rebuild to get vectors. See [patterns](patterns.md) for close readings.
 
-## 选择模板 · Starter diagrams
+## 分模块绘制 · Draw one module at a time
 
-Open the SVG for a visual preview. Copy the matching JSON to a **new working file**. The examples are original schematic layouts. Change topology, terminology and symbols to match the paper. Leave out steps with no basis in the method.
+1. 从论文中列出每个关键机制的输入、操作、输出和依赖。分别查找参考图，记录图号和可借鉴的画法。领域只用于筛选参考图。
+2. Draw each module from the paper. Use a reference for a specific visual decision, such as where a feedback arrow returns. Keep each module editable and check it against the method before connecting it to the next one.
+3. 合成整图后，沿数据流核对跨模块连接，统一字号、线条和配色。使用作者指定的绘图工具。有独立 PDF 时可以直接审图。
 
-| SVG | Editable source | Design decision |
-| --- | --- | --- |
-| [ML](../assets/templates/ML.svg) | [JSON](../assets/templates/ML.json) | Distillation. Keep frozen and trainable paths separate. 监督与参数更新分开。 |
-| [GNN](../assets/templates/GNN.svg) | [JSON](../assets/templates/GNN.json) | Aggregation. Show how the target node participates. 邻域与自身特征分路。 |
-| [AI](../assets/templates/AI.svg) | [JSON](../assets/templates/AI.json) | Fusion. Preserve the two input paths until they interact. 明确第一次融合。 |
-| [Agent](../assets/templates/Agent.svg) | [JSON](../assets/templates/Agent.json) | Shared memory. Route unmet conditions to the planner. 标出返回和退出条件。 |
-| [VLA](../assets/templates/VLA.svg) | [JSON](../assets/templates/VLA.json) | Closed loop. Return the next observation after execution. 动作和观测分开。 |
-| [CV](../assets/templates/CV.svg) | [JSON](../assets/templates/CV.json) | Encoder and decoder. Show where a skip enters. 明确跳连落点。 |
-| [NLP](../assets/templates/NLP.svg) | [JSON](../assets/templates/NLP.json) | RAG. Keep the query distinct from ranked evidence. 区分查询与检索结果。 |
+### 自绘图的可选检查 · Check a custom graph
+
+To use the JSON renderer, create `draft.json` for the current paper in your working directory. Supply numeric canvas dimensions `width` and `height`, a `nodes` array and an `edges` array. Give the script the path to that file. Adjust the print width and minimum font size for your paper.
 
 ```bash
-python3 scripts/diagram.py Agent --out example.svg
-cp assets/templates/Agent.json draft.json
 python3 scripts/diagram.py draft.json --width-mm 85 --min-pt 7 --fix revision.json --report check.json --out revision.svg
 ```
 
@@ -42,14 +36,10 @@ Edges connect `from` and `to` IDs. Ports L, R, T, B can carry a percentage along
 
 ## 审图并迭代 · Review
 
-1. 从论文公式或伪代码独立摘出有向关系，保存为 method.json。逐项写明起点、终点、关系类型。下面只演示 Agent 示例。不要从待审图反向生成预期关系。
-2. Run the graph check with `--expect method.json`. Missing or unexpected edges require a human reading of the method. The check compares IDs, directions and types. It cannot infer mathematical correctness.
+1. 从论文公式或伪代码独立摘出有向关系，保存为 method.json。逐项写明起点、终点、关系类型。文件中用 `edges` 数组保存全部关系，每项按 `[起点 ID, 终点 ID, 类型]` 排列。不要从待审图反向生成预期关系。
+2. List each directed connection as `[source_id, target_id, kind]` in the `edges` array of `method.json`. Run the graph check with `--expect method.json`. Missing or unexpected edges require a human reading of the method. The check compares IDs, directions and types. It cannot infer mathematical correctness.
 3. `--fix` 尝试移动越界和重叠框、增大过小字号、给长标签换行。只接受问题减少的几何修改，重新检查并写入独立 JSON。手动处理剩余问题，尤其是箭头穿框、交叉、方向和条件。检查通过才写 SVG 和 PDF。返回码 0 表示本轮检查通过，1 表示还有问题，2 表示调用或输入错误。使用新的输出文件名，失败时不要误读上次结果。
 4. Inspect the actual rendering at target column width. Geometry checks operate on the JSON graph. For figures edited in other applications, export a figure-only PDF and use the optional PDF check (PyMuPDF). It estimates type size, label overlap, missing text, cropping and outer margins. Outlined or raster text needs visual inspection. Labels may be split by font substitution. Review all flags before revising.
-
-```json
-{"edges":[["query","plan","data"],["plan","memory","data"],["memory","write","data"],["write","output","data"],["write","plan","feedback"]]}
-```
 
 ```bash
 python3 scripts/diagram.py revision.json --expect method.json --out checked.svg --pdf checked.pdf

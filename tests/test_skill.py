@@ -37,7 +37,7 @@ class Collection(unittest.TestCase):
         vectors = load(search.ASSETS / "lsa.json")
         self.assertEqual(len(cat), len(self.rows))
         self.assertEqual(set(cat), set(vectors["figures"]))
-        self.assertEqual(len(set(x["visual_note"] for x in self.rows)), len(cat))
+        self.assertEqual(len({x["visual_note"] for x in self.rows}), len(cat))
         self.assertEqual({x["layout"] for x in self.rows}, set(search.LAYOUTS))
         guide = (ROOT / "VISUAL.md").read_text(encoding="utf-8")
         for r in self.rows:
@@ -127,31 +127,49 @@ class Collection(unittest.TestCase):
 
 class Layout(unittest.TestCase):
     def setUp(self):
-        self.g = load(fig.TEMPLATES / "Agent.json")
-        self.method = {
-            "edges": [
-                ["query", "plan", "data"],
-                ["plan", "memory", "data"],
-                ["memory", "write", "data"],
-                ["write", "output", "data"],
-                ["write", "plan", "feedback"],
-            ]
+        # Minimal geometry for testing placement, routing and invalid edits.
+        self.g = {
+            "width": 680,
+            "height": 213,
+            "nodes": [
+                {"id": name, "label": name, "box": [13 + 235 * i, 30, 182, 153]}
+                for i, name in enumerate("ABC")
+            ],
+            "edges": [{"from": "A", "to": "B"}, {"from": "B", "to": "C"}],
         }
+        self.method = {"edges": [["A", "B", "data"], ["B", "C", "data"]]}
 
-    def test_starters(self):
-        fields = load(ROOT / "catalog.json")["domains"]
-        for field in fields:
-            g = load(fig.TEMPLATES / (field + ".json"))
-            self.assertFalse(fig.audit(g), field)
-            self.assertEqual(
-                (fig.TEMPLATES / (field + ".svg")).read_text(), fig.svg(g, 85)
-            )
-            tree = ET.fromstring(fig.svg(g, 85))
-            self.assertEqual(len(tree.findall(".//{*}polyline")), len(g["edges"]))
+    def test_custom_graph(self):
         self.assertFalse(fig.audit(self.g, expected=self.method))
+        tree = ET.fromstring(fig.svg(self.g, 85))
+        self.assertEqual(len(tree.findall(".//{*}polyline")), 2)
+        self.assertEqual([n.text for n in tree.findall(".//{*}text")], list("ABC"))
+
+    def test_domain_names_are_search_filters_only(self):
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "unexpected.svg"
+            for field in load(ROOT / "catalog.json")["domains"]:
+                with self.subTest(field=field):
+                    result = subprocess.run(
+                        [
+                            sys.executable,
+                            "-B",
+                            str(SKILL / "scripts/diagram.py"),
+                            field,
+                            "--out",
+                            str(out),
+                        ],
+                        cwd=folder,
+                        check=False,
+                        capture_output=True,
+                        text=True,
+                    )
+                    self.assertEqual(result.returncode, 2)
+                    self.assertIn("existing method graph JSON file", result.stderr)
+                    self.assertFalse(out.exists())
 
     def test_direction(self):
-        self.g["edges"][0].update({"from": "plan:L", "to": "query:R"})
+        self.g["edges"][0].update({"from": "B:L", "to": "A:R"})
         codes = {i["code"] for i in fig.audit(self.g, expected=self.method)}
         self.assertEqual(codes, {"extra-edge", "missing-edge"})
         out, issues = fig.repair(self.g, 85, 7, self.method)
@@ -160,9 +178,9 @@ class Layout(unittest.TestCase):
 
     def test_failures(self):
         for code, delta in [
-            ("clip", {"box": [-6, 130, 182, 153]}),
+            ("clip", {"box": [-6, 30, 182, 153]}),
             ("small-type", {"font": 12}),
-            ("overlap", {"box": [248, 130, 182, 153]}),
+            ("overlap", {"box": [248, 30, 182, 153]}),
             ("overflow", {"label": "Very long label outside the box"}),
         ]:
             g = copy.deepcopy(self.g)
@@ -170,7 +188,7 @@ class Layout(unittest.TestCase):
             self.assertIn(code, {i["code"] for i in fig.audit(g)})
         for code, delta in [
             ("dangling", {"to": "missing"}),
-            ("occlusion", {"to": "write"}),
+            ("occlusion", {"to": "C"}),
             ("edge-clip", {"via": [[211, -12]]}),
         ]:
             g = copy.deepcopy(self.g)
@@ -181,51 +199,41 @@ class Layout(unittest.TestCase):
 
     def test_repair(self):
         g = self.g
-        g["nodes"][0].update(font=12, box=[-6, 130, 182, 153])
+        g["nodes"][0].update(font=12, box=[-6, 30, 182, 153])
         safe, issues = fig.repair(g, 85, 7, self.method)
         self.assertFalse(issues)
         self.assertEqual(safe["edges"], g["edges"])
         self.assertEqual(g["nodes"][0]["font"], 12)
         self.assertFalse(fig.audit(safe))
 
-    def test_pdf_templates(self):
+    def test_custom_pdf_export(self):
         try:
             import pymupdf
         except ImportError:
             self.skipTest("PDF export requires PyMuPDF")
         with tempfile.TemporaryDirectory() as folder:
-            for field in load(ROOT / "catalog.json")["domains"]:
-                with self.subTest(field=field):
-                    graph = load(fig.TEMPLATES / (field + ".json"))
-                    expected = [
-                        line
-                        for node in graph["nodes"]
-                        for line in node["label"].splitlines()
-                    ]
-                    pdf = Path(folder) / (field + ".pdf")
-                    subprocess.run(
-                        [
-                            sys.executable,
-                            "-B",
-                            str(SKILL / "scripts/diagram.py"),
-                            field,
-                            "--pdf",
-                            str(pdf),
-                        ],
-                        check=True,
-                        capture_output=True,
-                    )
-                    with pymupdf.open(pdf) as doc:
-                        self.assertEqual(len(doc), 1)
-                        self.assertAlmostEqual(
-                            doc[0].rect.width * 25.4 / 72, 85, places=1
-                        )
-                        self.assertEqual(
-                            review_pdf.inspect(doc[0], 85, 7, expected=expected)[
-                                "issues"
-                            ],
-                            [],
-                        )
+            graph = Path(folder) / "drawing.json"
+            graph.write_text(json.dumps(self.g), encoding="utf-8")
+            pdf = graph.with_suffix(".pdf")
+            subprocess.run(
+                [
+                    sys.executable,
+                    "-B",
+                    str(SKILL / "scripts/diagram.py"),
+                    str(graph),
+                    "--pdf",
+                    str(pdf),
+                ],
+                check=True,
+                capture_output=True,
+            )
+            with pymupdf.open(pdf) as doc:
+                self.assertEqual(len(doc), 1)
+                self.assertAlmostEqual(doc[0].rect.width * 25.4 / 72, 85, places=1)
+                self.assertEqual(
+                    review_pdf.inspect(doc[0], 85, 7, expected=list("ABC"))["issues"],
+                    [],
+                )
 
     def test_pdf(self):
         try:

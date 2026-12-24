@@ -1,6 +1,6 @@
 ---
 name: paper-figure
-description: 为学术论文设计、绘制、改进或审阅方法框架图、模型架构图和算法流程总览图。先从论文提炼计算主线，再查看用户参考图和 PaperFigure 图库，按真实数据流绘制可编辑图并检查论文版面。Use for framework figures, model architecture, method overviews, bilingual visual reference search, editable SVG templates and paper diagram review.普通实验曲线、统计图和纯文字润色无需使用。
+description: 为学术论文设计、绘制、改进或审阅方法框架图、模型架构图和算法流程总览图。先从论文提炼计算主线，再查看用户参考图和 PaperFigure 图库，按真实数据流分模块绘制，合成可编辑图并检查论文版面。Use for framework figures, model architecture, method overviews, bilingual visual reference search, module-by-module drawing and paper diagram review.普通实验曲线、统计图和纯文字润色无需使用。
 ---
 
 # PaperFigure 论文框架图
@@ -13,7 +13,7 @@ description: 为学术论文设计、绘制、改进或审阅方法框架图、�
 - 用户问“这是什么”“我有写吗”“可以定稿吗”时，先核对原文和当前图，直接回答。能在正文定位就指出段落、公式或原句。确认无误时可以直说。
 - 沿用用户明确的工具、语言、版式和已认可的设计。优先从稿件、附件和已有图源补齐信息。只有缺失的事实会改变计算关系或交付物时才追问。
 
-**工具入口。** 按用户语言回复。需要检索、绘图或审图时阅读[操作说明和模板](references/workflow.md)。在技能目录用 Python 3.10+ 执行。只需查图时不用生成图。找不到原图时如实区分逐图标注与实际看图的结论，保留原作者和来源线索。Use the [bilingual workflow](references/workflow.md) for offline search, editable templates, graph checks and PDF review.
+**工具入口。** 按用户语言回复。需要检索、绘图或审图时阅读[找图、绘制与审图指南](references/workflow.md)。在技能目录用 Python 3.10+ 执行。只需查图时不用生成图。找不到原图时如实区分逐图标注与实际看图的结论，保留原作者和来源线索。Use the [bilingual workflow](references/workflow.md) for offline search, drawing, graph checks and PDF review.
 
 ## 1. 从论文提炼一条可画的主线
 
@@ -36,7 +36,9 @@ description: 为学术论文设计、绘制、改进或审阅方法框架图、�
 
 ## 3. 先画关键机制，再合成一张图
 
-没有指定格式时，可从 `assets/templates` 挑选与计算关系相近的 JSON，复制到任务目录后修改，配套 SVG 可预览。七类示例包括 ML 蒸馏、GNN 聚合、AI 融合、Agent 共享记忆、VLA 闭环控制、CV 跳连、NLP 检索增强。可以跨领域借鉴或自行构图。模板只提供起点，移除论文没有的箭头与假设。
+每篇论文从自己的计算关系出发。领域标签只用于找图。先确定输入、输出和模块间的依赖，再为每个关键机制选择合适的参考图，借鉴其中的分区、连线或局部表达。不要从参考图引入稿件中没有的模块和箭头。
+
+逐个绘制关键模块。每画完一个，就对照原文检查输入、操作和输出，保留可编辑的分组。各模块核对后再合成整图，按真实依赖连接，统一字号、配色与符号。
 
 - 从最难解释的模块开始。画出操作前后的对象、改变了什么、哪些保持不动。常规编码器等可以收成一个节点，展开读者需要核查的那一步。
 - 确定主阅读方向。串行步骤沿主轴，平行分支按对应位置对齐，反馈从外缘返回实际更新的位置。训练和推理输入不同时，分轨画清各自能访问的信息。
@@ -60,7 +62,7 @@ description: 为学术论文设计、绘制、改进或审阅方法框架图、�
 | 原文有写吗 | 逐一比对方法、公式、附录与图注。区分正文已有机制和示意画法。 |
 | 字太多或太空了吗 | 在目标栏宽看实图，检查小字、上下标、图标、灰度辨识、裁切和箭头间距。 |
 
-**运行检查。** 对本技能的 JSON 图，用 `python3 scripts/diagram.py draft.json --fix revised.json --report check.json --out revised.svg` 检查并迭代。按稿件独立列出预期关系，使用 `--expect` 核对方向和类型。按实际栏宽设 `--width-mm`。有 PDF 时使用 `scripts/review_pdf.py` 检查文字和版面。对其他格式先渲染再目视核查。根据报告调整后再次运行，未解决的项目和未经验证的逻辑需明确说明。
+**运行检查。** 对依照当前论文编写的 JSON 图，用 `python3 scripts/diagram.py draft.json --fix revised.json --report check.json --out revised.svg` 检查并迭代。按稿件独立列出预期关系，使用 `--expect` 核对方向和类型。按实际栏宽设 `--width-mm`。有 PDF 时使用 `scripts/review_pdf.py` 检查文字和版面。对其他格式先渲染再目视核查。根据报告调整后再次运行，未解决的项目和未经验证的逻辑需明确说明。
 
 **回看选中的参考图。** 把初稿和布局参考缩到相同宽度，并排比较第一眼的视线走向、文字占比、留白和线条密度。再放大核心机制，对照局部参考检查操作发生的位置是否清楚。遇到分歧，以本文方法为准。
 

@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Render an editable method graph and check the figure before submission."""
 
 import argparse
@@ -14,7 +13,6 @@ from pathlib import Path
 
 from symbols import PALETTE, SYMBOLS, symbol
 
-TEMPLATES = Path(__file__).resolve().parents[1] / "assets/templates"
 STYLES = {
     "data": ("#354962", ""),
     "feedback": ("#A23D37", ""),
@@ -108,7 +106,7 @@ def audit(g, mm=85, pt=7, expected=None):
     issues = []
 
     def flag(code, obj, hint):
-        issues.append(dict(code=code, element=obj, action=hint))
+        issues.append({"code": code, "element": obj, "action": hint})
 
     W, H = g["width"], g["height"]
     if not 0 < W < 1e5 or not 0 < H < 1e5 or mm <= 0 or pt <= 0:
@@ -180,7 +178,7 @@ def audit(g, mm=85, pt=7, expected=None):
             flag("edge-clip", tag, "Route bends inside the page.")
         if math.dist(pts[-2], pts[-1]) < 15:
             flag("short-arrow", tag, "Leave room for the arrowhead.")
-        for a, b in zip(pts, pts[1:]):
+        for a, b in itertools.pairwise(pts):
             if a == b:
                 flag("empty-segment", tag, "Remove repeated route points.")
             for idx, n in nodes.items():
@@ -310,7 +308,7 @@ def load(path):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("source", help="Template name (Agent, ML, ...) or a graph JSON file")
+    p.add_argument("source", type=Path, help="Path to your method graph JSON file")
     p.add_argument("--width-mm", type=float, default=85)
     p.add_argument("--min-pt", type=float, default=7)
     p.add_argument(
@@ -325,8 +323,11 @@ def main():
     )
     p.add_argument("--report", type=Path)
     args = p.parse_args()
-    options = {v.stem.lower(): v for v in TEMPLATES.glob("*.json")}
-    source = options.get(args.source.lower(), Path(args.source))
+    source = args.source
+    if not source.is_file():
+        p.error(
+            f"Provide a path to an existing method graph JSON file. No file at {source}"
+        )
     try:
         files = [
             f.resolve()
@@ -344,14 +345,14 @@ def main():
             args.fix.write_text(
                 json.dumps(g, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
             )
-        report = dict(
-            title=g.get("title"),
-            width_mm=args.width_mm,
-            min_pt=args.min_pt,
-            before=before,
-            remaining=after,
-            compared_to_method=expected is not None,
-        )
+        report = {
+            "title": g.get("title"),
+            "width_mm": args.width_mm,
+            "min_pt": args.min_pt,
+            "before": before,
+            "remaining": after,
+            "compared_to_method": expected is not None,
+        }
         if args.report:
             args.report.write_text(
                 json.dumps(report, indent=2, ensure_ascii=False) + "\n",

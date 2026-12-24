@@ -6,7 +6,7 @@ Open a figure ID for its PNG. Search this page for a mechanism such as `shared m
 
 点击图号打开原图。按关键词查找模块组织和画法。配色取自图像像素，可能包含样本照片或字幕颜色。图中具体连接请以原图和原论文为准。
 
-[Search and templates](skills/paper-figure/references/workflow.md) · [Sources / 来源](SOURCES.md) · [Copyright / 版权](README.md#sources-and-copyright)
+[Search and draw / 找图与绘制](skills/paper-figure/references/workflow.md) · [Sources / 来源](SOURCES.md) · [Copyright / 版权](README.md#sources-and-copyright)
 
 ## Layouts · 布局选择
 
